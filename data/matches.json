@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-03T15:16:32.573Z",
+  "updatedAt": "2026-12-03T15:46:18.282Z",
   "matches": [
     {
       "code": "5847028",
@@ -1082967,8 +1082967,8 @@
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.49,
@@ -1083209,7 +1083209,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1083258,7 +1083258,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1083304,10 +1083304,10 @@
       "home": "Fanja",
       "away": "Al Seeb",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1083353,10 +1083353,10 @@
       "home": "Al Jazira",
       "away": "Al Ain",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1083402,10 +1083402,10 @@
       "home": "Al Mosul",
       "away": "Al Minaa Basra",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1083451,10 +1083451,10 @@
       "home": "Al Ahli",
       "away": "Al Sadd",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1128962,6 +1128962,251 @@
         "iy2": 3.11
       },
       "openingRecordedAt": "2026-12-03T15:16:32.572Z"
+    },
+    {
+      "code": "4540497",
+      "week": 24148,
+      "date": "04.12.2026",
+      "time": "22:00",
+      "league": "İNPLK",
+      "home": "West Brom (B)",
+      "away": "Ipswich Town U2",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.42,
+        "msX": 3.91,
+        "ms2": 1.73,
+        "cs1X": 1.46,
+        "cs12": 1,
+        "csX2": 1.19,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.16,
+        "kgYok": 2.6,
+        "iy15Alt": 1.58,
+        "iy15Ust": 1.63,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.64,
+        "au35Ust": 1.57,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.83,
+        "iyX": 2.3,
+        "iy2": 2.18
+      },
+      "openingRecordedAt": "2026-12-03T15:46:18.281Z"
+    },
+    {
+      "code": "4540484",
+      "week": 24148,
+      "date": "04.12.2026",
+      "time": "22:00",
+      "league": "İNPLK",
+      "home": "Norwich City U",
+      "away": "Reading (B)",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.59,
+        "msX": 3.94,
+        "ms2": 2.71,
+        "cs1X": 1.14,
+        "cs12": 1,
+        "csX2": 1.55,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.13,
+        "kgYok": 2.74,
+        "iy15Alt": 1.65,
+        "iy15Ust": 1.55,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.76,
+        "au35Ust": 1.47,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.01,
+        "iyX": 2.38,
+        "iy2": 3.04
+      },
+      "openingRecordedAt": "2026-12-03T15:46:18.281Z"
+    },
+    {
+      "code": "4540448",
+      "week": 24148,
+      "date": "04.12.2026",
+      "time": "22:00",
+      "league": "İNPLK",
+      "home": "Nottingham For",
+      "away": "Peterborough Un",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.12,
+        "msX": 5.33,
+        "ms2": 5.8,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.5,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.32,
+        "kgYok": 2.04,
+        "iy15Alt": 1.65,
+        "iy15Ust": 1.56,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.71,
+        "au35Ust": 1.51,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.47,
+        "iyX": 2.62,
+        "iy2": 5.37
+      },
+      "openingRecordedAt": "2026-12-03T15:46:18.281Z"
+    },
+    {
+      "code": "4540507",
+      "week": 24148,
+      "date": "04.12.2026",
+      "time": "22:00",
+      "league": "İNPLK",
+      "home": "Charlton Athle",
+      "away": "Stoke (B)",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.2,
+        "msX": 3.4,
+        "ms2": 2.01,
+        "cs1X": 1.31,
+        "cs12": 1.07,
+        "csX2": 1.25,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.11,
+        "kgYok": 2.87,
+        "iy15Alt": 1.65,
+        "iy15Ust": 1.56,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.75,
+        "au35Ust": 1.47,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.52,
+        "iyX": 2.35,
+        "iy2": 2.35
+      },
+      "openingRecordedAt": "2026-12-03T15:46:18.281Z"
+    },
+    {
+      "code": "4540425",
+      "week": 24148,
+      "date": "04.12.2026",
+      "time": "22:00",
+      "league": "İNPLK",
+      "home": "Leicester (B)",
+      "away": "Cardiff City U2",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.41,
+        "msX": 3.93,
+        "ms2": 3.52,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 1.77,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.16,
+        "kgYok": 2.61,
+        "iy15Alt": 1.67,
+        "iy15Ust": 1.54,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.78,
+        "au35Ust": 1.47,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.77,
+        "iyX": 2.46,
+        "iy2": 3.63
+      },
+      "openingRecordedAt": "2026-12-03T15:46:18.281Z"
     }
   ]
 }
