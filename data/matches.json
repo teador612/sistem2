@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-03T19:16:13.921Z",
+  "updatedAt": "2026-12-03T19:31:30.006Z",
   "matches": [
     {
       "code": "5847028",
@@ -1083941,9 +1083941,9 @@
       "home": "Göztepe",
       "away": "Erciyes 38 Fsk",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1083990,7 +1083990,7 @@
       "home": "Al Hilal (Riya",
       "away": "Diriyah",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "0"
@@ -1084088,7 +1084088,7 @@
       "home": "Af Elbasani",
       "away": "Tirana",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1084140,7 +1084140,7 @@
       "status": 3,
       "score": {
         "home": "2",
-        "away": "4"
+        "away": "5"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1084287,7 +1084287,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "3"
+        "away": "5"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1084433,7 +1084433,7 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1084529,14 +1084529,14 @@
       "home": "Cirbonero",
       "away": "San Juan",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.49,
@@ -1084578,14 +1084578,14 @@
       "home": "Gazte Berriak",
       "away": "Cortes",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.64,
@@ -1084678,7 +1084678,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1084727,7 +1084727,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1101580,7 +1101580,7 @@
       "league": "İN1",
       "home": "Peterborough",
       "away": "Oxford",
-      "mbs": 2,
+      "mbs": 3,
       "status": 0,
       "score": {
         "home": null,
