@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-03T15:46:18.282Z",
+  "updatedAt": "2026-12-03T16:16:03.474Z",
   "matches": [
     {
       "code": "5847028",
@@ -1083059,10 +1083059,10 @@
       "home": "Al Shabab (Riy",
       "away": "Al Ettifaq",
       "mbs": 2,
-      "status": 0,
+      "status": 3,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1083108,10 +1083108,10 @@
       "home": "Al Taawon",
       "away": "Abha",
       "mbs": 2,
-      "status": 0,
+      "status": 3,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1083157,14 +1083157,14 @@
       "home": "Ankaragücü",
       "away": "Gençlerbirliği",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 9.05,
@@ -1083206,14 +1083206,14 @@
       "home": "Huarte",
       "away": "Izarra",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 4.25,
@@ -1083255,14 +1083255,14 @@
       "home": "Asyut Petroleu",
       "away": "Al Mokawloon Al",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 3.58,
@@ -1083304,14 +1083304,14 @@
       "home": "Fanja",
       "away": "Al Seeb",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.5,
@@ -1083355,7 +1083355,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1083404,7 +1083404,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1083453,8 +1083453,8 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1083500,10 +1083500,10 @@
       "home": "Al Jazeera",
       "away": "Al-Hussein",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1083549,10 +1083549,10 @@
       "home": "Entebbe Uppc",
       "away": "Express",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1083598,10 +1083598,10 @@
       "home": "Al Ahli Manama",
       "away": "Al Najma Manama",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1083642,7 +1083642,7 @@
       "code": "4579215",
       "week": 24148,
       "date": "03.12.2026",
-      "time": "19:00",
+      "time": "19:30",
       "league": "POLK",
       "home": "Nieciecza",
       "away": "Jagiellonia",
@@ -1083696,10 +1083696,10 @@
       "home": "Al Ittifaq Maq",
       "away": "Sitra",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
