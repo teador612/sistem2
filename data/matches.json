@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-03T19:46:22.581Z",
+  "updatedAt": "2026-12-03T20:16:21.004Z",
   "matches": [
     {
       "code": "5847028",
@@ -1084186,7 +1084186,7 @@
       "home": "Universitatea ",
       "away": "Dinamo Bükreş",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "0"
@@ -1084235,14 +1084235,14 @@
       "home": "Sporting Lieşt",
       "away": "Targoviste",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 4.76,
@@ -1084284,10 +1084284,10 @@
       "home": "Atletico Paso",
       "away": "Sevilla",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
-        "away": "6"
+        "away": "8"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1084333,14 +1084333,14 @@
       "home": "Varbergs",
       "away": "Orgryte",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.26,
@@ -1084382,7 +1084382,7 @@
       "home": "Fc Bacau",
       "away": "Voluntari",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "2"
@@ -1084431,7 +1084431,7 @@
       "home": "El Geish",
       "away": "Al Ittihad Al S",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1084480,7 +1084480,7 @@
       "home": "Real Avila",
       "away": "Getafe",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1084622,19 +1084622,19 @@
       "code": "4531356",
       "week": 24148,
       "date": "03.12.2026",
-      "time": "21:45",
+      "time": "21:30",
       "league": "İSTL",
       "home": "Santanyi",
       "away": "Andratx",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.86,
@@ -1084676,14 +1084676,14 @@
       "home": "San Antonio Bu",
       "away": "Gualberto Villa",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.42,
@@ -1084725,14 +1084725,14 @@
       "home": "Roda",
       "away": "Rkav Volendam",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.22,
@@ -1084872,10 +1084872,10 @@
       "home": "Cd Coria",
       "away": "Malaga",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1084921,10 +1084921,10 @@
       "home": "Juventus",
       "away": "Sassuolo",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1084970,10 +1084970,10 @@
       "home": "Real Jaen",
       "away": "Valencia",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1085019,10 +1085019,10 @@
       "home": "Tottenham",
       "away": "Fulham",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1085068,10 +1085068,10 @@
       "home": "Zaragoza",
       "away": "Burgos",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1085117,10 +1085117,10 @@
       "home": "Ajax",
       "away": "Den Bosch",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1085166,10 +1085166,10 @@
       "home": "Amorebieta",
       "away": "Osasuna",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1101580,7 +1101580,7 @@
       "league": "İN1",
       "home": "Peterborough",
       "away": "Oxford",
-      "mbs": 2,
+      "mbs": 3,
       "status": 0,
       "score": {
         "home": null,
