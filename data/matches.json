@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-03T19:31:30.006Z",
+  "updatedAt": "2026-12-03T19:46:22.581Z",
   "matches": [
     {
       "code": "5847028",
@@ -1084039,14 +1084039,14 @@
       "home": "Partizan Tiran",
       "away": "Egnatia",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 3.6,
@@ -1084137,7 +1084137,7 @@
       "home": "Emmen",
       "away": "Utrecht",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "5"
@@ -1084188,7 +1084188,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1084287,7 +1084287,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "5"
+        "away": "6"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1084384,7 +1084384,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1084529,7 +1084529,7 @@
       "home": "Cirbonero",
       "away": "San Juan",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
@@ -1084578,7 +1084578,7 @@
       "home": "Gazte Berriak",
       "away": "Cortes",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1084679,7 +1084679,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1084728,7 +1084728,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1101580,7 +1101580,7 @@
       "league": "İN1",
       "home": "Peterborough",
       "away": "Oxford",
-      "mbs": 3,
+      "mbs": 2,
       "status": 0,
       "score": {
         "home": null,
@@ -1130726,6 +1130726,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-03T19:16:13.921Z"
+    },
+    {
+      "code": "4508495",
+      "week": 24148,
+      "date": "09.12.2026",
+      "time": "22:45",
+      "league": "GAL",
+      "home": "Holywell Town",
+      "away": "Llandudno",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 4.46,
+        "msX": 3.76,
+        "ms2": 1.34,
+        "cs1X": 1.93,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 2.14,
+        "au25Ust": 1.3,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.39,
+        "kgYok": 1.95,
+        "iy15Alt": 1.44,
+        "iy15Ust": 1.87,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.4,
+        "au35Ust": 1.93,
+        "gol01": 4.71,
+        "gol23": 1.9,
+        "gol46": 2.64,
+        "gol7": 6.73,
+        "iy1": 4.54,
+        "iyX": 2.28,
+        "iy2": 1.74
+      },
+      "openingRecordedAt": "2026-12-03T19:46:22.581Z"
     }
   ]
 }
