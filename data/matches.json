@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-04T08:16:14.057Z",
+  "updatedAt": "2026-12-04T08:46:08.137Z",
   "matches": [
     {
       "code": "5847028",
@@ -1085705,10 +1085705,10 @@
       "home": "Persik",
       "away": "Farmel",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1101580,7 +1101580,7 @@
       "league": "İN1",
       "home": "Peterborough",
       "away": "Oxford",
-      "mbs": 3,
+      "mbs": 2,
       "status": 0,
       "score": {
         "home": null,
@@ -1133911,6 +1133911,104 @@
         "iy2": 2.44
       },
       "openingRecordedAt": "2026-12-04T08:16:14.056Z"
+    },
+    {
+      "code": "4584264",
+      "week": 24148,
+      "date": "06.12.2026",
+      "time": "23:30",
+      "league": "ABD",
+      "home": "Dallas",
+      "away": "St. Louis City",
+      "mbs": 1,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.71,
+        "msX": 3.23,
+        "ms2": 3.28,
+        "cs1X": 1.12,
+        "cs12": 1.13,
+        "csX2": 1.6,
+        "au25Alt": 1.95,
+        "au25Ust": 1.46,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.41,
+        "kgYok": 2.05,
+        "iy15Alt": 1.37,
+        "iy15Ust": 2.13,
+        "au15Alt": 4.05,
+        "au15Ust": 1,
+        "au35Alt": 1.3,
+        "au35Ust": 2.29,
+        "gol01": 4.03,
+        "gol23": 1.83,
+        "gol46": 2.93,
+        "gol7": 9,
+        "iy1": 2.18,
+        "iyX": 2.13,
+        "iy2": 3.69
+      },
+      "openingRecordedAt": "2026-12-04T08:46:08.137Z"
+    },
+    {
+      "code": "4584263",
+      "week": 24148,
+      "date": "07.12.2026",
+      "time": "02:30",
+      "league": "ABD",
+      "home": "Vancouver",
+      "away": "San Jose",
+      "mbs": 1,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.22,
+        "msX": 4.68,
+        "ms2": 5.97,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.52,
+        "au25Alt": 2.4,
+        "au25Ust": 1.28,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.47,
+        "kgYok": 1.92,
+        "iy15Alt": 1.53,
+        "iy15Ust": 1.84,
+        "au15Alt": 5.2,
+        "au15Ust": 1,
+        "au35Alt": 1.49,
+        "au35Ust": 1.89,
+        "gol01": 5.28,
+        "gol23": 1.97,
+        "gol46": 2.58,
+        "gol7": 6.11,
+        "iy1": 1.6,
+        "iyX": 2.5,
+        "iy2": 5.63
+      },
+      "openingRecordedAt": "2026-12-04T08:46:08.137Z"
     }
   ]
 }
