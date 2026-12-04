@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-04T17:46:18.625Z",
+  "updatedAt": "2026-12-04T18:01:29.186Z",
   "matches": [
     {
       "code": "5847028",
@@ -1085411,7 +1085411,7 @@
       "home": "Tanzanya (K)",
       "away": "Kenya (K)",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1088596,7 +1088596,7 @@
       "home": "Shakhtar Donet",
       "away": "Kryvbas Kr",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1088645,10 +1088645,10 @@
       "home": "Durban City",
       "away": "Azam Fc",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1088694,10 +1088694,10 @@
       "home": "Al Faisaly Amm",
       "away": "Al Wihdat Amman",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1088743,7 +1088743,7 @@
       "home": "Cezayir (K)",
       "away": "Nijerya (K)",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "1"
@@ -1088792,7 +1088792,7 @@
       "home": "Pardubice",
       "away": "Slavia Prag",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1088988,14 +1088988,14 @@
       "home": "Ks Wieczysta K",
       "away": "Korona Kielce",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.15,
@@ -1089037,14 +1089037,14 @@
       "home": "Pogon Siedlce",
       "away": "Miedz Legnica",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 2.75,
@@ -1089086,14 +1089086,14 @@
       "home": "Galatasaray",
       "away": "Rizespor",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.19,
@@ -1089429,10 +1089429,10 @@
       "home": "Ssc Farul",
       "away": "Fc Steaua",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1089576,10 +1089576,10 @@
       "home": "Duisburg",
       "away": "Waldhof Mannhei",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1127012,10 +1127012,10 @@
       "home": "Torrent",
       "away": "Villarreal Iii",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1139105,6 +1139105,55 @@
         "iy2": 9.69
       },
       "openingRecordedAt": "2026-12-04T17:01:29.449Z"
+    },
+    {
+      "code": "4584478",
+      "week": 24148,
+      "date": "06.12.2026",
+      "time": "01:00",
+      "league": "VEN",
+      "home": "Depor Tachira",
+      "away": "Carabobo",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.96,
+        "msX": 2.44,
+        "ms2": 3.07,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-04T18:01:29.185Z"
     }
   ]
 }
