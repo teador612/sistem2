@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-04T07:16:18.191Z",
+  "updatedAt": "2026-12-04T08:16:14.057Z",
   "matches": [
     {
       "code": "5847028",
@@ -1085607,14 +1085607,14 @@
       "home": "Arnavutluk (K)",
       "away": "Tayland (K)",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.34,
@@ -1133617,6 +1133617,300 @@
         "iy2": 3.94
       },
       "openingRecordedAt": "2026-12-04T07:16:18.191Z"
+    },
+    {
+      "code": "4531051",
+      "week": 24148,
+      "date": "04.12.2026",
+      "time": "21:00",
+      "league": "İSTL",
+      "home": "Real Betis Iii",
+      "away": "Linense",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.7,
+        "msX": 2.96,
+        "ms2": 3.13,
+        "cs1X": 1.09,
+        "cs12": 1.11,
+        "csX2": 1.48,
+        "au25Alt": 1.64,
+        "au25Ust": 1.57,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.47,
+        "kgYok": 1.76,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-04T08:16:14.055Z"
+    },
+    {
+      "code": "4584218",
+      "week": 24148,
+      "date": "05.12.2026",
+      "time": "00:00",
+      "league": "KOLPB",
+      "home": "Envigado",
+      "away": "Real Cartagena",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.23,
+        "msX": 2.26,
+        "ms2": 2.8,
+        "cs1X": 1.13,
+        "cs12": 1.24,
+        "csX2": 1.24,
+        "au25Alt": 1.29,
+        "au25Ust": 2.11,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.69,
+        "kgYok": 1.53,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.76,
+        "iyX": 1.71,
+        "iy2": 3.34
+      },
+      "openingRecordedAt": "2026-12-04T08:16:14.055Z"
+    },
+    {
+      "code": "4508224",
+      "week": 24148,
+      "date": "05.12.2026",
+      "time": "14:00",
+      "league": "UKR",
+      "home": "Polessya",
+      "away": "Epitsentr Dunay",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.17,
+        "msX": 4.16,
+        "ms2": 6.49,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.32,
+        "au25Alt": 1.74,
+        "au25Ust": 1.48,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.76,
+        "kgYok": 1.47,
+        "iy15Alt": 1.29,
+        "iy15Ust": 2.12,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.35,
+        "au35Ust": 1.97,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.58,
+        "iyX": 2.19,
+        "iy2": 6.41
+      },
+      "openingRecordedAt": "2026-12-04T08:16:14.055Z"
+    },
+    {
+      "code": "4567658",
+      "week": 24148,
+      "date": "05.12.2026",
+      "time": "16:00",
+      "league": "HAZK",
+      "home": "Danimarka (K)",
+      "away": "Zambiya (K)",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1,
+        "msX": 6.8,
+        "ms2": 12.85,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 3.63,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.64,
+        "kgYok": 1.57,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.74,
+        "au35Ust": 1.48,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-04T08:16:14.055Z"
+    },
+    {
+      "code": "4584215",
+      "week": 24148,
+      "date": "06.12.2026",
+      "time": "03:00",
+      "league": "KOL",
+      "home": "Deportivo Cali",
+      "away": "America De Cali",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.04,
+        "msX": 2.62,
+        "ms2": 2.66,
+        "cs1X": 1.15,
+        "cs12": 1.16,
+        "csX2": 1.3,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.84,
+        "kgYok": 1.41,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.11,
+        "au15Ust": 1.29,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.8,
+        "iyX": 1.65,
+        "iy2": 3.5
+      },
+      "openingRecordedAt": "2026-12-04T08:16:14.056Z"
+    },
+    {
+      "code": "4584211",
+      "week": 24148,
+      "date": "07.12.2026",
+      "time": "02:30",
+      "league": "KOL",
+      "home": "Independiente ",
+      "away": "Atletico Nacion",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.76,
+        "msX": 2.85,
+        "ms2": 1.87,
+        "cs1X": 1.38,
+        "cs12": 1.12,
+        "csX2": 1.13,
+        "au25Alt": 1.53,
+        "au25Ust": 1.68,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.53,
+        "kgYok": 1.69,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 3.35,
+        "iyX": 1.85,
+        "iy2": 2.44
+      },
+      "openingRecordedAt": "2026-12-04T08:16:14.056Z"
     }
   ]
 }
