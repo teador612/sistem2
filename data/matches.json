@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-04T11:46:14.427Z",
+  "updatedAt": "2026-12-04T12:16:18.809Z",
   "matches": [
     {
       "code": "5847028",
@@ -1085855,7 +1085855,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1085901,14 +1085901,14 @@
       "home": "Clb Tp Ho Chi ",
       "away": "M Nam Dinh",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.86,
@@ -1085950,14 +1085950,14 @@
       "home": "Al Shorta",
       "away": "Duhok",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.47,
@@ -1085999,14 +1085999,14 @@
       "home": "Marbelli",
       "away": "Motril",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.81,
@@ -1086195,10 +1086195,10 @@
       "home": "Rayong Fc",
       "away": "Sukhothai",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1086342,10 +1086342,10 @@
       "home": "Nakhon Pathom",
       "away": "Songkhla",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1086391,10 +1086391,10 @@
       "home": "Hrvace",
       "away": "Cibalia",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1086489,10 +1086489,10 @@
       "home": "Mladost Dg",
       "away": "Bokelj Kotor",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1086538,10 +1086538,10 @@
       "home": "Dewa United",
       "away": "Madura United",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1101580,7 +1101580,7 @@
       "league": "İN1",
       "home": "Peterborough",
       "away": "Oxford",
-      "mbs": 2,
+      "mbs": 3,
       "status": 0,
       "score": {
         "home": null,
@@ -1124023,14 +1124023,14 @@
       "home": "Tabora United",
       "away": "Polisi Morogoro",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.52,
@@ -1129217,10 +1129217,10 @@
       "home": "Mabarra",
       "away": "Tadamon Tyre",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1131863,10 +1131863,10 @@
       "home": "Al Safa",
       "away": "Al Nairyah",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1135479,6 +1135479,104 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-04T11:46:14.427Z"
+    },
+    {
+      "code": "4539660",
+      "week": 24148,
+      "date": "05.12.2026",
+      "time": "16:00",
+      "league": "TUN1",
+      "home": "Es Hammam-Sous",
+      "away": "Etoile Sportive",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.16,
+        "msX": 2.5,
+        "ms2": 1.89,
+        "cs1X": 1.37,
+        "cs12": 1.18,
+        "csX2": 1.09,
+        "au25Alt": 1.2,
+        "au25Ust": 2.4,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.99,
+        "kgYok": 1.35,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.96,
+        "au15Ust": 1.35,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 1.94,
+        "gol23": 1.75,
+        "gol46": 5.83,
+        "gol7": 34.5,
+        "iy1": 4.06,
+        "iyX": 1.61,
+        "iy2": 2.62
+      },
+      "openingRecordedAt": "2026-12-04T12:16:18.807Z"
+    },
+    {
+      "code": "4582799",
+      "week": 24148,
+      "date": "05.12.2026",
+      "time": "19:00",
+      "league": "FAS",
+      "home": "Husa Agadir",
+      "away": "Widad Temara",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.73,
+        "msX": 2.69,
+        "ms2": 3.34,
+        "cs1X": 1.07,
+        "cs12": 1.15,
+        "csX2": 1.46,
+        "au25Alt": 1.31,
+        "au25Ust": 2.06,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.81,
+        "kgYok": 1.44,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.24,
+        "au15Ust": 1.25,
+        "au35Alt": 1,
+        "au35Ust": 3.82,
+        "gol01": 2.24,
+        "gol23": 1.71,
+        "gol46": 4.71,
+        "gol7": 28,
+        "iy1": 2.37,
+        "iyX": 1.72,
+        "iy2": 4.11
+      },
+      "openingRecordedAt": "2026-12-04T12:16:18.808Z"
     }
   ]
 }
