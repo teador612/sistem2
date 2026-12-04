@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-04T02:16:07.972Z",
+  "updatedAt": "2026-12-04T02:46:15.863Z",
   "matches": [
     {
       "code": "5847028",
@@ -1090948,10 +1090948,10 @@
       "home": "Kapfenberg",
       "away": "First Vienna",
       "mbs": 3,
-      "status": 0,
+      "status": 9,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
