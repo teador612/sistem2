@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-04T15:16:15.420Z",
+  "updatedAt": "2026-12-04T15:46:18.022Z",
   "matches": [
     {
       "code": "5847028",
@@ -1087518,7 +1087518,7 @@
       "home": "Erbil Sc",
       "away": "Al Zawraa",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "3"
@@ -1087567,7 +1087567,7 @@
       "home": "Lerumo Lions",
       "away": "Gomora United",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1087717,7 +1087717,7 @@
       "status": 3,
       "score": {
         "home": "2",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1087766,7 +1087766,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1087910,9 +1087910,9 @@
       "home": "Al Nasar",
       "away": "Al Sulaibikhat",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1087961,7 +1087961,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1088109,7 +1088109,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1088206,7 +1088206,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1088400,10 +1088400,10 @@
       "home": "Al Ahli (Cidde",
       "away": "Al Faisaly",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1088449,10 +1088449,10 @@
       "home": "Al Nasr",
       "away": "Al Ahli Dubai",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1088498,10 +1088498,10 @@
       "home": "Al Sailiya",
       "away": "Al Duhail Sc",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1088547,10 +1088547,10 @@
       "home": "Al Karma",
       "away": "Al Golan",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1125985,7 +1125985,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1126473,14 +1126473,14 @@
       "home": "Shahrdari Arak",
       "away": "Peykan",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.02,
@@ -1131569,10 +1131569,10 @@
       "home": "Fildişi Sahili",
       "away": "Senegal (K)",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1138468,6 +1138468,104 @@
         "iy2": 3.08
       },
       "openingRecordedAt": "2026-12-04T15:16:15.420Z"
+    },
+    {
+      "code": "4553583",
+      "week": 24148,
+      "date": "05.12.2026",
+      "time": "14:00",
+      "league": "ISPU18",
+      "home": "Barcelona U19",
+      "away": "Damm U18",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.11,
+        "msX": 4.85,
+        "ms2": 7.41,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.62,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-04T15:46:18.020Z"
+    },
+    {
+      "code": "4562952",
+      "week": 24148,
+      "date": "06.12.2026",
+      "time": "23:00",
+      "league": "JAM",
+      "home": "Tru-Juice",
+      "away": "Arnett Gardens",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.05,
+        "msX": 3.09,
+        "ms2": 2.3,
+        "cs1X": 1.23,
+        "cs12": 1.1,
+        "csX2": 1.3,
+        "au25Alt": 1.79,
+        "au25Ust": 1.45,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.37,
+        "kgYok": 1.94,
+        "iy15Alt": 1.29,
+        "iy15Ust": 2.11,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.57,
+        "iyX": 1.98,
+        "iy2": 2.83
+      },
+      "openingRecordedAt": "2026-12-04T15:46:18.022Z"
     }
   ]
 }
