@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-04T21:16:21.673Z",
+  "updatedAt": "2026-12-04T21:46:12.730Z",
   "matches": [
     {
       "code": "5847028",
@@ -1090556,10 +1090556,10 @@
       "home": "Vitesse",
       "away": "Vvv Venlo",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "1",
-        "away": "2"
+        "home": "2",
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1090703,9 +1090703,9 @@
       "home": "Club Brugge",
       "away": "Waasland Bevere",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1090752,7 +1090752,7 @@
       "home": "Stal Mielec",
       "away": "Arka Gdynia",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "2"
@@ -1090801,7 +1090801,7 @@
       "home": "Livorno",
       "away": "Vis Pasaro",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1090850,14 +1090850,14 @@
       "home": "Livingston",
       "away": "Raith Rovers",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.73,
@@ -1090899,7 +1090899,7 @@
       "home": "B.Münih",
       "away": "Paderborn",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1091046,9 +1091046,9 @@
       "home": "Pisa",
       "away": "Sampdoria",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1091095,7 +1091095,7 @@
       "home": "Pro Vercelli",
       "away": "Lumezzane",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "2"
@@ -1091193,7 +1091193,7 @@
       "home": "Zaglebie Lubin",
       "away": "Wisla Krakow",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1091242,10 +1091242,10 @@
       "home": "Audace Cerigno",
       "away": "Sorrento Calcio",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1091291,14 +1091291,14 @@
       "home": "Wimborne Town",
       "away": "Bradford",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 7.64,
@@ -1091340,7 +1091340,7 @@
       "home": "Trefelin",
       "away": "Cardiff Mu",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1091389,7 +1091389,7 @@
       "home": "Toulouse",
       "away": "Psg",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "2"
@@ -1091585,7 +1091585,7 @@
       "home": "Bologna",
       "away": "Roma",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1091732,10 +1091732,10 @@
       "home": "Wycombe",
       "away": "Mk Dons",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1091781,9 +1091781,9 @@
       "home": "Wealdstone",
       "away": "Woking",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1091879,9 +1091879,9 @@
       "home": "Gap Connahs Qu",
       "away": "Holywell Town",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1091930,8 +1091930,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "2",
-        "away": "1"
+        "home": "3",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1091980,7 +1091980,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1092029,7 +1092029,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1092077,7 +1092077,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1092126,8 +1092126,8 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "3",
-        "away": "1"
+        "home": "5",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "3",
@@ -1092222,9 +1092222,9 @@
       "home": "Sporting Cp",
       "away": "Maritimo",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "3",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1092271,10 +1092271,10 @@
       "home": "Almanya (K)",
       "away": "Peru (K)",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1131963,7 +1131963,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
