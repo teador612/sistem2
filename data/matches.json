@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-04T10:16:17.296Z",
+  "updatedAt": "2026-12-04T10:46:17.056Z",
   "matches": [
     {
       "code": "5847028",
@@ -1085656,14 +1085656,14 @@
       "home": "Bali United",
       "away": "Psm Makassar",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.19,
@@ -1085705,10 +1085705,10 @@
       "home": "Persik",
       "away": "Farmel",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "4",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "3",
@@ -1085754,14 +1085754,14 @@
       "home": "Dila Gori",
       "away": "Spaeri",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.65,
@@ -1085803,14 +1085803,14 @@
       "home": "Fc Tokyo",
       "away": "Kawasaki",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.48,
@@ -1085852,10 +1085852,10 @@
       "home": "Slavia Sofia",
       "away": "Botev Vratsa",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1131814,14 +1131814,14 @@
       "home": "Meshakhte",
       "away": "Gagra",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.49,
@@ -1132053,8 +1132053,8 @@
     {
       "code": "4581435",
       "week": 24148,
-      "date": "05.12.2026",
-      "time": "13:30",
+      "date": "06.12.2026",
+      "time": "15:00",
       "league": "KEN",
       "home": "Nairobi United",
       "away": "Ulinzi Stars",
