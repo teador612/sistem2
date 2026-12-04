@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-04T17:16:03.381Z",
+  "updatedAt": "2026-12-04T17:46:18.625Z",
   "matches": [
     {
       "code": "5847028",
@@ -1085411,7 +1085411,7 @@
       "home": "Tanzanya (K)",
       "away": "Kenya (K)",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1088351,7 +1088351,7 @@
       "home": "Sohar Club",
       "away": "Al Nahda",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1088449,7 +1088449,7 @@
       "home": "Al Nasr",
       "away": "Al Ahli Dubai",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1088498,7 +1088498,7 @@
       "home": "Al Sailiya",
       "away": "Al Duhail Sc",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "2"
@@ -1088547,10 +1088547,10 @@
       "home": "Al Karma",
       "away": "Al Golan",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1088694,14 +1088694,14 @@
       "home": "Al Faisaly Amm",
       "away": "Al Wihdat Amman",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.83,
@@ -1088745,7 +1088745,7 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "1",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1088841,14 +1088841,14 @@
       "home": "Makhachkala",
       "away": "Krylya Sovietov",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.2,
@@ -1088890,14 +1088890,14 @@
       "home": "Al Qadsia",
       "away": "Kazma",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.74,
@@ -1088990,8 +1088990,8 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1089040,7 +1089040,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1089088,7 +1089088,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1089135,10 +1089135,10 @@
       "home": "E.Cottbus",
       "away": "Osnabruck",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1089184,10 +1089184,10 @@
       "home": "Marumo Gallant",
       "away": "Chippa United",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1089282,10 +1089282,10 @@
       "home": "Arminia Bielef",
       "away": "Dynamo Dresden",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1089331,10 +1089331,10 @@
       "home": "Al Nassr (Riya",
       "away": "Al-Qadsiah",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1089380,10 +1089380,10 @@
       "home": "St Polten",
       "away": "Strum Graz Ii",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1101580,7 +1101580,7 @@
       "league": "İN1",
       "home": "Peterborough",
       "away": "Oxford",
-      "mbs": 2,
+      "mbs": 3,
       "status": 0,
       "score": {
         "home": null,
@@ -1127012,7 +1127012,7 @@
       "home": "Torrent",
       "away": "Villarreal Iii",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1131569,7 +1131569,7 @@
       "home": "Fildişi Sahili",
       "away": "Senegal (K)",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "0"
