@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-04T04:46:08.137Z",
+  "updatedAt": "2026-12-04T05:16:05.510Z",
   "matches": [
     {
       "code": "5847028",
@@ -1085509,7 +1085509,7 @@
       "home": "Monterrey",
       "away": "Guadalajara",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1085558,14 +1085558,14 @@
       "home": "Yeni Zelanda (",
       "away": "Filipinler (K)",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.08,
