@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-04T19:16:12.702Z",
+  "updatedAt": "2026-12-04T19:46:18.170Z",
   "matches": [
     {
       "code": "5847028",
@@ -935814,14 +935814,14 @@
       "home": "Waasland-Bever",
       "away": "Kortrijk U21",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.38,
@@ -1089135,7 +1089135,7 @@
       "home": "E.Cottbus",
       "away": "Osnabruck",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "1"
@@ -1089184,9 +1089184,9 @@
       "home": "Marumo Gallant",
       "away": "Chippa United",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1089233,14 +1089233,14 @@
       "home": "Liefering",
       "away": "Amstetten",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.62,
@@ -1089282,7 +1089282,7 @@
       "home": "Arminia Bielef",
       "away": "Dynamo Dresden",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1089331,7 +1089331,7 @@
       "home": "Al Nassr (Riya",
       "away": "Al-Qadsiah",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1089380,10 +1089380,10 @@
       "home": "St Polten",
       "away": "Strum Graz Ii",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
-        "away": "4"
+        "away": "5"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1089432,7 +1089432,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1089530,7 +1089530,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "0"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1089578,8 +1089578,8 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "2",
-        "away": "0"
+        "home": "3",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1089723,14 +1089723,14 @@
       "home": "Altach",
       "away": "Salzburg",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "4"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "4"
       },
       "openingOdds": {
         "ms1": 3.74,
@@ -1089823,7 +1089823,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1089919,14 +1089919,14 @@
       "home": "Clermont",
       "away": "Metz",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.83,
@@ -1089970,7 +1089970,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1090020,7 +1090020,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1090117,8 +1090117,8 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1090164,14 +1090164,14 @@
       "home": "Dijon",
       "away": "Sochaux",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.65,
@@ -1090264,7 +1090264,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1090460,8 +1090460,8 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1090509,7 +1090509,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1090551,7 +1090551,7 @@
       "code": "4481965",
       "week": 24148,
       "date": "04.12.2026",
-      "time": "22:30",
+      "time": "22:45",
       "league": "HOL2",
       "home": "Vitesse",
       "away": "Vvv Venlo",
@@ -1090607,8 +1090607,8 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "1",
-        "away": "1"
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1090654,10 +1090654,10 @@
       "home": "Stade Nyonnais",
       "away": "Sc Kriens",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1090703,10 +1090703,10 @@
       "home": "Club Brugge",
       "away": "Waasland Bevere",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1090752,10 +1090752,10 @@
       "home": "Stal Mielec",
       "away": "Arka Gdynia",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1090801,10 +1090801,10 @@
       "home": "Livorno",
       "away": "Vis Pasaro",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1090899,10 +1090899,10 @@
       "home": "B.Münih",
       "away": "Paderborn",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1091046,10 +1091046,10 @@
       "home": "Pisa",
       "away": "Sampdoria",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1091095,10 +1091095,10 @@
       "home": "Pro Vercelli",
       "away": "Lumezzane",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1091193,10 +1091193,10 @@
       "home": "Zaglebie Lubin",
       "away": "Wisla Krakow",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1091242,10 +1091242,10 @@
       "home": "Audace Cerigno",
       "away": "Sorrento Calcio",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1101580,7 +1101580,7 @@
       "league": "İN1",
       "home": "Peterborough",
       "away": "Oxford",
-      "mbs": 2,
+      "mbs": 3,
       "status": 0,
       "score": {
         "home": null,
@@ -1124268,14 +1124268,14 @@
       "home": "Varea",
       "away": "Yagüe",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.24,
@@ -1127161,7 +1127161,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1133630,7 +1133630,7 @@
       "status": 3,
       "score": {
         "home": "2",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "2",
