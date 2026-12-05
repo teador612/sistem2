@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-05T03:16:02.028Z",
+  "updatedAt": "2026-12-05T03:46:11.922Z",
   "matches": [
     {
       "code": "5847028",
@@ -1090999,8 +1090999,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
-        "away": "2"
+        "home": "2",
+        "away": "3"
       },
       "halfTimeScore": {
         "home": null,
@@ -1091146,7 +1091146,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
+        "home": "3",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1091487,14 +1091487,14 @@
       "home": "Caerau Ely",
       "away": "Carmarthen",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.13,
@@ -1091683,14 +1091683,14 @@
       "home": "Caerphilly Ath",
       "away": "Swansea Univers",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.91,
@@ -1092369,7 +1092369,7 @@
       "home": "Universitario",
       "away": "Sport Huancayo",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "1"
@@ -1139497,6 +1139497,104 @@
         "iy2": 3.65
       },
       "openingRecordedAt": "2026-12-05T03:16:02.027Z"
+    },
+    {
+      "code": "4571965",
+      "week": 24148,
+      "date": "06.12.2026",
+      "time": "15:00",
+      "league": "ETH",
+      "home": "Sheger Ketema",
+      "away": "Sidama Bunna",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.72,
+        "msX": 2.31,
+        "ms2": 2.25,
+        "cs1X": 1.24,
+        "cs12": 1.23,
+        "csX2": 1.14,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.19,
+        "kgYok": 1.27,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.72,
+        "au15Ust": 1.5,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 3.71,
+        "iyX": 1.52,
+        "iy2": 3.15
+      },
+      "openingRecordedAt": "2026-12-05T03:46:11.921Z"
+    },
+    {
+      "code": "4571967",
+      "week": 24148,
+      "date": "06.12.2026",
+      "time": "18:00",
+      "league": "ETH",
+      "home": "Negele Arsi Ke",
+      "away": "Awassa Kenema",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.02,
+        "msX": 2.39,
+        "ms2": 3,
+        "cs1X": 1.11,
+        "cs12": 1.21,
+        "csX2": 1.31,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.06,
+        "kgYok": 1.31,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.85,
+        "au15Ust": 1.41,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.8,
+        "iyX": 1.57,
+        "iy2": 3.94
+      },
+      "openingRecordedAt": "2026-12-05T03:46:11.921Z"
     }
   ]
 }
