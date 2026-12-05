@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-05T09:01:30.567Z",
+  "updatedAt": "2026-12-05T09:31:34.146Z",
   "matches": [
     {
       "code": "5847028",
@@ -1093300,7 +1093300,7 @@
       "home": "Seoul E-Land",
       "away": "Daegu",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "2"
@@ -1093349,14 +1093349,14 @@
       "home": "Persijap",
       "away": "Arema",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.98,
@@ -1093447,10 +1093447,10 @@
       "home": "Bihor",
       "away": "Metaloglobus",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1093496,10 +1093496,10 @@
       "home": "Dumbravita",
       "away": "Metalul Buzau",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1093545,10 +1093545,10 @@
       "home": "Csm Resita",
       "away": "Cs Dinamo Bucur",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1093594,10 +1093594,10 @@
       "home": "Ştefaneşti",
       "away": "Asa Targu Mureş",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1093643,10 +1093643,10 @@
       "home": "Ramnicu Valcea",
       "away": "Viitorul Şelimb",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1093692,10 +1093692,10 @@
       "home": "Cetatea",
       "away": "Afumati",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1134852,7 +1134852,7 @@
       "home": "Aguilas",
       "away": "Dynamic Herb Ce",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1143172,6 +1143172,55 @@
         "iy2": 3.43
       },
       "openingRecordedAt": "2026-12-05T08:01:34.343Z"
+    },
+    {
+      "code": "4526474",
+      "week": 24148,
+      "date": "05.12.2026",
+      "time": "18:00",
+      "league": "GANA",
+      "home": "Aduana Stars",
+      "away": "Dreams",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.33,
+        "msX": 3.02,
+        "ms2": 6.08,
+        "cs1X": 1,
+        "cs12": 1.09,
+        "csX2": 1.9,
+        "au25Alt": 1.42,
+        "au25Ust": 1.84,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.9,
+        "kgYok": 1.38,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.75,
+        "iyX": 1.95,
+        "iy2": 6.16
+      },
+      "openingRecordedAt": "2026-12-05T09:31:34.145Z"
     }
   ]
 }
