@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24148,
-  "updatedAt": "2026-12-05T02:46:10.624Z",
+  "updatedAt": "2026-12-05T03:16:02.028Z",
   "matches": [
     {
       "code": "5847028",
@@ -1086636,10 +1086636,10 @@
       "home": "Kustosija",
       "away": "Radnik Sesvete",
       "mbs": 3,
-      "status": 0,
+      "status": 9,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1088939,14 +1088939,14 @@
       "home": "Township Rolle",
       "away": "Enesia",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.47,
@@ -1101580,7 +1101580,7 @@
       "league": "İN1",
       "home": "Peterborough",
       "away": "Oxford",
-      "mbs": 2,
+      "mbs": 3,
       "status": 0,
       "score": {
         "home": null,
@@ -1131912,14 +1131912,14 @@
       "home": "Orapa United",
       "away": "Nico United",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.46,
@@ -1139448,6 +1139448,55 @@
         "iy2": 2.6
       },
       "openingRecordedAt": "2026-12-05T02:46:10.624Z"
+    },
+    {
+      "code": "4571968",
+      "week": 24148,
+      "date": "05.12.2026",
+      "time": "16:00",
+      "league": "ETH",
+      "home": "Bahardar",
+      "away": "Cbe",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.25,
+        "msX": 2.29,
+        "ms2": 2.73,
+        "cs1X": 1.14,
+        "cs12": 1.23,
+        "csX2": 1.23,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.11,
+        "kgYok": 1.29,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.78,
+        "au15Ust": 1.46,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 3.1,
+        "iyX": 1.53,
+        "iy2": 3.65
+      },
+      "openingRecordedAt": "2026-12-05T03:16:02.027Z"
     }
   ]
 }
