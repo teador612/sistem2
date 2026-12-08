@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-08T12:16:21.305Z",
+  "updatedAt": "2026-12-08T12:31:41.206Z",
   "matches": [
     {
       "code": "5847028",
@@ -1151025,7 +1151025,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1151071,14 +1151071,14 @@
       "home": "Benevento",
       "away": "Padova",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.34,
@@ -1151122,7 +1151122,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1160187,7 +1160187,7 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "2",
+        "home": "4",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1160236,8 +1160236,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1160283,10 +1160283,10 @@
       "home": "Recreativo Hue",
       "away": "Dos Hermanas 19",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1160381,7 +1160381,7 @@
       "home": "Pozoblanco",
       "away": "Chiclana",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1160531,7 +1160531,7 @@
       "status": 3,
       "score": {
         "home": "2",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1160577,14 +1160577,14 @@
       "home": "Churriana De L",
       "away": "Atletico Mancha",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.69,
@@ -1160628,7 +1160628,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1162189,7 +1162189,7 @@
       "code": "4530754",
       "week": 24149,
       "date": "08.12.2026",
-      "time": "14:00",
+      "time": "14:04",
       "league": "İSTL",
       "home": "Almeria Ii",
       "away": "Ciudad De Torre",
@@ -1162197,7 +1162197,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1162831,9 +1162831,9 @@
       "home": "Malaga B",
       "away": "Torre Del Mar",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1163262,6 +1163262,153 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-08T11:16:14.585Z"
+    },
+    {
+      "code": "4571257",
+      "week": 24149,
+      "date": "09.12.2026",
+      "time": "15:15",
+      "league": "LUBN",
+      "home": "Tadamon Tyre",
+      "away": "Hikma",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.59,
+        "msX": 2.87,
+        "ms2": 1.95,
+        "cs1X": 1.34,
+        "cs12": 1.12,
+        "csX2": 1.17,
+        "au25Alt": 1.56,
+        "au25Ust": 1.65,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.49,
+        "kgYok": 1.72,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-08T12:31:41.205Z"
+    },
+    {
+      "code": "4556547",
+      "week": 24149,
+      "date": "09.12.2026",
+      "time": "16:00",
+      "league": "RUA",
+      "home": "Gorilla",
+      "away": "As Kigali",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.86,
+        "msX": 2.5,
+        "ms2": 3.22,
+        "cs1X": 1.08,
+        "cs12": 1.18,
+        "csX2": 1.38,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-08T12:31:41.205Z"
+    },
+    {
+      "code": "4546137",
+      "week": 24149,
+      "date": "10.12.2026",
+      "time": "22:00",
+      "league": "CZYR",
+      "home": "Mc Alger",
+      "away": "Es Setif",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.33,
+        "msX": 3.27,
+        "ms2": 5.33,
+        "cs1X": 1,
+        "cs12": 1.06,
+        "csX2": 1.9,
+        "au25Alt": 1.38,
+        "au25Ust": 1.92,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.01,
+        "kgYok": 1.34,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.38,
+        "au15Ust": 1.21,
+        "au35Alt": 1,
+        "au35Ust": 3.51,
+        "gol01": 2.39,
+        "gol23": 1.7,
+        "gol46": 4.32,
+        "gol7": 23.15,
+        "iy1": 1.84,
+        "iyX": 1.87,
+        "iy2": 5.91
+      },
+      "openingRecordedAt": "2026-12-08T12:31:41.206Z"
     }
   ]
 }
