@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-08T15:16:10.635Z",
+  "updatedAt": "2026-12-08T15:46:25.458Z",
   "matches": [
     {
       "code": "5847028",
@@ -1098935,7 +1098935,7 @@
       "home": "Floridsdorfer",
       "away": "Voitsberg",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "5",
         "away": "2"
@@ -1151318,7 +1151318,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1151367,7 +1151367,7 @@
       "mbs": 1,
       "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1151466,7 +1151466,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1151514,7 +1151514,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1159746,7 +1159746,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1159793,10 +1159793,10 @@
       "home": "Team Altamura",
       "away": "Calvina",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1161216,8 +1161216,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1161266,7 +1161266,7 @@
       "status": 3,
       "score": {
         "home": "2",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1161364,7 +1161364,7 @@
       "status": 3,
       "score": {
         "home": "2",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1161412,7 +1161412,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1162981,7 +1162981,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1163029,7 +1163029,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1163997,6 +1163997,398 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-08T15:16:10.634Z"
+    },
+    {
+      "code": "4571258",
+      "week": 24149,
+      "date": "09.12.2026",
+      "time": "15:15",
+      "league": "LUBN",
+      "home": "Tripoli Sc",
+      "away": "Jwaya",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 5.16,
+        "msX": 3.5,
+        "ms2": 1.3,
+        "cs1X": 1.96,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 1.65,
+        "au25Ust": 1.56,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.67,
+        "kgYok": 1.54,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-08T15:46:25.457Z"
+    },
+    {
+      "code": "4581269",
+      "week": 24149,
+      "date": "09.12.2026",
+      "time": "15:15",
+      "league": "SUUD2",
+      "home": "Al-Qwarah",
+      "away": "Afif",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.23,
+        "msX": 3.83,
+        "ms2": 5.71,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.13,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-08T15:46:25.457Z"
+    },
+    {
+      "code": "4572709",
+      "week": 24149,
+      "date": "09.12.2026",
+      "time": "15:35",
+      "league": "SUUD2",
+      "home": "Hottain",
+      "away": "Al-Ain",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.46,
+        "msX": 3.01,
+        "ms2": 1.59,
+        "cs1X": 1.56,
+        "cs12": 1.1,
+        "csX2": 1.05,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-08T15:46:25.457Z"
+    },
+    {
+      "code": "4572710",
+      "week": 24149,
+      "date": "09.12.2026",
+      "time": "15:40",
+      "league": "SUUD2",
+      "home": "Wajj",
+      "away": "Al-Rayyan",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.83,
+        "msX": 2.9,
+        "ms2": 2.81,
+        "cs1X": 1.12,
+        "cs12": 1.12,
+        "csX2": 1.4,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-08T15:46:25.457Z"
+    },
+    {
+      "code": "4556543",
+      "week": 24149,
+      "date": "09.12.2026",
+      "time": "16:00",
+      "league": "RUA",
+      "home": "Marines",
+      "away": "Al Marreekh Omd",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.83,
+        "msX": 2.65,
+        "ms2": 1.94,
+        "cs1X": 1.35,
+        "cs12": 1.16,
+        "csX2": 1.12,
+        "au25Alt": 1.29,
+        "au25Ust": 2.1,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.8,
+        "kgYok": 1.44,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-08T15:46:25.457Z"
+    },
+    {
+      "code": "4556548",
+      "week": 24149,
+      "date": "09.12.2026",
+      "time": "16:00",
+      "league": "RUA",
+      "home": "Sunrise",
+      "away": "Musanze",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.39,
+        "msX": 2.55,
+        "ms2": 2.29,
+        "cs1X": 1.23,
+        "cs12": 1.17,
+        "csX2": 1.2,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-08T15:46:25.457Z"
+    },
+    {
+      "code": "4549988",
+      "week": 24149,
+      "date": "09.12.2026",
+      "time": "16:45",
+      "league": "AFCŞL2",
+      "home": "Gol Gohar Sirj",
+      "away": "Al Muharraq",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.08,
+        "msX": 2.57,
+        "ms2": 2.65,
+        "cs1X": 1.16,
+        "cs12": 1.17,
+        "csX2": 1.29,
+        "au25Alt": 1.3,
+        "au25Ust": 2.09,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.77,
+        "kgYok": 1.47,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.21,
+        "au15Ust": 1.26,
+        "au35Alt": 1,
+        "au35Ust": 3.88,
+        "gol01": 2.21,
+        "gol23": 1.71,
+        "gol46": 4.78,
+        "gol7": 28.5,
+        "iy1": 2.77,
+        "iyX": 1.69,
+        "iy2": 3.4
+      },
+      "openingRecordedAt": "2026-12-08T15:46:25.457Z"
+    },
+    {
+      "code": "4549989",
+      "week": 24149,
+      "date": "09.12.2026",
+      "time": "16:45",
+      "league": "AFCŞL2",
+      "home": "Arkadag",
+      "away": "Al Jazira",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.62,
+        "msX": 2.98,
+        "ms2": 1.89,
+        "cs1X": 1.37,
+        "cs12": 1.11,
+        "csX2": 1.16,
+        "au25Alt": 1.65,
+        "au25Ust": 1.55,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.44,
+        "kgYok": 1.8,
+        "iy15Alt": 1.24,
+        "iy15Ust": 2.26,
+        "au15Alt": 3.1,
+        "au15Ust": 1.08,
+        "au35Alt": 1.17,
+        "au35Ust": 2.56,
+        "gol01": 3.22,
+        "gol23": 1.72,
+        "gol46": 3.24,
+        "gol7": 12.1,
+        "iy1": 3.17,
+        "iyX": 1.92,
+        "iy2": 2.44
+      },
+      "openingRecordedAt": "2026-12-08T15:46:25.457Z"
     }
   ]
 }
