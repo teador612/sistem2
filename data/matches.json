@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-08T20:46:20.434Z",
+  "updatedAt": "2026-12-08T21:16:04.269Z",
   "matches": [
     {
       "code": "5847028",
@@ -880542,10 +880542,10 @@
       "home": "Alvechurch",
       "away": "Bromsgrove Spor",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1152002,14 +1152002,14 @@
       "home": "Chesterfield",
       "away": "Oldham",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.5,
@@ -1152051,14 +1152051,14 @@
       "home": "Accrington",
       "away": "Tranmere",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.92,
@@ -1152100,14 +1152100,14 @@
       "home": "Mk Dons",
       "away": "Chelsea (B)",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.53,
@@ -1152149,14 +1152149,14 @@
       "home": "Stockport",
       "away": "Port Vale",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.38,
@@ -1152198,14 +1152198,14 @@
       "home": "Huddersfield",
       "away": "Newcastle (B)",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.11,
@@ -1152247,14 +1152247,14 @@
       "home": "Oxford",
       "away": "Brentford U21",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "5",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.12,
@@ -1152296,14 +1152296,14 @@
       "home": "Wigan",
       "away": "Doncaster",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.15,
@@ -1152345,14 +1152345,14 @@
       "home": "Cambridge",
       "away": "Exeter",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.52,
@@ -1152394,14 +1152394,14 @@
       "home": "Stevenage",
       "away": "Gillingham",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.7,
@@ -1152443,7 +1152443,7 @@
       "home": "Boreham Wood",
       "away": "Sutton United",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "2"
@@ -1152541,7 +1152541,7 @@
       "home": "Aldershot",
       "away": "Altrincham",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1152590,7 +1152590,7 @@
       "home": "Tonbridge Ange",
       "away": "Braintree",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
@@ -1152639,7 +1152639,7 @@
       "home": "St Albans",
       "away": "Eastbourne Boro",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1152688,10 +1152688,10 @@
       "home": "Blackburn",
       "away": "Norwich",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1152737,7 +1152737,7 @@
       "home": "Qpr",
       "away": "Wolverhampton ",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1152786,10 +1152786,10 @@
       "home": "Macclesfield",
       "away": "Marine",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1152835,10 +1152835,10 @@
       "home": "Harborough Tow",
       "away": "Lynn Town",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1152884,7 +1152884,7 @@
       "home": "Gateshead(Sout",
       "away": "Scarborough Ath",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1152933,10 +1152933,10 @@
       "home": "Whitehawk",
       "away": "Wingate",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1152982,7 +1152982,7 @@
       "home": "Eastleigh",
       "away": "Hornchurch",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1153031,10 +1153031,10 @@
       "home": "Brackley Town",
       "away": "Telford",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
-        "away": "1"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1153080,10 +1153080,10 @@
       "home": "Hereford Fc",
       "away": "Buxton",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1153129,7 +1153129,7 @@
       "home": "Bedford Town",
       "away": "Oxford City",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1153227,7 +1153227,7 @@
       "home": "Hednesford Tow",
       "away": "Merthyr Town",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1153276,7 +1153276,7 @@
       "home": "Worksop Town",
       "away": "Darlington 1883",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "2"
@@ -1153423,7 +1153423,7 @@
       "home": "Dagenham & Red",
       "away": "Dorking Wand.",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "2"
@@ -1153472,10 +1153472,10 @@
       "home": "Hyde",
       "away": "Workington",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "3",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1153521,14 +1153521,14 @@
       "home": "Sholing",
       "away": "Uxbridge",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.17,
@@ -1153570,7 +1153570,7 @@
       "home": "Millwall",
       "away": "Sheffield Utd",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1153619,10 +1153619,10 @@
       "home": "Harrogate",
       "away": "Woking",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1153717,7 +1153717,7 @@
       "home": "Walton And Her",
       "away": "Folkestone Invi",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1153766,9 +1153766,9 @@
       "home": "Southend",
       "away": "Boston United",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1153815,9 +1153815,9 @@
       "home": "Wrexham",
       "away": "Charlton",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1153864,10 +1153864,10 @@
       "home": "Maidenhead Utd",
       "away": "Truro City",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
-        "away": "2"
+        "home": "1",
+        "away": "4"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1153913,7 +1153913,7 @@
       "home": "Spennymoor",
       "away": "Morecambe",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1153962,7 +1153962,7 @@
       "home": "Swansea",
       "away": "Bolton",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1154011,10 +1154011,10 @@
       "home": "Leiston",
       "away": "Halesowen Town",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "3",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "3",
@@ -1154060,7 +1154060,7 @@
       "home": "Malvern Town",
       "away": "Bath City",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1154109,9 +1154109,9 @@
       "home": "Ebbsfleet",
       "away": "Slough Town",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1154158,9 +1154158,9 @@
       "home": "Solihull Moors",
       "away": "Worthing",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1154207,10 +1154207,10 @@
       "home": "Kidderminster",
       "away": "Carlisle",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1154256,10 +1154256,10 @@
       "home": "West Bromwich",
       "away": "Cardiff",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1154305,7 +1154305,7 @@
       "home": "Hartlepool",
       "away": "Forest Green",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1154354,14 +1154354,14 @@
       "home": "Roma",
       "away": "Sporting Cp",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.3,
@@ -1154403,14 +1154403,14 @@
       "home": "Aek",
       "away": "Galatasaray",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.24,
@@ -1154452,14 +1154452,14 @@
       "home": "Barcelona",
       "away": "Manchester City",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.74,
@@ -1154501,14 +1154501,14 @@
       "home": "B.Münih",
       "away": "Slavia Prag",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "1",
-        "away": "2"
+        "home": "2",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "3"
       },
       "openingOdds": {
         "ms1": 1,
@@ -1154550,14 +1154550,14 @@
       "home": "West Ham",
       "away": "Middlesbrough",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.01,
@@ -1154599,14 +1154599,14 @@
       "home": "Napoli",
       "away": "Club Brugge",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.53,
@@ -1154648,14 +1154648,14 @@
       "home": "Birmingham",
       "away": "Watford",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "2",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.33,
@@ -1154697,14 +1154697,14 @@
       "home": "Man. Utd",
       "away": "Rb Leipzig",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.75,
@@ -1154746,14 +1154746,14 @@
       "home": "Aston Villa",
       "away": "Psg",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.16,
@@ -1161704,14 +1161704,14 @@
       "home": "Bolton U21",
       "away": "Blackburn Rover",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "5"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.89,
@@ -1163468,14 +1163468,14 @@
       "home": "Fleetwood Town",
       "away": "Wolverhampton U",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 0,
