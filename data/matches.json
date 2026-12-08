@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-08T21:46:28.810Z",
+  "updatedAt": "2026-12-08T22:16:29.481Z",
   "matches": [
     {
       "code": "5847028",
@@ -1153178,14 +1153178,14 @@
       "home": "Spalding Unite",
       "away": "Radcliffe Borou",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.41,
@@ -1153325,14 +1153325,14 @@
       "home": "Larne Fc",
       "away": "Dungannon",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.3,
@@ -1153374,14 +1153374,14 @@
       "home": "Horsham",
       "away": "Torquay",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.08,
@@ -1153521,10 +1153521,10 @@
       "home": "Sholing",
       "away": "Uxbridge",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "1",
-        "away": "1"
+        "home": "4",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1153668,14 +1153668,14 @@
       "home": "Chesham United",
       "away": "Weston-S-Mare",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.46,
@@ -1154060,7 +1154060,7 @@
       "home": "Malvern Town",
       "away": "Bath City",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1154354,7 +1154354,7 @@
       "home": "Roma",
       "away": "Sporting Cp",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1154403,9 +1154403,9 @@
       "home": "Aek",
       "away": "Galatasaray",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "3"
       },
       "halfTimeScore": {
@@ -1154452,7 +1154452,7 @@
       "home": "Barcelona",
       "away": "Manchester City",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "1"
@@ -1154501,7 +1154501,7 @@
       "home": "B.Münih",
       "away": "Slavia Prag",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "5"
@@ -1154550,7 +1154550,7 @@
       "home": "West Ham",
       "away": "Middlesbrough",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "2"
@@ -1154599,7 +1154599,7 @@
       "home": "Napoli",
       "away": "Club Brugge",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "1"
@@ -1154648,7 +1154648,7 @@
       "home": "Birmingham",
       "away": "Watford",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "3"
@@ -1154697,7 +1154697,7 @@
       "home": "Man. Utd",
       "away": "Rb Leipzig",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1154746,7 +1154746,7 @@
       "home": "Aston Villa",
       "away": "Psg",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
