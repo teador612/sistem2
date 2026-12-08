@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-08T22:16:29.481Z",
+  "updatedAt": "2026-12-08T23:16:15.575Z",
   "matches": [
     {
       "code": "5847028",
@@ -1154795,10 +1154795,10 @@
       "home": "Real Cartagena",
       "away": "Envigado",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1154844,10 +1154844,10 @@
       "home": "Universitario",
       "away": "Alianza Lima",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
