@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-08T13:01:41.629Z",
+  "updatedAt": "2026-12-08T13:16:20.776Z",
   "matches": [
     {
       "code": "5847028",
@@ -647792,9 +647792,9 @@
       "home": "Uskok Klis",
       "away": "Jarun",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1151073,7 +1151073,7 @@
       "mbs": 1,
       "status": 3,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1151120,9 +1151120,9 @@
       "home": "Madura United",
       "away": "Bali United",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1160234,7 +1160234,7 @@
       "home": "Athletic Club ",
       "away": "Deportivo Alave",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "2"
@@ -1160479,10 +1160479,10 @@
       "home": "Viking U19",
       "away": "Feyenoord U19",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1160577,9 +1160577,9 @@
       "home": "Churriana De L",
       "away": "Atletico Mancha",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "4",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1160626,10 +1160626,10 @@
       "home": "Mladost Dg",
       "away": "Otrant",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1160675,7 +1160675,7 @@
       "home": "Badalona (K)",
       "away": "Valencia (K)",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1160775,7 +1160775,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1160871,10 +1160871,10 @@
       "home": "Kalaa Sport",
       "away": "Kasserine",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1160922,7 +1160922,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1160971,7 +1160971,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1161018,10 +1161018,10 @@
       "home": "Stade Gabesien",
       "away": "Olympique Du Ke",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1161165,10 +1161165,10 @@
       "home": "As Roma U19",
       "away": "Sporting Cp U19",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1162292,14 +1162292,14 @@
       "home": "Safa",
       "away": "Mabarra",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.11,
@@ -1162929,10 +1162929,10 @@
       "home": "Club Sportif K",
       "away": "Us Ksour Sef",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1163409,6 +1163409,55 @@
         "iy2": 5.91
       },
       "openingRecordedAt": "2026-12-08T12:31:41.206Z"
+    },
+    {
+      "code": "4538148",
+      "week": 24149,
+      "date": "10.12.2026",
+      "time": "15:30",
+      "league": "MSR2",
+      "home": "Haras El Hodoo",
+      "away": "Tersana",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.05,
+        "msX": 2.32,
+        "ms2": 3.05,
+        "cs1X": 1.1,
+        "cs12": 1.23,
+        "csX2": 1.3,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.98,
+        "kgYok": 1.35,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.91,
+        "au15Ust": 1.38,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-08T13:16:20.776Z"
     }
   ]
 }
