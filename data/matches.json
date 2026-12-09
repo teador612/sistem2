@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T10:46:14.393Z",
+  "updatedAt": "2026-12-09T11:01:51.979Z",
   "matches": [
     {
       "code": "5847028",
@@ -1155089,10 +1155089,10 @@
       "home": "Siarka Tarnobr",
       "away": "Rzeszow",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1161753,7 +1161753,7 @@
       "home": "Gamba Osaka",
       "away": "Urawa",
       "mbs": 2,
-      "status": 3,
+      "status": 5,
       "score": {
         "home": "1",
         "away": "1"
@@ -1161804,7 +1161804,7 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1161851,14 +1161851,14 @@
       "home": "Kawasaki",
       "away": "Yokohama Marino",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.76,
@@ -1161900,14 +1161900,14 @@
       "home": "Kashima",
       "away": "Cerezo Osaka",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.41,
@@ -1161949,14 +1161949,14 @@
       "home": "Kashiwa",
       "away": "Fagiano Okayama",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.55,
@@ -1161998,14 +1161998,14 @@
       "home": "Yokohama Fc",
       "away": "Fc Tokyo",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 5.31,
@@ -1162047,14 +1162047,14 @@
       "home": "Vissel Kobe",
       "away": "Shimizu",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.47,
@@ -1162096,14 +1162096,14 @@
       "home": "Kyoto Sanga",
       "away": "Hiroshima",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 3.41,
@@ -1163566,14 +1163566,14 @@
       "home": "Kaohsiung Atta",
       "away": "Tainan City",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.96,
@@ -1163860,14 +1163860,14 @@
       "home": "Seoul E-Land",
       "away": "Gwangju",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.17,
