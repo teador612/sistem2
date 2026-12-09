@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T16:01:38.170Z",
+  "updatedAt": "2026-12-09T16:16:13.677Z",
   "matches": [
     {
       "code": "5847028",
@@ -1123680,7 +1123680,7 @@
       "home": "Avia Swidnik",
       "away": "Gornik Zabrze",
       "mbs": 3,
-      "status": 4,
+      "status": 5,
       "score": {
         "home": "1",
         "away": "1"
@@ -1155383,7 +1155383,7 @@
       "home": "Rio Ave U23",
       "away": "Marítimo U23",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1162439,14 +1162439,14 @@
       "home": "Atk Mohun Baga",
       "away": "Bengaluru",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.7,
@@ -1162537,10 +1162537,10 @@
       "home": "Khalidiya",
       "away": "Al-Kuwait",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1164399,7 +1164399,7 @@
       "home": "Sporting Lagos",
       "away": "Enugu Rangers",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1165379,14 +1165379,14 @@
       "home": "Vfb Stuttgart ",
       "away": "Lille U19",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.54,
@@ -1165428,7 +1165428,7 @@
       "home": "Liverpool Fc U",
       "away": "Porto U19",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1165479,7 +1165479,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1166359,10 +1166359,10 @@
       "home": "Psv Eindhoven ",
       "away": "Atl Madrid U19",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "2",
