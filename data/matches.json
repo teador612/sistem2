@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T16:46:14.081Z",
+  "updatedAt": "2026-12-09T17:01:51.679Z",
   "matches": [
     {
       "code": "5847028",
@@ -950171,14 +950171,14 @@
       "home": "Azam Fc",
       "away": "Mashujaa",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.09,
@@ -1155383,9 +1155383,9 @@
       "home": "Rio Ave U23",
       "away": "Marítimo U23",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "1",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1159989,10 +1159989,10 @@
       "home": "Deportivo De L",
       "away": "Real Sociedad (",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1162488,14 +1162488,14 @@
       "home": "Al Rayyan",
       "away": "Al Taawon",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.55,
@@ -1162537,14 +1162537,14 @@
       "home": "Khalidiya",
       "away": "Al-Kuwait",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.12,
@@ -1162735,7 +1162735,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1164399,7 +1164399,7 @@
       "home": "Sporting Lagos",
       "away": "Enugu Rangers",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1164448,14 +1164448,14 @@
       "home": "Al Nahda",
       "away": "Al Faisaly Amma",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.9,
@@ -1164497,14 +1164497,14 @@
       "home": "Al Wahda",
       "away": "Nasaf Qarshi",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.03,
@@ -1165428,7 +1165428,7 @@
       "home": "Liverpool Fc U",
       "away": "Porto U19",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "3"
@@ -1166359,10 +1166359,10 @@
       "home": "Psv Eindhoven ",
       "away": "Atl Madrid U19",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
-        "away": "3"
+        "away": "4"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1166410,7 +1166410,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
