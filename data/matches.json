@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T03:46:22.898Z",
+  "updatedAt": "2026-12-09T04:16:12.638Z",
   "matches": [
     {
       "code": "5847028",
@@ -1162390,14 +1162390,14 @@
       "home": "Inac Kobe Leon",
       "away": "Albirex Niigata",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.81,
