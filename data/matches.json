@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T16:31:27.410Z",
+  "updatedAt": "2026-12-09T16:46:14.081Z",
   "matches": [
     {
       "code": "5847028",
@@ -1123680,7 +1123680,7 @@
       "home": "Avia Swidnik",
       "away": "Gornik Zabrze",
       "mbs": 3,
-      "status": 5,
+      "status": 6,
       "score": {
         "home": "1",
         "away": "1"
@@ -1162733,10 +1162733,10 @@
       "home": "Gasogi United",
       "away": "Rayon Sports",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1164450,8 +1164450,8 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1165431,7 +1165431,7 @@
       "status": 3,
       "score": {
         "home": "2",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1165477,14 +1165477,14 @@
       "home": "Benfica U19",
       "away": "Dinamo Zagreb U",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.27,
@@ -1166408,9 +1166408,9 @@
       "home": "Paok U19",
       "away": "Hoffenheim U19",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
