@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T14:01:43.943Z",
+  "updatedAt": "2026-12-09T14:16:06.916Z",
   "matches": [
     {
       "code": "5847028",
@@ -1155285,14 +1155285,14 @@
       "home": "Bhayangkara Su",
       "away": "Garudayaksa",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.42,
@@ -1163272,7 +1163272,7 @@
       "home": "Tadamon Tyre",
       "away": "Hikma",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1163321,10 +1163321,10 @@
       "home": "Gorilla",
       "away": "As Kigali",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "0"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1163615,7 +1163615,7 @@
       "home": "Es Tunis",
       "away": "Es Hammam-Souss",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1164007,10 +1164007,10 @@
       "home": "Tripoli Sc",
       "away": "Jwaya",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1164056,7 +1164056,7 @@
       "home": "Al-Qwarah",
       "away": "Afif",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "3"
@@ -1164203,7 +1164203,7 @@
       "home": "Marines",
       "away": "Al Marreekh Omd",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1165036,7 +1165036,7 @@
       "home": "Mbarara City",
       "away": "Express",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1165232,9 +1165232,9 @@
       "home": "Police",
       "away": "Maroons",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1166114,7 +1166114,7 @@
       "home": "Arsenal Fc U19",
       "away": "Real Madrid U19",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1166312,7 +1166312,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
