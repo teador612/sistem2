@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T01:16:19.869Z",
+  "updatedAt": "2026-12-09T02:16:10.352Z",
   "matches": [
     {
       "code": "5847028",
@@ -1154893,14 +1154893,14 @@
       "home": "America De Cal",
       "away": "Bucaramanga",
       "mbs": 3,
-      "status": 0,
+      "status": 2,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.79,
@@ -1154942,14 +1154942,14 @@
       "home": "Los Millionari",
       "away": "Deportivo Cali",
       "mbs": 3,
-      "status": 0,
+      "status": 2,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.27,
@@ -1161118,7 +1161118,7 @@
       "mbs": 3,
       "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "2"
       },
       "halfTimeScore": {
