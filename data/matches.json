@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T08:46:13.984Z",
+  "updatedAt": "2026-12-09T09:16:15.435Z",
   "matches": [
     {
       "code": "5847028",
@@ -1161753,10 +1161753,10 @@
       "home": "Gamba Osaka",
       "away": "Urawa",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1163517,9 +1163517,9 @@
       "home": "Air Source",
       "away": "Taiwan Power Co",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
