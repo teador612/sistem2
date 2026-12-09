@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T15:46:24.908Z",
+  "updatedAt": "2026-12-09T16:01:38.170Z",
   "matches": [
     {
       "code": "5847028",
@@ -950171,10 +950171,10 @@
       "home": "Azam Fc",
       "away": "Mashujaa",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1123680,10 +1123680,10 @@
       "home": "Avia Swidnik",
       "away": "Gornik Zabrze",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1155383,14 +1155383,14 @@
       "home": "Rio Ave U23",
       "away": "Marítimo U23",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.23,
@@ -1162488,10 +1162488,10 @@
       "home": "Al Rayyan",
       "away": "Al Taawon",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1164399,14 +1164399,14 @@
       "home": "Sporting Lagos",
       "away": "Enugu Rangers",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.81,
@@ -1164448,10 +1164448,10 @@
       "home": "Al Nahda",
       "away": "Al Faisaly Amma",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1164497,10 +1164497,10 @@
       "home": "Al Wahda",
       "away": "Nasaf Qarshi",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1165428,14 +1165428,14 @@
       "home": "Liverpool Fc U",
       "away": "Porto U19",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.56,
@@ -1165477,10 +1165477,10 @@
       "home": "Benfica U19",
       "away": "Dinamo Zagreb U",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1166212,7 +1166212,7 @@
       "home": "Tafic Fc",
       "away": "Bdf Xi",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1166310,7 +1166310,7 @@
       "home": "Fiorentina U19",
       "away": "Dinamo Tbilisi ",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1166359,14 +1166359,14 @@
       "home": "Psv Eindhoven ",
       "away": "Atl Madrid U19",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "1",
-        "away": "1"
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 2.77,
