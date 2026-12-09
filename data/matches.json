@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T11:01:51.979Z",
+  "updatedAt": "2026-12-09T11:16:02.714Z",
   "matches": [
     {
       "code": "5847028",
@@ -1155138,10 +1155138,10 @@
       "home": "Estoril U23",
       "away": "Estrela U23",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1161805,7 +1161805,7 @@
       "status": 3,
       "score": {
         "home": "3",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1161851,7 +1161851,7 @@
       "home": "Kawasaki",
       "away": "Yokohama Marino",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "2"
@@ -1161902,7 +1161902,7 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1161949,9 +1161949,9 @@
       "home": "Kashiwa",
       "away": "Fagiano Okayama",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1162047,7 +1162047,7 @@
       "home": "Vissel Kobe",
       "away": "Shimizu",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1162096,7 +1162096,7 @@
       "home": "Kyoto Sanga",
       "away": "Hiroshima",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1163566,9 +1163566,9 @@
       "home": "Kaohsiung Atta",
       "away": "Tainan City",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1163860,7 +1163860,7 @@
       "home": "Seoul E-Land",
       "away": "Gwangju",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
