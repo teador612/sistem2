@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T19:01:42.907Z",
+  "updatedAt": "2026-12-09T19:16:15.410Z",
   "matches": [
     {
       "code": "5847028",
@@ -1155579,7 +1155579,7 @@
       "home": "Eibar (K)",
       "away": "Logrono (K)",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1155628,7 +1155628,7 @@
       "home": "Al Zamalek Cai",
       "away": "Masryal Masry P",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1155726,7 +1155726,7 @@
       "home": "Verona",
       "away": "Avellino",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1155775,7 +1155775,7 @@
       "home": "Modern Sc",
       "away": "Al Qanah",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1155873,10 +1155873,10 @@
       "home": "Palermo",
       "away": "Cremonese",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1155922,10 +1155922,10 @@
       "home": "Catanzaro",
       "away": "Virtus Entella",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1155973,7 +1155973,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1156020,10 +1156020,10 @@
       "home": "Arezzo",
       "away": "Cesena",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1156069,10 +1156069,10 @@
       "home": "Empoli",
       "away": "Sudtirol",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1159989,7 +1159989,7 @@
       "home": "Deportivo De L",
       "away": "Real Sociedad (",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "2"
@@ -1163909,14 +1163909,14 @@
       "home": "Mixco",
       "away": "Municipal",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.16,
@@ -1166506,14 +1166506,14 @@
       "home": "Stabaek U19",
       "away": "Hjk U19",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.76,
