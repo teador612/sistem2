@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T15:16:12.643Z",
+  "updatedAt": "2026-12-09T15:46:24.908Z",
   "matches": [
     {
       "code": "5847028",
@@ -1155385,7 +1155385,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1164301,7 +1164301,7 @@
       "home": "Gol Gohar Sirj",
       "away": "Al Muharraq",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1164350,9 +1164350,9 @@
       "home": "Arkadag",
       "away": "Al Jazira",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1164402,7 +1164402,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1165430,8 +1165430,8 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1166361,8 +1166361,8 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1166408,10 +1166408,10 @@
       "home": "Paok U19",
       "away": "Hoffenheim U19",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1167329,6 +1167329,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-09T14:46:20.371Z"
+    },
+    {
+      "code": "4577313",
+      "week": 24149,
+      "date": "10.12.2026",
+      "time": "15:00",
+      "league": "AFCAKŞ",
+      "home": "Johor Dt",
+      "away": "Shan United",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.14,
+        "msX": 6.31,
+        "ms2": 4.68,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.91,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.23,
+        "kgYok": 2.29,
+        "iy15Alt": 1.97,
+        "iy15Ust": 1.35,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 2.25,
+        "au35Ust": 1.24,
+        "gol01": 11.65,
+        "gol23": 2.76,
+        "gol46": 2.19,
+        "gol7": 2.65,
+        "iy1": 1.31,
+        "iyX": 3.08,
+        "iy2": 6.18
+      },
+      "openingRecordedAt": "2026-12-09T15:46:24.907Z"
     }
   ]
 }
