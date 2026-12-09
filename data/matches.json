@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-09T17:16:19.818Z",
+  "updatedAt": "2026-12-09T17:31:29.502Z",
   "matches": [
     {
       "code": "5847028",
@@ -1123729,10 +1123729,10 @@
       "home": "Amazulu",
       "away": "Milford",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1155435,7 +1155435,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1162733,14 +1162733,14 @@
       "home": "Gasogi United",
       "away": "Rayon Sports",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.44,
@@ -1164549,7 +1164549,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "4"
       },
       "halfTimeScore": {
         "home": null,
@@ -1166408,7 +1166408,7 @@
       "home": "Paok U19",
       "away": "Hoffenheim U19",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "2"
