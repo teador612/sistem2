@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-11T22:31:21.721Z",
+  "updatedAt": "2026-12-12T01:16:21.150Z",
   "matches": [
     {
       "code": "5847028",
@@ -1170769,14 +1170769,14 @@
       "home": "Aurora",
       "away": "Blooming",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.19,
@@ -1170818,14 +1170818,14 @@
       "home": "The Strongest",
       "away": "Guabira",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.17,
@@ -1170867,10 +1170867,10 @@
       "home": "Oriente Petrol",
       "away": "Real Oruro",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1181108,10 +1181108,10 @@
       "home": "Zamora",
       "away": "Barakaldo",
       "mbs": 3,
-      "status": 0,
+      "status": 9,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1197327,10 +1197327,10 @@
       "home": "Pumas Unam (K)",
       "away": "América (K)",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1206441,14 +1206441,14 @@
       "home": "Montrose (K)",
       "away": "Hibernian (K)",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "4"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 17.15,
@@ -1206492,8 +1206492,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1206588,14 +1206588,14 @@
       "home": "Talleres De Co",
       "away": "Boca Juniors (K",
       "mbs": 3,
-      "status": 1,
+      "status": 4,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.97,
@@ -1210116,10 +1210116,10 @@
       "home": "Puertos Las Pa",
       "away": "Las Palmas U19",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1215349,6 +1215349,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-11T21:01:37.945Z"
+    },
+    {
+      "code": "4526491",
+      "week": 24149,
+      "date": "12.12.2026",
+      "time": "18:00",
+      "league": "GANA",
+      "home": "Vision",
+      "away": "Samatex",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.71,
+        "msX": 2.62,
+        "ms2": 3.54,
+        "cs1X": 1.05,
+        "cs12": 1.16,
+        "csX2": 1.47,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2,
+        "kgYok": 1.34,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.01,
+        "au15Ust": 1.33,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.4,
+        "iyX": 1.65,
+        "iy2": 4.45
+      },
+      "openingRecordedAt": "2026-12-12T01:16:21.149Z"
     }
   ]
 }
