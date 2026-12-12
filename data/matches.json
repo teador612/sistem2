@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-12T22:16:20.143Z",
+  "updatedAt": "2026-12-12T22:31:24.103Z",
   "matches": [
     {
       "code": "5847028",
@@ -1184538,7 +1184538,7 @@
       "home": "Gil Vicente",
       "away": "Sporting Cp",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "4"
@@ -1184587,14 +1184587,14 @@
       "home": "Carabobo",
       "away": "Depor Tachira",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2,
@@ -1184636,14 +1184636,14 @@
       "home": "Delfin",
       "away": "T.Universitario",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.44,
@@ -1202276,14 +1202276,14 @@
       "home": "Orense",
       "away": "Manta",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.12,
@@ -1207813,10 +1207813,10 @@
       "home": "Rosario Centra",
       "away": "River Plate",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1214869,7 +1214869,7 @@
       "home": "Calavera U19",
       "away": "Mosquito U19",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
