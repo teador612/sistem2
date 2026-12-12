@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-12T12:01:39.513Z",
+  "updatedAt": "2026-12-12T12:16:23.072Z",
   "matches": [
     {
       "code": "5847028",
@@ -1172239,9 +1172239,9 @@
       "home": "Basconia",
       "away": "Gernika",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1172288,10 +1172288,10 @@
       "home": "Lamphun Warrio",
       "away": "Prachuap",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1172388,7 +1172388,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1172484,10 +1172484,10 @@
       "home": "Cartagena",
       "away": "Atl Madrid Ii",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1172582,10 +1172582,10 @@
       "home": "Hertha Berlin",
       "away": "Darmstadt",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1172682,7 +1172682,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1197964,7 +1197964,7 @@
       "home": "Feirense",
       "away": "Leiria",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1198065,7 +1198065,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1206784,7 +1206784,7 @@
       "home": "Mathare",
       "away": "Nairobi United",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "2"
@@ -1206833,7 +1206833,7 @@
       "home": "Werder Bremen ",
       "away": "E. Frankfurt (K",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "2"
@@ -1206931,10 +1206931,10 @@
       "home": "Power Dynamos",
       "away": "Kansanshi Dynam",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1206980,10 +1206980,10 @@
       "home": "Struga",
       "away": "Bashkimi Kumano",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1207029,10 +1207029,10 @@
       "home": "Ulinzi Stars",
       "away": "Kcb",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1209283,10 +1209283,10 @@
       "home": "Gagra",
       "away": "Dinamo Batumi",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1210363,8 +1210363,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1210410,10 +1210410,10 @@
       "home": "Binh Phuoc",
       "away": "Ttbd Phu Dong",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1210459,7 +1210459,7 @@
       "home": "Badalona U19",
       "away": "Real Zaragoza U",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "1"
@@ -1210508,10 +1210508,10 @@
       "home": "Van Hoa Hai Ph",
       "away": "Bac Ninh",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1210557,7 +1210557,7 @@
       "home": "Real Unión De ",
       "away": "Villaverde Nort",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
@@ -1210606,7 +1210606,7 @@
       "home": "Phrae United",
       "away": "Satun",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1210804,7 +1210804,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1211047,10 +1211047,10 @@
       "home": "Nottingham For",
       "away": "Sunderland (K)",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1215555,10 +1215555,10 @@
       "home": "Hatayspor",
       "away": "Adana Demirspor",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "2",
