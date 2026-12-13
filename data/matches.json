@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-13T22:46:12.285Z",
+  "updatedAt": "2026-12-13T23:01:31.431Z",
   "matches": [
     {
       "code": "5847028",
@@ -1193995,14 +1193995,14 @@
       "home": "Alianza Lima",
       "away": "Universitario",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.87,
