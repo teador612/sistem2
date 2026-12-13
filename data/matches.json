@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-13T23:01:31.431Z",
+  "updatedAt": "2026-12-13T23:16:11.600Z",
   "matches": [
     {
       "code": "5847028",
@@ -1193995,7 +1193995,7 @@
       "home": "Alianza Lima",
       "away": "Universitario",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1208352,10 +1208352,10 @@
       "home": "Colon Santa Fe",
       "away": "Deportivo Madry",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1213889,9 +1213889,9 @@
       "home": "Colo Colo",
       "away": "Univ. De Şili",
       "mbs": 3,
-      "status": 3,
+      "status": 7,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1214722,14 +1214722,14 @@
       "home": "Marathon",
       "away": "Depor Motagua",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.99,
