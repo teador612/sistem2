@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T09:01:47.045Z",
+  "updatedAt": "2026-12-14T09:16:25.577Z",
   "matches": [
     {
       "code": "5847028",
@@ -1226531,10 +1226531,10 @@
       "home": "Yangon United",
       "away": "Shan United",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
