@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T05:16:16.733Z",
+  "updatedAt": "2026-12-14T07:01:46.803Z",
   "matches": [
     {
       "code": "5847028",
@@ -1226521,6 +1226521,153 @@
         "iy2": 10.35
       },
       "openingRecordedAt": "2026-12-14T05:16:16.732Z"
+    },
+    {
+      "code": "4571896",
+      "week": 24149,
+      "date": "14.12.2026",
+      "time": "12:00",
+      "league": "MYN",
+      "home": "Yangon United",
+      "away": "Shan United",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.16,
+        "msX": 3,
+        "ms2": 2.21,
+        "cs1X": 1.25,
+        "cs12": 1.11,
+        "csX2": 1.26,
+        "au25Alt": 1.9,
+        "au25Ust": 1.39,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.31,
+        "kgYok": 2.07,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-14T07:01:46.803Z"
+    },
+    {
+      "code": "4572715",
+      "week": 24149,
+      "date": "14.12.2026",
+      "time": "15:25",
+      "league": "SUUD2",
+      "home": "Afif",
+      "away": "Wajj",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.7,
+        "msX": 2.84,
+        "ms2": 1.6,
+        "cs1X": 1.55,
+        "cs12": 1.12,
+        "csX2": 1,
+        "au25Alt": 1.41,
+        "au25Ust": 1.84,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.71,
+        "kgYok": 1.52,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-14T07:01:46.803Z"
+    },
+    {
+      "code": "4552325",
+      "week": 24149,
+      "date": "14.12.2026",
+      "time": "18:00",
+      "league": "NIJ",
+      "home": "Inter Lagos",
+      "away": "Rivers United",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.7,
+        "msX": 3.11,
+        "ms2": 1.53,
+        "cs1X": 1.63,
+        "cs12": 1.09,
+        "csX2": 1,
+        "au25Alt": 1.61,
+        "au25Ust": 1.59,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.55,
+        "kgYok": 1.65,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-14T07:01:46.803Z"
     }
   ]
 }
