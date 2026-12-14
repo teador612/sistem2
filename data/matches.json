@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T08:01:48.341Z",
+  "updatedAt": "2026-12-14T08:31:14.714Z",
   "matches": [
     {
       "code": "5847028",
@@ -1205657,10 +1205657,10 @@
       "home": "Psim Yogyakart",
       "away": "Arema",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1208401,10 +1208401,10 @@
       "home": "Persita Tanger",
       "away": "Bhayangkara Sur",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
