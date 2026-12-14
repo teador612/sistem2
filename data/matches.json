@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T12:46:06.622Z",
+  "updatedAt": "2026-12-14T13:01:45.483Z",
   "matches": [
     {
       "code": "5847028",
@@ -1208450,14 +1208450,14 @@
       "home": "Persik",
       "away": "Persijap",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.17,
@@ -1214036,14 +1214036,14 @@
       "home": "Tero Sasana",
       "away": "Chiangmai Unite",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.72,
@@ -1225012,10 +1225012,10 @@
       "home": "As Slimane",
       "away": "El Makarem De M",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1225110,10 +1225110,10 @@
       "home": "Police Fc",
       "away": "Gasogi United",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1225257,10 +1225257,10 @@
       "home": "Kampala City",
       "away": "Entebbe Uppc",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1226041,10 +1226041,10 @@
       "home": "Kataka",
       "away": "Ntugasaze",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1226090,10 +1226090,10 @@
       "home": "As Gabes",
       "away": "Us Tataouine",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1226139,10 +1226139,10 @@
       "home": "Beni Khalled",
       "away": "As Agareb",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1226384,10 +1226384,10 @@
       "home": "Police",
       "away": "Bul",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1231764,6 +1231764,55 @@
         "iy2": 2.41
       },
       "openingRecordedAt": "2026-12-14T12:46:06.622Z"
+    },
+    {
+      "code": "4572895",
+      "week": 24149,
+      "date": "15.12.2026",
+      "time": "15:10",
+      "league": "SUUD2",
+      "home": "Al-Kawkab",
+      "away": "Al Shoalah",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.89,
+        "msX": 2.9,
+        "ms2": 2.69,
+        "cs1X": 1.15,
+        "cs12": 1.12,
+        "csX2": 1.37,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-14T13:01:45.483Z"
     }
   ]
 }
