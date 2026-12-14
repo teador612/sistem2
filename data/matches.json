@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T12:16:06.779Z",
+  "updatedAt": "2026-12-14T12:31:29.662Z",
   "matches": [
     {
       "code": "5847028",
@@ -1208452,7 +1208452,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1219181,10 +1219181,10 @@
       "home": "Ethiopian Insu",
       "away": "Hadiya Hosaena",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1225845,10 +1225845,10 @@
       "home": "Tripoli Sc",
       "away": "Nejmeh",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1225894,10 +1225894,10 @@
       "home": "Al-Rayyan",
       "away": "Al-Qwarah",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1225943,10 +1225943,10 @@
       "home": "Al-Qalah",
       "away": "Al Qotah",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1226335,10 +1226335,10 @@
       "home": "Ansar",
       "away": "Mabarra",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1226580,10 +1226580,10 @@
       "home": "Afif",
       "away": "Wajj",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1231421,6 +1231421,202 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-14T11:46:22.827Z"
+    },
+    {
+      "code": "4585332",
+      "week": 24149,
+      "date": "15.12.2026",
+      "time": "16:00",
+      "league": "TUN2",
+      "home": "Ariana",
+      "away": "Bouchamma",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.37,
+        "msX": 3.4,
+        "ms2": 5.68,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-14T12:31:29.661Z"
+    },
+    {
+      "code": "4540698",
+      "week": 24149,
+      "date": "15.12.2026",
+      "time": "16:00",
+      "league": "INGPDL",
+      "home": "Wigan Athletic",
+      "away": "Sheffield Wedne",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.85,
+        "msX": 3.58,
+        "ms2": 2.32,
+        "cs1X": 1.22,
+        "cs12": 1.05,
+        "csX2": 1.38,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.11,
+        "kgYok": 2.88,
+        "iy15Alt": 1.66,
+        "iy15Ust": 1.55,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.78,
+        "au35Ust": 1.46,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.23,
+        "iyX": 2.37,
+        "iy2": 2.66
+      },
+      "openingRecordedAt": "2026-12-14T12:31:29.661Z"
+    },
+    {
+      "code": "4585920",
+      "week": 24149,
+      "date": "15.12.2026",
+      "time": "22:45",
+      "league": "KİRLK",
+      "home": "Ballymena",
+      "away": "Linfield",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 5.01,
+        "msX": 3.67,
+        "ms2": 1.29,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-14T12:31:29.661Z"
+    },
+    {
+      "code": "4585921",
+      "week": 24149,
+      "date": "15.12.2026",
+      "time": "22:45",
+      "league": "KİRLK",
+      "home": "Queens Univers",
+      "away": "Cliftonville",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 6.11,
+        "msX": 4.63,
+        "ms2": 1.15,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-14T12:31:29.661Z"
     }
   ]
 }
