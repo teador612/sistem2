@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T03:31:24.996Z",
+  "updatedAt": "2026-12-14T04:16:04.220Z",
   "matches": [
     {
       "code": "5847028",
@@ -1213987,7 +1213987,7 @@
       "home": "Guadalajara",
       "away": "Cruz Azul",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1218985,14 +1218985,14 @@
       "home": "Geita Gold",
       "away": "Jkt Tanzania",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.2,
