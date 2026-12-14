@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T10:01:45.096Z",
+  "updatedAt": "2026-12-14T10:16:29.353Z",
   "matches": [
     {
       "code": "5847028",
@@ -1205659,7 +1205659,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1226531,7 +1226531,7 @@
       "home": "Yangon United",
       "away": "Shan United",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1230588,6 +1230588,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-14T08:01:48.341Z"
+    },
+    {
+      "code": "4540694",
+      "week": 24149,
+      "date": "15.12.2026",
+      "time": "16:00",
+      "league": "INGPDL",
+      "home": "Fleetwood Town",
+      "away": "Sheffield Unite",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.85,
+        "msX": 3.45,
+        "ms2": 1.65,
+        "cs1X": 1.52,
+        "cs12": 1.06,
+        "csX2": 1.11,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.17,
+        "kgYok": 2.54,
+        "iy15Alt": 1.56,
+        "iy15Ust": 1.65,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.6,
+        "au35Ust": 1.6,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 3.13,
+        "iyX": 2.3,
+        "iy2": 2.03
+      },
+      "openingRecordedAt": "2026-12-14T10:16:29.352Z"
     }
   ]
 }
