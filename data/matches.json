@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T21:46:18.557Z",
+  "updatedAt": "2026-12-14T22:01:49.281Z",
   "matches": [
     {
       "code": "5847028",
@@ -1195073,7 +1195073,7 @@
       "home": "Espanyol",
       "away": "Celta Vigo",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1195122,7 +1195122,7 @@
       "home": "Hull",
       "away": "Tottenham",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "0"
@@ -1195220,14 +1195220,14 @@
       "home": "Chaves",
       "away": "Porto (B)",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.58,
