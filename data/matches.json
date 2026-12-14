@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T17:46:15.148Z",
+  "updatedAt": "2026-12-14T18:01:42.509Z",
   "matches": [
     {
       "code": "5847028",
@@ -1194191,14 +1194191,14 @@
       "home": "Lokomotiva",
       "away": "Dinamo Zagreb",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 7.48,
@@ -1194240,14 +1194240,14 @@
       "home": "Van Spor Fk",
       "away": "Esenler Erokspo",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.63,
@@ -1194289,14 +1194289,14 @@
       "home": "Kifisias",
       "away": "Ofi",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.93,
@@ -1194338,14 +1194338,14 @@
       "home": "Chrobry Glogow",
       "away": "Rzeszow",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.96,
@@ -1194387,14 +1194387,14 @@
       "home": "Gaziantep Fk",
       "away": "Beşiktaş",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 5.15,
@@ -1194487,7 +1194487,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1194583,10 +1194583,10 @@
       "home": "Teplice",
       "away": "Sparta Prag",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1194681,10 +1194681,10 @@
       "home": "Piast Gliwice",
       "away": "Zaglebie Lubin",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1208548,14 +1208548,14 @@
       "home": "Bayer Leverkus",
       "away": "Köln (K)",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.69,
@@ -1208940,10 +1208940,10 @@
       "home": "Pyramids Fc",
       "away": "National Bank O",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1224816,7 +1224816,7 @@
       "home": "Al Ittihad",
       "away": "Etehad Al Reef",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "0"
@@ -1224963,7 +1224963,7 @@
       "home": "Al Sadd",
       "away": "Al Rayyan",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "0"
@@ -1226482,10 +1226482,10 @@
       "home": "Al Ahly",
       "away": "Asyut Petroleum",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1231186,7 +1231186,7 @@
       "home": "Slavia Sofia",
       "away": "Cska Sofia",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "4"
@@ -1233736,7 +1233736,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
