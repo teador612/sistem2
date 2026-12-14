@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T15:16:30.292Z",
+  "updatedAt": "2026-12-14T15:46:26.476Z",
   "matches": [
     {
       "code": "5847028",
@@ -1205755,10 +1205755,10 @@
       "home": "Neftchi Baku",
       "away": "İmişli Fk",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1208893,7 +1208893,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1224672,7 +1224672,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1225355,10 +1225355,10 @@
       "home": "Al-Kuwait",
       "away": "Al Fahaheel",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "2",
-        "away": "0"
+        "home": "3",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1226435,7 +1226435,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1233430,6 +1233430,104 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-14T15:16:30.292Z"
+    },
+    {
+      "code": "4546190",
+      "week": 24149,
+      "date": "15.12.2026",
+      "time": "22:00",
+      "league": "CZYR",
+      "home": "Usm Alger",
+      "away": "Aso Chlef",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.2,
+        "msX": 3.67,
+        "ms2": 7.05,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.22,
+        "au25Alt": 1.36,
+        "au25Ust": 1.94,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.29,
+        "kgYok": 1.23,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.34,
+        "au15Ust": 1.22,
+        "au35Alt": 1,
+        "au35Ust": 3.59,
+        "gol01": 2.35,
+        "gol23": 1.7,
+        "gol46": 4.42,
+        "gol7": 24.45,
+        "iy1": 1.69,
+        "iyX": 1.92,
+        "iy2": 7.5
+      },
+      "openingRecordedAt": "2026-12-14T15:46:26.476Z"
+    },
+    {
+      "code": "4560878",
+      "week": 24149,
+      "date": "16.12.2026",
+      "time": "23:00",
+      "league": "ŞMP-K",
+      "home": "Servette Cheno",
+      "away": "Paris (K)",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 7.21,
+        "msX": 5.14,
+        "ms2": 1.1,
+        "cs1X": 2.67,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 2.5,
+        "au25Ust": 1.17,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.47,
+        "kgYok": 1.77,
+        "iy15Alt": 1.55,
+        "iy15Ust": 1.66,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.54,
+        "au35Ust": 1.66,
+        "gol01": 5.87,
+        "gol23": 2.02,
+        "gol46": 2.39,
+        "gol7": 4.98,
+        "iy1": 6.37,
+        "iyX": 2.6,
+        "iy2": 1.41
+      },
+      "openingRecordedAt": "2026-12-14T15:46:26.476Z"
     }
   ]
 }
