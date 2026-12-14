@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T12:31:29.662Z",
+  "updatedAt": "2026-12-14T12:46:06.622Z",
   "matches": [
     {
       "code": "5847028",
@@ -1208452,7 +1208452,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1225992,10 +1225992,10 @@
       "home": "Baish",
       "away": "Al Nairyah",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1226337,7 +1226337,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1231617,6 +1231617,153 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-14T12:31:29.661Z"
+    },
+    {
+      "code": "4571259",
+      "week": 24149,
+      "date": "15.12.2026",
+      "time": "15:15",
+      "league": "LUBN",
+      "home": "Reyady Abaseya",
+      "away": "Tadamon Tyre",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.15,
+        "msX": 2.79,
+        "ms2": 2.35,
+        "cs1X": 1.21,
+        "cs12": 1.13,
+        "csX2": 1.27,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-14T12:46:06.622Z"
+    },
+    {
+      "code": "4540699",
+      "week": 24149,
+      "date": "15.12.2026",
+      "time": "16:00",
+      "league": "INGPDL",
+      "home": "Colchester Uni",
+      "away": "Coventry City U",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.39,
+        "msX": 3.94,
+        "ms2": 1.73,
+        "cs1X": 1.45,
+        "cs12": 1,
+        "csX2": 1.2,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.06,
+        "kgYok": 3.26,
+        "iy15Alt": 1.83,
+        "iy15Ust": 1.43,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.69,
+        "iyX": 2.5,
+        "iy2": 2.1
+      },
+      "openingRecordedAt": "2026-12-14T12:46:06.622Z"
+    },
+    {
+      "code": "4540696",
+      "week": 24149,
+      "date": "15.12.2026",
+      "time": "16:00",
+      "league": "INGPDL",
+      "home": "Millwall U21",
+      "away": "Charlton Athlet",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.04,
+        "msX": 3.84,
+        "ms2": 2.02,
+        "cs1X": 1.31,
+        "cs12": 1,
+        "csX2": 1.3,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.11,
+        "kgYok": 2.91,
+        "iy15Alt": 1.68,
+        "iy15Ust": 1.53,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.8,
+        "au35Ust": 1.44,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.44,
+        "iyX": 2.38,
+        "iy2": 2.41
+      },
+      "openingRecordedAt": "2026-12-14T12:46:06.622Z"
     }
   ]
 }
