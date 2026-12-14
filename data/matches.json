@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T08:31:14.714Z",
+  "updatedAt": "2026-12-14T09:01:47.045Z",
   "matches": [
     {
       "code": "5847028",
@@ -899302,21 +899302,21 @@
     },
     {
       "code": "4514993",
-      "week": 24142,
-      "date": "24.10.2026",
-      "time": "17:00",
+      "week": 24149,
+      "date": "15.12.2026",
+      "time": "22:45",
       "league": "İBSL",
       "home": "Barrow",
       "away": "Forest Green",
       "mbs": 3,
-      "status": 0,
+      "status": 11,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.92,
@@ -1205659,7 +1205659,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
