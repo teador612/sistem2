@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T19:46:26.009Z",
+  "updatedAt": "2026-12-14T20:01:27.242Z",
   "matches": [
     {
       "code": "5847028",
@@ -1135146,14 +1135146,14 @@
       "home": "Emmen",
       "away": "Helmond Sport",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.53,
@@ -1194534,9 +1194534,9 @@
       "home": "Benfica (B)",
       "away": "Vizela",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1194583,9 +1194583,9 @@
       "home": "Teplice",
       "away": "Sparta Prag",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1194681,7 +1194681,7 @@
       "home": "Piast Gliwice",
       "away": "Zaglebie Lubin",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "1"
@@ -1194779,7 +1194779,7 @@
       "home": "Felgueiras 193",
       "away": "Torreense",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1194828,14 +1194828,14 @@
       "home": "Volendam",
       "away": "Fc Eindhoven",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.41,
@@ -1194929,7 +1194929,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1195024,10 +1195024,10 @@
       "home": "Juventus",
       "away": "Monza",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1208599,7 +1208599,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1208940,9 +1208940,9 @@
       "home": "Pyramids Fc",
       "away": "National Bank O",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1224718,7 +1224718,7 @@
       "home": "Budaiya",
       "away": "Buri",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "4",
         "away": "1"
@@ -1224914,10 +1224914,10 @@
       "home": "Aveley",
       "away": "Enfield Town",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1226482,7 +1226482,7 @@
       "home": "Al Ahly",
       "away": "Asyut Petroleum",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "4",
         "away": "1"
