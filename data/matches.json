@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T20:01:27.242Z",
+  "updatedAt": "2026-12-14T20:16:26.056Z",
   "matches": [
     {
       "code": "5847028",
@@ -1135146,10 +1135146,10 @@
       "home": "Emmen",
       "away": "Helmond Sport",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1194632,14 +1194632,14 @@
       "home": "Nordsjaelland",
       "away": "Lyngby",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.12,
@@ -1194828,9 +1194828,9 @@
       "home": "Volendam",
       "away": "Fc Eindhoven",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1195073,10 +1195073,10 @@
       "home": "Espanyol",
       "away": "Celta Vigo",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1195122,10 +1195122,10 @@
       "home": "Hull",
       "away": "Tottenham",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
