@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T02:16:13.873Z",
+  "updatedAt": "2026-12-14T02:46:25.327Z",
   "matches": [
     {
       "code": "5847028",
@@ -1193946,14 +1193946,14 @@
       "home": "Univ Catolica ",
       "away": "Ldu Quito",
       "mbs": 3,
-      "status": 2,
+      "status": 4,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 3.42,
@@ -1208352,14 +1208352,14 @@
       "home": "Colon Santa Fe",
       "away": "Deportivo Madry",
       "mbs": 3,
-      "status": 1,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.63,
@@ -1213938,14 +1213938,14 @@
       "home": "Santa Fe",
       "away": "Bucaramanga",
       "mbs": 3,
-      "status": 1,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.63,
