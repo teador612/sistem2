@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24149,
-  "updatedAt": "2026-12-14T18:01:42.509Z",
+  "updatedAt": "2026-12-14T18:16:15.493Z",
   "matches": [
     {
       "code": "5847028",
@@ -1194191,7 +1194191,7 @@
       "home": "Lokomotiva",
       "away": "Dinamo Zagreb",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1194240,7 +1194240,7 @@
       "home": "Van Spor Fk",
       "away": "Esenler Erokspo",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1194289,7 +1194289,7 @@
       "home": "Kifisias",
       "away": "Ofi",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
@@ -1194338,7 +1194338,7 @@
       "home": "Chrobry Glogow",
       "away": "Rzeszow",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1194387,7 +1194387,7 @@
       "home": "Gaziantep Fk",
       "away": "Beşiktaş",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1194534,10 +1194534,10 @@
       "home": "Benfica (B)",
       "away": "Vizela",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1205804,14 +1205804,14 @@
       "home": "Karpaty Lviv",
       "away": "Kryvbas Kr",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.34,
@@ -1208548,7 +1208548,7 @@
       "home": "Bayer Leverkus",
       "away": "Köln (K)",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1224713,15 +1224713,15 @@
       "code": "4582000",
       "week": 24149,
       "date": "14.12.2026",
-      "time": "19:00",
+      "time": "20:50",
       "league": "BAH2",
       "home": "Budaiya",
       "away": "Buri",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1226484,7 +1226484,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1233737,7 +1233737,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
