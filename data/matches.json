@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-15T18:46:04.254Z",
+  "updatedAt": "2026-12-15T19:16:19.994Z",
   "matches": [
     {
       "code": "5847028",
@@ -1144260,10 +1144260,10 @@
       "home": "Anderlecht (K)",
       "away": "",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1227217,7 +1227217,7 @@
       "home": "Penafiel U23",
       "away": "Torreense U23",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1227315,9 +1227315,9 @@
       "home": "Al Ahli (Cidde",
       "away": "Al Ettifaq",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1229618,7 +1229618,7 @@
       "home": "Concordia Chia",
       "away": "Csa Steaua Bucu",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1229667,14 +1229667,14 @@
       "home": "Europa",
       "away": "Malaga",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.1,
@@ -1229716,14 +1229716,14 @@
       "home": "Zamora",
       "away": "Real Betis",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 5.88,
@@ -1230549,14 +1230549,14 @@
       "home": "Levski Sofya",
       "away": "Ludogorets",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.07,
@@ -1231333,10 +1231333,10 @@
       "home": "Exeter City U2",
       "away": "Bristol City U2",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1232757,7 +1232757,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1232803,14 +1232803,14 @@
       "home": "Wadi Degla",
       "away": "Ceramica Cleopa",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.56,
@@ -1232852,14 +1232852,14 @@
       "home": "Al Qanah",
       "away": "Al Ittihad Al S",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.51,
@@ -1233440,10 +1233440,10 @@
       "home": "Usm Alger",
       "away": "Aso Chlef",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1235640,14 +1235640,14 @@
       "code": "4552649",
       "week": 24150,
       "date": "15.12.2026",
-      "time": "20:00",
+      "time": "20:08",
       "league": "BOTS",
       "home": "Centre Chiefs",
       "away": "Police Xi",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
