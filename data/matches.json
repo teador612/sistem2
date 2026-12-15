@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-15T05:16:26.231Z",
+  "updatedAt": "2026-12-15T06:16:26.580Z",
   "matches": [
     {
       "code": "5847028",
@@ -1234949,6 +1234949,55 @@
         "iy2": 2.8
       },
       "openingRecordedAt": "2026-12-15T05:16:26.231Z"
+    },
+    {
+      "code": "4538156",
+      "week": 24150,
+      "date": "17.12.2026",
+      "time": "15:30",
+      "league": "MSR2",
+      "home": "El Daklyeh",
+      "away": "La Viena Fc",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.39,
+        "msX": 2.49,
+        "ms2": 2.33,
+        "cs1X": 1.22,
+        "cs12": 1.18,
+        "csX2": 1.2,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.88,
+        "kgYok": 1.4,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.02,
+        "au15Ust": 1.33,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-15T06:16:26.579Z"
     }
   ]
 }
