@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-15T19:46:24.784Z",
+  "updatedAt": "2026-12-15T20:01:38.646Z",
   "matches": [
     {
       "code": "5847028",
@@ -886079,10 +886079,10 @@
       "home": "Stourbridge",
       "away": "Anstey Nomads",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -913323,7 +913323,7 @@
       "home": "Weston-S-Mare",
       "away": "Billericay Town",
       "mbs": 3,
-      "status": 11,
+      "status": 1,
       "score": {
         "home": "0",
         "away": "1"
@@ -914401,10 +914401,10 @@
       "home": "Cove Rangers",
       "away": "East Kilbride",
       "mbs": 3,
-      "status": 11,
+      "status": 1,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1144260,14 +1144260,14 @@
       "home": "Anderlecht (K)",
       "away": "",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.6,
@@ -1227511,10 +1227511,10 @@
       "home": "Barnsley",
       "away": "Mk Dons",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1227560,10 +1227560,10 @@
       "home": "Real Bedford",
       "away": "Kettering",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1227658,10 +1227658,10 @@
       "home": "Colchester",
       "away": "Port Vale",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1227707,10 +1227707,10 @@
       "home": "Ashton United",
       "away": "Bury",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1227756,10 +1227756,10 @@
       "home": "Halesowen Town",
       "away": "Peterborough Sp",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1227805,10 +1227805,10 @@
       "home": "Peterborough",
       "away": "Notts County",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1227854,10 +1227854,10 @@
       "home": "Doncaster",
       "away": "Oxford",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1227903,10 +1227903,10 @@
       "home": "Guiseley",
       "away": "Bamber Bridge",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1229667,7 +1229667,7 @@
       "home": "Europa",
       "away": "Malaga",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1229716,7 +1229716,7 @@
       "home": "Zamora",
       "away": "Real Betis",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "3"
@@ -1229765,10 +1229765,10 @@
       "home": "Cartagena",
       "away": "Sevilla",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1229814,10 +1229814,10 @@
       "home": "Zaragoza",
       "away": "Barcelona",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1229863,10 +1229863,10 @@
       "home": "Antequera",
       "away": "Villarreal",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1231333,10 +1231333,10 @@
       "home": "Exeter City U2",
       "away": "Bristol City U2",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1232803,7 +1232803,7 @@
       "home": "Wadi Degla",
       "away": "Ceramica Cleopa",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1232852,10 +1232852,10 @@
       "home": "Al Qanah",
       "away": "Al Ittihad Al S",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1232901,10 +1232901,10 @@
       "home": "Cray Wanderers",
       "away": "Leatherhead",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1232950,10 +1232950,10 @@
       "home": "St Albans",
       "away": "Brentwood Town",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1232999,10 +1232999,10 @@
       "home": "Hanwell",
       "away": "Uxbridge",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1233048,10 +1233048,10 @@
       "home": "Chichester Cit",
       "away": "Gloucester City",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1233440,14 +1233440,14 @@
       "home": "Usm Alger",
       "away": "Aso Chlef",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.2,
@@ -1233638,8 +1233638,8 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1233783,10 +1233783,10 @@
       "home": "Bologna",
       "away": "Palermo",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
