@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-15T11:31:38.978Z",
+  "updatedAt": "2026-12-15T12:16:39.272Z",
   "matches": [
     {
       "code": "5847028",
@@ -1226727,14 +1226727,14 @@
       "home": "Farense U23",
       "away": "Felgueiras U23",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.65,
@@ -1231627,10 +1231627,10 @@
       "home": "Reyady Abaseya",
       "away": "Tadamon Tyre",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1232117,10 +1232117,10 @@
       "home": "Kcb",
       "away": "Police",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
