@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-15T07:46:24.889Z",
+  "updatedAt": "2026-12-15T08:16:25.581Z",
   "matches": [
     {
       "code": "5847028",
@@ -1235341,6 +1235341,55 @@
         "iy2": 3.35
       },
       "openingRecordedAt": "2026-12-15T07:46:24.888Z"
+    },
+    {
+      "code": "4586511",
+      "week": 24150,
+      "date": "16.12.2026",
+      "time": "16:45",
+      "league": "IRANAZ",
+      "home": "Nb Abbas",
+      "away": "Shenavarsazi Qe",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.38,
+        "msX": 2.35,
+        "ms2": 2.48,
+        "cs1X": 1.18,
+        "cs12": 1.22,
+        "csX2": 1.2,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-15T08:16:25.581Z"
     }
   ]
 }
