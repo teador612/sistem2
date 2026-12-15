@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-15T11:01:51.428Z",
+  "updatedAt": "2026-12-15T11:31:38.978Z",
   "matches": [
     {
       "code": "5847028",
@@ -1226729,7 +1226729,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1235586,6 +1235586,55 @@
         "iy2": 1.67
       },
       "openingRecordedAt": "2026-12-15T09:46:06.683Z"
+    },
+    {
+      "code": "4551384",
+      "week": 24150,
+      "date": "16.12.2026",
+      "time": "14:00",
+      "league": "VİET",
+      "home": "Slna",
+      "away": "Da Nang",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.05,
+        "msX": 2.61,
+        "ms2": 2.67,
+        "cs1X": 1.15,
+        "cs12": 1.17,
+        "csX2": 1.3,
+        "au25Alt": 1.3,
+        "au25Ust": 2.08,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.77,
+        "kgYok": 1.47,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.74,
+        "iyX": 1.69,
+        "iy2": 3.42
+      },
+      "openingRecordedAt": "2026-12-15T11:31:38.977Z"
     }
   ]
 }
