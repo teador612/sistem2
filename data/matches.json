@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-15T22:46:27.381Z",
+  "updatedAt": "2026-12-15T23:16:17.140Z",
   "matches": [
     {
       "code": "5847028",
@@ -1144309,14 +1144309,14 @@
       "home": "Gainsborough T",
       "away": "Alfreton",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.68,
