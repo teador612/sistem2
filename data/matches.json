@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-15T10:31:18.980Z",
+  "updatedAt": "2026-12-15T11:01:51.428Z",
   "matches": [
     {
       "code": "5847028",
@@ -1226727,10 +1226727,10 @@
       "home": "Farense U23",
       "away": "Felgueiras U23",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
