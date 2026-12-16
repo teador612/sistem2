@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-16T07:16:27.212Z",
+  "updatedAt": "2026-12-16T07:46:43.359Z",
   "matches": [
     {
       "code": "5847028",
@@ -1239653,6 +1239653,153 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-16T07:16:27.212Z"
+    },
+    {
+      "code": "4553868",
+      "week": 24150,
+      "date": "16.12.2026",
+      "time": "20:00",
+      "league": "ISPU18",
+      "home": "Utrera U19",
+      "away": "Marbella U19",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 12.55,
+        "msX": 6.19,
+        "ms2": 1,
+        "cs1X": 3.45,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.42,
+        "kgYok": 1.84,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-16T07:46:43.358Z"
+    },
+    {
+      "code": "4553873",
+      "week": 24150,
+      "date": "16.12.2026",
+      "time": "21:00",
+      "league": "ISPU18",
+      "home": "Real Betis U19",
+      "away": "Atlético Zabal ",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1,
+        "msX": 13.1,
+        "ms2": 17.15,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 5.39,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-16T07:46:43.358Z"
+    },
+    {
+      "code": "4551386",
+      "week": 24150,
+      "date": "17.12.2026",
+      "time": "14:00",
+      "league": "VİET",
+      "home": "Hong Linh Ha T",
+      "away": "Ttbd Phu Dong",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.87,
+        "msX": 2.91,
+        "ms2": 1.8,
+        "cs1X": 1.41,
+        "cs12": 1.11,
+        "csX2": 1.11,
+        "au25Alt": 1.49,
+        "au25Ust": 1.73,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.58,
+        "kgYok": 1.63,
+        "iy15Alt": 1.26,
+        "iy15Ust": 2.21,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 3.52,
+        "iyX": 1.83,
+        "iy2": 2.39
+      },
+      "openingRecordedAt": "2026-12-16T07:46:43.358Z"
     }
   ]
 }
