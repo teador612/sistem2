@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-16T17:16:26.117Z",
+  "updatedAt": "2026-12-16T17:31:47.431Z",
   "matches": [
     {
       "code": "5847028",
@@ -1228298,7 +1228298,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1236037,7 +1236037,7 @@
       "home": "Elche U19",
       "away": "Penya Arrabal U",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "0"
@@ -1236086,10 +1236086,10 @@
       "home": "Merida U19",
       "away": "Rayo Majadahond",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1236184,14 +1236184,14 @@
       "home": "Las Rozas U18",
       "away": "Atl Madrid U19",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 5.59,
@@ -1236334,7 +1236334,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1236676,7 +1236676,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1237654,14 +1237654,14 @@
       "home": "Sabadell U18",
       "away": "Espanyol U19",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 8.44,
@@ -1237997,10 +1237997,10 @@
       "home": "Real Zaragoza ",
       "away": "Oberena U18",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "9",
-        "away": "0"
+        "home": "10",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "3",
@@ -1238049,7 +1238049,7 @@
       "status": 3,
       "score": {
         "home": "3",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "3",
@@ -1238195,7 +1238195,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1238294,7 +1238294,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1240388,6 +1240388,104 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-16T17:16:26.116Z"
+    },
+    {
+      "code": "4580260",
+      "week": 24150,
+      "date": "17.12.2026",
+      "time": "14:30",
+      "league": "IRAN",
+      "home": "Shams Azar Qaz",
+      "away": "Mes Shahr-E Bab",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.87,
+        "msX": 2.93,
+        "ms2": 2.68,
+        "cs1X": 1.15,
+        "cs12": 1.11,
+        "csX2": 1.38,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-16T17:31:47.431Z"
+    },
+    {
+      "code": "4586950",
+      "week": 24150,
+      "date": "17.12.2026",
+      "time": "19:00",
+      "league": "BAHSK",
+      "home": "Al Muharraq",
+      "away": "Khalidiya",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.03,
+        "msX": 3.11,
+        "ms2": 1.68,
+        "cs1X": 1.49,
+        "cs12": 1.09,
+        "csX2": 1.1,
+        "au25Alt": 1.7,
+        "au25Ust": 1.52,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.45,
+        "kgYok": 1.79,
+        "iy15Alt": 1.26,
+        "iy15Ust": 2.2,
+        "au15Alt": 3.22,
+        "au15Ust": 1.06,
+        "au35Alt": 1.18,
+        "au35Ust": 2.46,
+        "gol01": 3.34,
+        "gol23": 1.73,
+        "gol46": 3.15,
+        "gol7": 11.25,
+        "iy1": 3.55,
+        "iyX": 1.96,
+        "iy2": 2.2
+      },
+      "openingRecordedAt": "2026-12-16T17:31:47.431Z"
     }
   ]
 }
