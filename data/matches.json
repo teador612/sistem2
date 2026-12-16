@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-16T10:31:38.587Z",
+  "updatedAt": "2026-12-16T10:46:22.797Z",
   "matches": [
     {
       "code": "5847028",
@@ -1229961,14 +1229961,14 @@
       "home": "Persija Jakart",
       "away": "Madura United",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.1,
@@ -1238438,10 +1238438,10 @@
       "home": "Besat Kermansh",
       "away": "Naft Masjed Sol",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1238487,10 +1238487,10 @@
       "home": "Havadar",
       "away": "Naft Gachsaran",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1239069,7 +1239069,7 @@
     {
       "code": "4570508",
       "week": 24150,
-      "date": "16.12.2026",
+      "date": "17.12.2026",
       "time": "16:00",
       "league": "ZAM",
       "home": "Mutondo Stars",
