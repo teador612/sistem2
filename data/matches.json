@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-16T11:02:03.562Z",
+  "updatedAt": "2026-12-16T11:16:20.871Z",
   "matches": [
     {
       "code": "5847028",
@@ -964185,10 +964185,10 @@
       "home": "Azul Claro Num",
       "away": "Tiamo Hirakata",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1228050,7 +1228050,7 @@
       "home": "Kashima",
       "away": "Machida Zelvia",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1228099,7 +1228099,7 @@
       "home": "Gamba Osaka",
       "away": "Kashiwa",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1235155,7 +1235155,7 @@
       "home": "Lecce U20",
       "away": "Como U20",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1235204,10 +1235204,10 @@
       "home": "Manila Digger",
       "away": "Buriram Utd",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1235743,10 +1235743,10 @@
       "home": "Castellon U18",
       "away": "Levante U19",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1236821,10 +1236821,10 @@
       "home": "Ucam Murcia U1",
       "away": "Académico Murci",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1236919,10 +1236919,10 @@
       "home": "Cordoba U19",
       "away": "Calavera U19",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1236968,10 +1236968,10 @@
       "home": "Alcorcon U19",
       "away": "Getafe U18",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1237311,7 +1237311,7 @@
       "home": "Mathare",
       "away": "Mombasa United",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1237850,10 +1237850,10 @@
       "home": "Celta De Vigo ",
       "away": "Real Oviedo U19",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1237899,10 +1237899,10 @@
       "home": "Racing Santand",
       "away": "Val Minor U18",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1239026,10 +1239026,10 @@
       "home": "Barcelona U19",
       "away": "Valle De Arangu",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1239849,6 +1239849,251 @@
         "iy2": 2.66
       },
       "openingRecordedAt": "2026-12-16T08:16:27.283Z"
+    },
+    {
+      "code": "4553869",
+      "week": 24150,
+      "date": "16.12.2026",
+      "time": "14:30",
+      "league": "ISPU18",
+      "home": "Cadiz U19",
+      "away": "Granada U18",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.45,
+        "msX": 3.26,
+        "ms2": 3.96,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.55,
+        "au35Ust": 1.65,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-16T11:16:20.870Z"
+    },
+    {
+      "code": "4547713",
+      "week": 24150,
+      "date": "17.12.2026",
+      "time": "16:00",
+      "league": "UGA",
+      "home": "Bul",
+      "away": "Maroons",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.23,
+        "msX": 3.49,
+        "ms2": 6.91,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.14,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-16T11:16:20.871Z"
+    },
+    {
+      "code": "4562321",
+      "week": 24150,
+      "date": "17.12.2026",
+      "time": "16:30",
+      "league": "FRU19",
+      "home": "Nice U19",
+      "away": "Monaco U19",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.12,
+        "msX": 3.34,
+        "ms2": 2.11,
+        "cs1X": 1.28,
+        "cs12": 1.07,
+        "csX2": 1.28,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.23,
+        "kgYok": 2.29,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.41,
+        "au35Ust": 1.84,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-16T11:16:20.871Z"
+    },
+    {
+      "code": "4532596",
+      "week": 24150,
+      "date": "17.12.2026",
+      "time": "21:00",
+      "league": "İSTL",
+      "home": "Pamplona",
+      "away": "Cantolagua",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.45,
+        "msX": 3.3,
+        "ms2": 3.92,
+        "cs1X": 1,
+        "cs12": 1.07,
+        "csX2": 1.72,
+        "au25Alt": 1.68,
+        "au25Ust": 1.53,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.53,
+        "kgYok": 1.68,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-16T11:16:20.871Z"
+    },
+    {
+      "code": "4584426",
+      "week": 24150,
+      "date": "17.12.2026",
+      "time": "23:00",
+      "league": "İSPK",
+      "home": "Real Avila",
+      "away": "Real Madrid",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 17.15,
+        "msX": 11.3,
+        "ms2": 1,
+        "cs1X": 5.33,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 2.14,
+        "iy15Ust": 1.29,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 19.2,
+        "iyX": 4.28,
+        "iy2": 1
+      },
+      "openingRecordedAt": "2026-12-16T11:16:20.871Z"
     }
   ]
 }
