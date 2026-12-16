@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-16T11:46:04.193Z",
+  "updatedAt": "2026-12-16T12:16:10.116Z",
   "matches": [
     {
       "code": "5847028",
@@ -964185,7 +964185,7 @@
       "home": "Azul Claro Num",
       "away": "Tiamo Hirakata",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1228050,7 +1228050,7 @@
       "home": "Kashima",
       "away": "Machida Zelvia",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1228099,7 +1228099,7 @@
       "home": "Gamba Osaka",
       "away": "Kashiwa",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1234861,14 +1234861,14 @@
       "home": "Clb Tp Ho Chi ",
       "away": "Kuching Fa",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.92,
@@ -1234910,10 +1234910,10 @@
       "home": "Borneo Fc",
       "away": "Ratchaburi Fc",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1235155,7 +1235155,7 @@
       "home": "Lecce U20",
       "away": "Como U20",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1235204,14 +1235204,14 @@
       "home": "Manila Digger",
       "away": "Buriram Utd",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 4.49,
@@ -1235694,14 +1235694,14 @@
       "home": "M Nam Dinh",
       "away": "Bac Ninh",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.09,
@@ -1235743,14 +1235743,14 @@
       "home": "Castellon U18",
       "away": "Levante U19",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.96,
@@ -1235787,15 +1235787,15 @@
       "code": "4554627",
       "week": 24150,
       "date": "16.12.2026",
-      "time": "14:30",
+      "time": "14:50",
       "league": "ISPU18",
       "home": "Mallorca U19",
       "away": "Kelme U19",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1236821,14 +1236821,14 @@
       "home": "Ucam Murcia U1",
       "away": "Académico Murci",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.59,
@@ -1236870,14 +1236870,14 @@
       "home": "Posta Rangers",
       "away": "Migori Youth",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.63,
@@ -1236919,14 +1236919,14 @@
       "home": "Cordoba U19",
       "away": "Calavera U19",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.19,
@@ -1236968,14 +1236968,14 @@
       "home": "Alcorcon U19",
       "away": "Getafe U18",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 3.1,
@@ -1237017,10 +1237017,10 @@
       "home": "Muranga All St",
       "away": "Kakamega Homebo",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1237066,10 +1237066,10 @@
       "home": "Real Murcia U1",
       "away": "Torrent U19",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1237311,7 +1237311,7 @@
       "home": "Mathare",
       "away": "Mombasa United",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1237850,14 +1237850,14 @@
       "home": "Celta De Vigo ",
       "away": "Real Oviedo U19",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1,
@@ -1237899,14 +1237899,14 @@
       "home": "Racing Santand",
       "away": "Val Minor U18",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.21,
@@ -1238438,7 +1238438,7 @@
       "home": "Besat Kermansh",
       "away": "Naft Masjed Sol",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1238487,10 +1238487,10 @@
       "home": "Havadar",
       "away": "Naft Gachsaran",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1239026,14 +1239026,14 @@
       "home": "Barcelona U19",
       "away": "Valle De Arangu",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "3",
+        "home": "4",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1,
@@ -1240094,6 +1240094,104 @@
         "iy2": 1
       },
       "openingRecordedAt": "2026-12-16T11:16:20.871Z"
+    },
+    {
+      "code": "4584855",
+      "week": 24150,
+      "date": "16.12.2026",
+      "time": "17:00",
+      "league": "GURC",
+      "home": "Shturmi",
+      "away": "Gagra",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.24,
+        "msX": 2.61,
+        "ms2": 2.39,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-16T12:16:10.115Z"
+    },
+    {
+      "code": "4547714",
+      "week": 24150,
+      "date": "17.12.2026",
+      "time": "16:00",
+      "league": "UGA",
+      "home": "Ntugasaze",
+      "away": "Lugazi Municipa",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.54,
+        "msX": 2.75,
+        "ms2": 2.04,
+        "cs1X": 1.3,
+        "cs12": 1.14,
+        "csX2": 1.17,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-16T12:16:10.116Z"
     }
   ]
 }
