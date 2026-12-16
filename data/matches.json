@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-16T10:01:57.356Z",
+  "updatedAt": "2026-12-16T10:16:07.436Z",
   "matches": [
     {
       "code": "5847028",
@@ -1228050,10 +1228050,10 @@
       "home": "Kashima",
       "away": "Machida Zelvia",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1228099,10 +1228099,10 @@
       "home": "Gamba Osaka",
       "away": "Kashiwa",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1235155,10 +1235155,10 @@
       "home": "Lecce U20",
       "away": "Como U20",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
