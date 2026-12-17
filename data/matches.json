@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T03:16:28.830Z",
+  "updatedAt": "2026-12-17T04:46:30.104Z",
   "matches": [
     {
       "code": "5847028",
@@ -1237801,14 +1237801,14 @@
       "home": "Marathon",
       "away": "Depor. Olimpia",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.19,
