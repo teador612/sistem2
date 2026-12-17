@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T13:46:29.225Z",
+  "updatedAt": "2026-12-17T14:16:14.313Z",
   "matches": [
     {
       "code": "5847028",
@@ -1121916,10 +1121916,10 @@
       "home": "Mardin 1969",
       "away": "Sarıyer",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1230402,10 +1230402,10 @@
       "home": "Dewa United",
       "away": "Farmel",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1234962,7 +1234962,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1235452,7 +1235452,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1238683,7 +1238683,7 @@
       "home": "Persib",
       "away": "Johor Dt",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1238732,7 +1238732,7 @@
       "home": "Bandari",
       "away": "Transmara Sugar",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1238781,7 +1238781,7 @@
       "home": "Aps Bomet",
       "away": "Tusker",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1239075,7 +1239075,7 @@
       "home": "Mutondo Stars",
       "away": "Green Buffaloes",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "3",
         "away": "1"
@@ -1239271,7 +1239271,7 @@
       "home": "Pkr Svay Rieng",
       "away": "Lion City",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "2"
@@ -1239320,7 +1239320,7 @@
       "home": "Al Nahda",
       "away": "Sohar Club",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "4",
         "away": "0"
@@ -1239369,14 +1239369,14 @@
       "home": "3k",
       "away": "Shabana",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.6,
@@ -1239467,9 +1239467,9 @@
       "home": "Cand",
       "away": "Van Hoa Hai Pho",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1239908,14 +1239908,14 @@
       "home": "Bul",
       "away": "Maroons",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.23,
@@ -1239959,8 +1239959,8 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1240153,14 +1240153,14 @@
       "home": "Ntugasaze",
       "away": "Lugazi Municipa",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.54,
@@ -1271993,6 +1271993,55 @@
         "iy2": 2.64
       },
       "openingRecordedAt": "2026-12-17T13:46:29.225Z"
+    },
+    {
+      "code": "4586670",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "03:00",
+      "league": "HON",
+      "home": "Depor. Olimpia",
+      "away": "Marathon",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.52,
+        "msX": 3.15,
+        "ms2": 3.7,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-17T14:16:14.313Z"
     }
   ]
 }
