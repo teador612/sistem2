@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T15:16:34.813Z",
+  "updatedAt": "2026-12-17T15:46:23.558Z",
   "matches": [
     {
       "code": "5847028",
@@ -1233680,15 +1233680,15 @@
       "code": "4547382",
       "week": 24150,
       "date": "17.12.2026",
-      "time": "16:30",
+      "time": "16:31",
       "league": "GAF1",
       "home": "Black Aces",
       "away": "Pretoria Univer",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1238874,7 +1238874,7 @@
       "code": "4544800",
       "week": 24150,
       "date": "17.12.2026",
-      "time": "18:00",
+      "time": "18:05",
       "league": "İTAPŞ1",
       "home": "Hellas Verona ",
       "away": "Sassuolo U20",
@@ -1238930,7 +1238930,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1239957,7 +1239957,7 @@
       "home": "Nice U19",
       "away": "Monaco U19",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "5",
         "away": "1"
@@ -1240202,14 +1240202,14 @@
       "home": "Sepahan",
       "away": "Shahrdari Arak",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.23,
@@ -1240447,10 +1240447,10 @@
       "home": "Al Muharraq",
       "away": "Khalidiya",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
