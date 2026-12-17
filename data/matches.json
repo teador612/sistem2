@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T10:46:24.622Z",
+  "updatedAt": "2026-12-17T11:16:22.428Z",
   "matches": [
     {
       "code": "5847028",
@@ -1238585,10 +1238585,10 @@
       "home": "Torino U20",
       "away": "Lazio U20",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1239222,10 +1239222,10 @@
       "home": "Roma U20",
       "away": "Albinoleffe U20",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
