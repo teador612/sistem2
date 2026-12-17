@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T20:02:22.414Z",
+  "updatedAt": "2026-12-17T20:16:17.355Z",
   "matches": [
     {
       "code": "5847028",
@@ -1228638,10 +1228638,10 @@
       "home": "Atalanta",
       "away": "Mjallby",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1228736,10 +1228736,10 @@
       "home": "Fleetwood Town",
       "away": "Everton",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1228785,10 +1228785,10 @@
       "home": "Midtjylland",
       "away": "Hajduk Split",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1228981,10 +1228981,10 @@
       "home": "Ajax",
       "away": "Getafe",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1229032,7 +1229032,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1229128,10 +1229128,10 @@
       "home": "Borac Banja Lu",
       "away": "Riga Fc",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1229228,7 +1229228,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1229278,7 +1229278,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1229324,10 +1229324,10 @@
       "home": "Inter Escaldes",
       "away": "Aarhus",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1229473,7 +1229473,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1229522,7 +1229522,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1230500,7 +1230500,7 @@
       "home": "Wisla Plock",
       "away": "Lech Poznan",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1237213,7 +1237213,7 @@
       "home": "Leiria",
       "away": "Porto",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1239565,7 +1239565,7 @@
       "home": "Fc Andorra",
       "away": "Tenerife",
       "mbs": 2,
-      "status": 4,
+      "status": 5,
       "score": {
         "home": "1",
         "away": "1"
@@ -1239614,10 +1239614,10 @@
       "home": "Granada",
       "away": "Athletic Bilbao",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1240055,10 +1240055,10 @@
       "home": "Real Avila",
       "away": "Real Madrid",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1275521,6 +1275521,153 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-17T18:31:56.284Z"
+    },
+    {
+      "code": "4544207",
+      "week": 24150,
+      "date": "18.12.2026",
+      "time": "22:00",
+      "league": "INGPL2",
+      "home": "Arsenal U21",
+      "away": "Man City U21",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.24,
+        "msX": 4.18,
+        "ms2": 1.43,
+        "cs1X": 1.74,
+        "cs12": 1,
+        "csX2": 1.07,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.1,
+        "kgYok": 2.98,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-17T20:16:17.354Z"
+    },
+    {
+      "code": "4579823",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "19:00",
+      "league": "CAFŞL",
+      "home": "Club Africain",
+      "away": "Mc Alger",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.59,
+        "msX": 2.76,
+        "ms2": 3.88,
+        "cs1X": 1,
+        "cs12": 1.13,
+        "csX2": 1.56,
+        "au25Alt": 1.25,
+        "au25Ust": 2.24,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.02,
+        "kgYok": 1.33,
+        "iy15Alt": 1.08,
+        "iy15Ust": 3.11,
+        "au15Alt": 2.06,
+        "au15Ust": 1.31,
+        "au35Alt": 1,
+        "au35Ust": 4.3,
+        "gol01": 2.05,
+        "gol23": 1.72,
+        "gol46": 5.33,
+        "gol7": 34.5,
+        "iy1": 2.25,
+        "iyX": 1.68,
+        "iy2": 4.78
+      },
+      "openingRecordedAt": "2026-12-17T20:16:17.354Z"
+    },
+    {
+      "code": "4579836",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "22:00",
+      "league": "CAFŞL",
+      "home": "Rsb Berkane",
+      "away": "Simba",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.15,
+        "msX": 3.82,
+        "ms2": 8.88,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.42,
+        "au25Alt": 1.46,
+        "au25Ust": 1.78,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.27,
+        "kgYok": 1.24,
+        "iy15Alt": 1.19,
+        "iy15Ust": 2.46,
+        "au15Alt": 2.59,
+        "au15Ust": 1.16,
+        "au35Alt": 1.07,
+        "au35Ust": 3.15,
+        "gol01": 2.62,
+        "gol23": 1.7,
+        "gol46": 3.89,
+        "gol7": 18.5,
+        "iy1": 1.54,
+        "iyX": 2.07,
+        "iy2": 8.56
+      },
+      "openingRecordedAt": "2026-12-17T20:16:17.355Z"
     }
   ]
 }
