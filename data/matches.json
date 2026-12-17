@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T07:46:29.950Z",
+  "updatedAt": "2026-12-17T08:01:52.218Z",
   "matches": [
     {
       "code": "5847028",
@@ -1264006,6 +1264006,55 @@
         "iy2": 2.8
       },
       "openingRecordedAt": "2026-12-17T07:46:29.949Z"
+    },
+    {
+      "code": "4587113",
+      "week": 24150,
+      "date": "18.12.2026",
+      "time": "23:00",
+      "league": "FAS",
+      "home": "Fus Rabat",
+      "away": "Difaa",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.7,
+        "msX": 2.67,
+        "ms2": 3.52,
+        "cs1X": 1.05,
+        "cs12": 1.15,
+        "csX2": 1.47,
+        "au25Alt": 1.27,
+        "au25Ust": 2.16,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.9,
+        "kgYok": 1.39,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.13,
+        "au15Ust": 1.29,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 2.13,
+        "gol23": 1.72,
+        "gol46": 5.05,
+        "gol7": 32,
+        "iy1": 2.35,
+        "iyX": 1.69,
+        "iy2": 4.33
+      },
+      "openingRecordedAt": "2026-12-17T08:01:52.217Z"
     }
   ]
 }
