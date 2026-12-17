@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T11:46:29.001Z",
+  "updatedAt": "2026-12-17T12:01:51.022Z",
   "matches": [
     {
       "code": "5847028",
@@ -1230402,10 +1230402,10 @@
       "home": "Dewa United",
       "away": "Farmel",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1238585,14 +1238585,14 @@
       "home": "Torino U20",
       "away": "Lazio U20",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.01,
@@ -1238637,7 +1238637,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": null,
@@ -1239222,14 +1239222,14 @@
       "home": "Roma U20",
       "away": "Albinoleffe U20",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1,
@@ -1239271,10 +1239271,10 @@
       "home": "Pkr Svay Rieng",
       "away": "Lion City",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1270817,6 +1270817,104 @@
         "iy2": 2.09
       },
       "openingRecordedAt": "2026-12-17T09:46:22.494Z"
+    },
+    {
+      "code": "4580262",
+      "week": 24150,
+      "date": "18.12.2026",
+      "time": "14:30",
+      "league": "IRAN",
+      "home": "Kheybar Khorra",
+      "away": "Malavan Fc",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.35,
+        "msX": 3.36,
+        "ms2": 4.75,
+        "cs1X": 1,
+        "cs12": 1.06,
+        "csX2": 1.86,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-17T12:01:51.020Z"
+    },
+    {
+      "code": "4520123",
+      "week": 24150,
+      "date": "18.12.2026",
+      "time": "22:45",
+      "league": "KİRL1",
+      "home": "Newry City Afc",
+      "away": "Queens Universi",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.73,
+        "msX": 3.31,
+        "ms2": 2.7,
+        "cs1X": 1.14,
+        "cs12": 1.07,
+        "csX2": 1.45,
+        "au25Alt": 1.96,
+        "au25Ust": 1.35,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.32,
+        "kgYok": 2.03,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 3.84,
+        "au15Ust": 1,
+        "au35Alt": 1.3,
+        "au35Ust": 2.08,
+        "gol01": 4.12,
+        "gol23": 1.81,
+        "gol46": 2.76,
+        "gol7": 7.94,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-17T12:01:51.021Z"
     }
   ]
 }
