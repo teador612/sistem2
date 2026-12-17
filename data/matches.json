@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T18:46:25.774Z",
+  "updatedAt": "2026-12-17T19:01:58.168Z",
   "matches": [
     {
       "code": "5847028",
@@ -1230500,10 +1230500,10 @@
       "home": "Wisla Plock",
       "away": "Lech Poznan",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1234028,7 +1234028,7 @@
       "home": "Kongsvinger",
       "away": "Ham Kam",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1234077,10 +1234077,10 @@
       "home": "Excelsior 31",
       "away": "Nijmegen",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1239516,14 +1239516,14 @@
       "home": "Cadiz",
       "away": "Sporting Gijon",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.02,
@@ -1239565,14 +1239565,14 @@
       "home": "Fc Andorra",
       "away": "Tenerife",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.84,
@@ -1240006,14 +1240006,14 @@
       "home": "Pamplona",
       "away": "Cantolagua",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "4",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.45,
