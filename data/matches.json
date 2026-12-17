@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T12:01:51.022Z",
+  "updatedAt": "2026-12-17T12:16:18.978Z",
   "matches": [
     {
       "code": "5847028",
@@ -1238585,9 +1238585,9 @@
       "home": "Torino U20",
       "away": "Lazio U20",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1238732,10 +1238732,10 @@
       "home": "Bandari",
       "away": "Transmara Sugar",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1238781,10 +1238781,10 @@
       "home": "Aps Bomet",
       "away": "Tusker",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1239222,10 +1239222,10 @@
       "home": "Roma U20",
       "away": "Albinoleffe U20",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1239274,7 +1239274,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1239418,14 +1239418,14 @@
       "home": "Thanh Hoa",
       "away": "Ha Noi T&T",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "4"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 4.19,
@@ -1240442,7 +1240442,7 @@
       "code": "4586950",
       "week": 24150,
       "date": "17.12.2026",
-      "time": "19:00",
+      "time": "18:30",
       "league": "BAHSK",
       "home": "Al Muharraq",
       "away": "Khalidiya",
@@ -1270915,6 +1270915,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-17T12:01:51.021Z"
+    },
+    {
+      "code": "4580263",
+      "week": 24150,
+      "date": "18.12.2026",
+      "time": "14:30",
+      "league": "IRAN",
+      "home": "Chadormalu",
+      "away": "Peykan",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.65,
+        "msX": 2.89,
+        "ms2": 3.35,
+        "cs1X": 1.06,
+        "cs12": 1.11,
+        "csX2": 1.51,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-17T12:16:18.976Z"
     }
   ]
 }
