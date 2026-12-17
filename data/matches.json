@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T16:46:42.996Z",
+  "updatedAt": "2026-12-17T17:16:36.540Z",
   "matches": [
     {
       "code": "5847028",
@@ -1228589,14 +1228589,14 @@
       "home": "Al Hilal (Riya",
       "away": "Abha",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1,
@@ -1233146,14 +1233146,14 @@
       "home": "Al Riyadh",
       "away": "Al Ittihad (Cid",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 4.57,
@@ -1234028,10 +1234028,10 @@
       "home": "Kongsvinger",
       "away": "Ham Kam",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1238879,7 +1238879,7 @@
       "home": "Hellas Verona ",
       "away": "Sassuolo U20",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1238928,7 +1238928,7 @@
       "home": "Al Seeb",
       "away": "Oman Fc",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "0"
@@ -1238972,7 +1238972,7 @@
       "code": "4581458",
       "week": 24150,
       "date": "17.12.2026",
-      "time": "19:45",
+      "time": "19:00",
       "league": "KEN",
       "home": "Gor Mahia",
       "away": "Ulinzi Stars",
@@ -1240449,8 +1240449,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1273512,6 +1273512,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-17T16:16:30.619Z"
+    },
+    {
+      "code": "4522591",
+      "week": 24150,
+      "date": "21.12.2026",
+      "time": "17:45",
+      "league": "SUUD",
+      "home": "Al Riyadh",
+      "away": "Al Hilal (Riyad",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 13.7,
+        "msX": 7.3,
+        "ms2": 1,
+        "cs1X": 3.82,
+        "cs12": 1.06,
+        "csX2": 1,
+        "au25Alt": 3.2,
+        "au25Ust": 1.32,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.77,
+        "kgYok": 1.47,
+        "iy15Alt": 1.9,
+        "iy15Ust": 1.84,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.65,
+        "au35Ust": 1.82,
+        "gol01": 7.8,
+        "gol23": 2.48,
+        "gol46": 2.7,
+        "gol7": 4.33,
+        "iy1": 10.35,
+        "iyX": 2.99,
+        "iy2": 1.23
+      },
+      "openingRecordedAt": "2026-12-17T17:16:36.540Z"
     }
   ]
 }
