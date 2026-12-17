@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T16:16:30.619Z",
+  "updatedAt": "2026-12-17T16:46:42.996Z",
   "matches": [
     {
       "code": "5847028",
@@ -1233979,14 +1233979,14 @@
       "home": "Qarabagh",
       "away": "Kapaz",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.09,
@@ -1238928,7 +1238928,7 @@
       "home": "Al Seeb",
       "away": "Oman Fc",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
@@ -1238972,7 +1238972,7 @@
       "code": "4581458",
       "week": 24150,
       "date": "17.12.2026",
-      "time": "19:20",
+      "time": "19:45",
       "league": "KEN",
       "home": "Gor Mahia",
       "away": "Ulinzi Stars",
@@ -1240447,14 +1240447,14 @@
       "home": "Al Muharraq",
       "away": "Khalidiya",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.03,
