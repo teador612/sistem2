@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-17T01:16:32.005Z",
+  "updatedAt": "2026-12-17T03:16:28.830Z",
   "matches": [
     {
       "code": "5847028",
@@ -1230304,14 +1230304,14 @@
       "home": "Bucaramanga",
       "away": "Santa Fe",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.96,
