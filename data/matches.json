@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T15:46:30.963Z",
+  "updatedAt": "2026-12-18T16:16:10.908Z",
   "matches": [
     {
       "code": "5847028",
@@ -1240937,14 +1240937,14 @@
       "home": "Sitra",
       "away": "Bahrain Sc",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.19,
@@ -1240986,14 +1240986,14 @@
       "home": "Ssc Farul",
       "away": "Argesul Pitesti",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.76,
@@ -1241035,10 +1241035,10 @@
       "home": "Express",
       "away": "Police",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1262105,10 +1262105,10 @@
       "home": "Bdf Xi",
       "away": "Matebele",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1262156,8 +1262156,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "2",
-        "away": "1"
+        "home": "4",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1262203,14 +1262203,14 @@
       "home": "Aali Fc",
       "away": "Budaiya",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.89,
@@ -1266760,10 +1266760,10 @@
       "home": "Al Salt",
       "away": "Al Faisaly Amma",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1270974,10 +1270974,10 @@
       "home": "Pyramids Fc",
       "away": "Al Hilal Omdurm",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1271415,10 +1271415,10 @@
       "home": "Bristol City U",
       "away": "Cardiff City U2",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1272444,14 +1272444,14 @@
       "home": "Olympique Akbo",
       "away": "Es Setif",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.79,
@@ -1272493,10 +1272493,10 @@
       "home": "Cs Constantine",
       "away": "Mc Oran",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1273326,7 +1273326,7 @@
       "home": "Msp Batna",
       "away": "As Khroub",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1273571,7 +1273571,7 @@
       "home": "Azazga",
       "away": "Usm Annaba",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1275678,7 +1275678,7 @@
       "home": "Beni Oulbane",
       "away": "Paradou",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1276119,10 +1276119,10 @@
       "home": "Js Djijel",
       "away": "Ca Batna",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1277001,10 +1277001,10 @@
       "home": "Al Ain",
       "away": "Al Sadd",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1279196,6 +1279196,104 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-18T15:46:30.962Z"
+    },
+    {
+      "code": "4583902",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "16:00",
+      "league": "ÜRDK",
+      "home": "Al Wihdat Amma",
+      "away": "Ethad Ar",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.1,
+        "msX": 4.39,
+        "ms2": 9.22,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.65,
+        "au25Alt": 1.73,
+        "au25Ust": 1.49,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.97,
+        "kgYok": 1.35,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T16:16:10.907Z"
+    },
+    {
+      "code": "4556561",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "16:00",
+      "league": "RUA",
+      "home": "Marines",
+      "away": "Sunrise",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.44,
+        "msX": 3.04,
+        "ms2": 4.44,
+        "cs1X": 1,
+        "cs12": 1.09,
+        "csX2": 1.72,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T16:16:10.907Z"
     }
   ]
 }
