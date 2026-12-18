@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T17:01:57.573Z",
+  "updatedAt": "2026-12-18T17:16:26.243Z",
   "matches": [
     {
       "code": "5847028",
@@ -1240888,14 +1240888,14 @@
       "home": "Al Taawon",
       "away": "Al Faisaly",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.74,
@@ -1241035,7 +1241035,7 @@
       "home": "Express",
       "away": "Police",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "2"
@@ -1241087,7 +1241087,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1241133,10 +1241133,10 @@
       "home": "Nimes",
       "away": "Cannes",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1241182,10 +1241182,10 @@
       "home": "Kasimpaşa",
       "away": "Fenerbahçe",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1241378,10 +1241378,10 @@
       "home": "Amed Sk",
       "away": "Göztepe",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1241430,7 +1241430,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1262301,10 +1262301,10 @@
       "home": "Police Xi",
       "away": "Prisons Xi Gabo",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1266760,7 +1266760,7 @@
       "home": "Al Salt",
       "away": "Al Faisaly Amma",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1270974,7 +1270974,7 @@
       "home": "Pyramids Fc",
       "away": "Al Hilal Omdurm",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1272493,7 +1272493,7 @@
       "home": "Cs Constantine",
       "away": "Mc Oran",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1277001,7 +1277001,7 @@
       "home": "Al Ain",
       "away": "Al Sadd",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1279441,6 +1279441,104 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-18T16:46:36.172Z"
+    },
+    {
+      "code": "4554151",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "18:00",
+      "league": "ISPU18",
+      "home": "Talavera U19",
+      "away": "Merida U19",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.23,
+        "msX": 4.16,
+        "ms2": 5.11,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.13,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.36,
+        "kgYok": 1.95,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.47,
+        "au35Ust": 1.75,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T17:16:26.241Z"
+    },
+    {
+      "code": "4553363",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "18:00",
+      "league": "ISPU18",
+      "home": "Logrones U19",
+      "away": "Antiguoko U18",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.5,
+        "msX": 3.31,
+        "ms2": 1.84,
+        "cs1X": 1.4,
+        "cs12": 1.07,
+        "csX2": 1.17,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.29,
+        "kgYok": 2.1,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.33,
+        "au35Ust": 2.02,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T17:16:26.242Z"
     }
   ]
 }
