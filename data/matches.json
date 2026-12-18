@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T17:16:26.243Z",
+  "updatedAt": "2026-12-18T17:46:38.380Z",
   "matches": [
     {
       "code": "5847028",
@@ -1241084,14 +1241084,14 @@
       "home": "Al-Kuwait",
       "away": "Kazma",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.18,
@@ -1241282,7 +1241282,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1241332,7 +1241332,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1241380,7 +1241380,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1241476,10 +1241476,10 @@
       "home": "E.Cottbus",
       "away": "Holstein Kiel",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1241525,10 +1241525,10 @@
       "home": "Nürnberg",
       "away": "Osnabruck",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1241574,10 +1241574,10 @@
       "home": "Frosinone",
       "away": "Lazio",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1262303,7 +1262303,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1271023,10 +1271023,10 @@
       "home": "E. Frankfurt (",
       "away": "Freiburg (K)",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1279539,6 +1279539,251 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-18T17:16:26.242Z"
+    },
+    {
+      "code": "4584492",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "15:00",
+      "league": "KOS",
+      "home": "Drenica Skende",
+      "away": "Gjilani",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.68,
+        "msX": 2.97,
+        "ms2": 1.86,
+        "cs1X": 1.38,
+        "cs12": 1.11,
+        "csX2": 1.15,
+        "au25Alt": 1.6,
+        "au25Ust": 1.6,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.48,
+        "kgYok": 1.74,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T17:46:38.379Z"
+    },
+    {
+      "code": "4584491",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "15:00",
+      "league": "KOS",
+      "home": "Kosova Vushtrr",
+      "away": "Dukagjini",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 8.51,
+        "msX": 4.7,
+        "ms2": 1.09,
+        "cs1X": 2.69,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.59,
+        "kgYok": 1.61,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.43,
+        "au35Ust": 1.82,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T17:46:38.379Z"
+    },
+    {
+      "code": "4530456",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "18:00",
+      "league": "İSTL",
+      "home": "Cultural Leone",
+      "away": "Arandina",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.4,
+        "msX": 3.28,
+        "ms2": 4.39,
+        "cs1X": 1,
+        "cs12": 1.07,
+        "csX2": 1.79,
+        "au25Alt": 1.6,
+        "au25Ust": 1.6,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.63,
+        "kgYok": 1.58,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T17:46:38.380Z"
+    },
+    {
+      "code": "4529236",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "18:30",
+      "league": "İSTL",
+      "home": "Pasaia Ke",
+      "away": "Deportivo Alavé",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.34,
+        "msX": 3.25,
+        "ms2": 1.56,
+        "cs1X": 1.59,
+        "cs12": 1.08,
+        "csX2": 1.06,
+        "au25Alt": 1.98,
+        "au25Ust": 1.35,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.33,
+        "kgYok": 2.01,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T17:46:38.380Z"
+    },
+    {
+      "code": "4526302",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "23:00",
+      "league": "FRK1",
+      "home": "Lyon (K)",
+      "away": "Fleury 91 (K)",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1,
+        "msX": 12.2,
+        "ms2": 17.15,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 5.4,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 1.78,
+        "iy15Ust": 1.46,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.88,
+        "au35Ust": 1.4,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.08,
+        "iyX": 3.68,
+        "iy2": 21
+      },
+      "openingRecordedAt": "2026-12-18T17:46:38.380Z"
     }
   ]
 }
