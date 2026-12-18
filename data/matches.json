@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T09:46:13.766Z",
+  "updatedAt": "2026-12-18T10:16:33.610Z",
   "matches": [
     {
       "code": "5847028",
@@ -1240499,7 +1240499,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1261814,7 +1261814,7 @@
       "status": 3,
       "score": {
         "home": "2",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1276893,6 +1276893,104 @@
         "iy2": 2.72
       },
       "openingRecordedAt": "2026-12-18T09:01:57.790Z"
+    },
+    {
+      "code": "4520122",
+      "week": 24150,
+      "date": "18.12.2026",
+      "time": "22:45",
+      "league": "KİRL1",
+      "home": "Newington Yc",
+      "away": "Strabane Athlet",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.05,
+        "msX": 5.42,
+        "ms2": 8.66,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.92,
+        "au25Alt": 2.61,
+        "au25Ust": 1.16,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.51,
+        "kgYok": 1.72,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.6,
+        "au35Ust": 1.6,
+        "gol01": 6.28,
+        "gol23": 2.08,
+        "gol46": 2.35,
+        "gol7": 4.61,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T10:16:33.609Z"
+    },
+    {
+      "code": "4520118",
+      "week": 24150,
+      "date": "18.12.2026",
+      "time": "22:45",
+      "league": "KİRL1",
+      "home": "Glenavon",
+      "away": "Ballinamallard",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.1,
+        "msX": 4.87,
+        "ms2": 7.76,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.67,
+        "au25Alt": 2.02,
+        "au25Ust": 1.33,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.71,
+        "kgYok": 1.51,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 3.94,
+        "au15Ust": 1,
+        "au35Alt": 1.32,
+        "au35Ust": 2.04,
+        "gol01": 4.24,
+        "gol23": 1.83,
+        "gol46": 2.72,
+        "gol7": 7.61,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T10:16:33.609Z"
     }
   ]
 }
