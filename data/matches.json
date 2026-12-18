@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T22:46:31.352Z",
+  "updatedAt": "2026-12-18T23:16:26.366Z",
   "matches": [
     {
       "code": "5847028",
@@ -1262987,10 +1262987,10 @@
       "home": "Berkhamsted",
       "away": "Malvern Town",
       "mbs": 3,
-      "status": 0,
+      "status": 9,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
