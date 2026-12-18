@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T16:31:27.322Z",
+  "updatedAt": "2026-12-18T16:46:36.173Z",
   "matches": [
     {
       "code": "5847028",
@@ -1240940,7 +1240940,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1241037,7 +1241037,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1241084,10 +1241084,10 @@
       "home": "Al-Kuwait",
       "away": "Kazma",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1262206,7 +1262206,7 @@
       "status": 3,
       "score": {
         "home": "4",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1277004,7 +1277004,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1279392,6 +1279392,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-18T16:31:27.322Z"
+    },
+    {
+      "code": "4588130",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "19:30",
+      "league": "SEN",
+      "home": "Guediawaye Fc",
+      "away": "Asc Diambars",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.2,
+        "msX": 2.41,
+        "ms2": 2.65,
+        "cs1X": 1.16,
+        "cs12": 1.2,
+        "csX2": 1.25,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.08,
+        "kgYok": 1.3,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.83,
+        "au15Ust": 1.43,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T16:46:36.172Z"
     }
   ]
 }
