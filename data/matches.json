@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T07:16:32.716Z",
+  "updatedAt": "2026-12-18T07:46:30.478Z",
   "matches": [
     {
       "code": "5847028",
@@ -1276207,6 +1276207,104 @@
         "iy2": 8.75
       },
       "openingRecordedAt": "2026-12-18T07:16:32.716Z"
+    },
+    {
+      "code": "4587099",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "16:00",
+      "league": "CZYR2",
+      "home": "B. Thour",
+      "away": "Teleghma",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.98,
+        "msX": 2.6,
+        "ms2": 2.8,
+        "cs1X": 1.13,
+        "cs12": 1.17,
+        "csX2": 1.33,
+        "au25Alt": 1.35,
+        "au25Ust": 1.99,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.71,
+        "kgYok": 1.52,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T07:46:30.477Z"
+    },
+    {
+      "code": "4582037",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "18:00",
+      "league": "BAHKK",
+      "home": "Al Hadd",
+      "away": "Malkiya Club",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.15,
+        "msX": 4,
+        "ms2": 7.88,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T07:46:30.477Z"
     }
   ]
 }
