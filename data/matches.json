@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T12:46:37.332Z",
+  "updatedAt": "2026-12-18T13:16:48.585Z",
   "matches": [
     {
       "code": "5847028",
@@ -1240545,14 +1240545,14 @@
       "home": "Persita Tanger",
       "away": "Persebaya",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.8,
@@ -1240594,14 +1240594,14 @@
       "home": "Viettel",
       "away": "Lg Hn Acb",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.41,
@@ -1240645,7 +1240645,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1240839,10 +1240839,10 @@
       "home": "Ura",
       "away": "Mbarara City",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1257008,7 +1257008,7 @@
       "league": "İKP",
       "home": "Aberdeen",
       "away": "Celtic",
-      "mbs": 3,
+      "mbs": 2,
       "status": 0,
       "score": {
         "home": null,
@@ -1261961,7 +1261961,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1264065,14 +1264065,14 @@
       "home": "Bali United",
       "away": "Psim Yogyakarta",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.11,
@@ -1266711,10 +1266711,10 @@
       "home": "Hay Al-Amir Ha",
       "away": "Al-Ramtha",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1268475,10 +1268475,10 @@
       "home": "Nec",
       "away": "Entebbe Uppc",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1271317,10 +1271317,10 @@
       "home": "Dubba Al Husun",
       "away": "Al Arabi",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1271366,10 +1271366,10 @@
       "home": "Al Hamriyah",
       "away": "Emirates",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1277873,6 +1277873,496 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-18T12:16:08.929Z"
+    },
+    {
+      "code": "4529844",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "13:30",
+      "league": "İSTL",
+      "home": "Eldense Ii",
+      "away": "Sporting Torrev",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.63,
+        "msX": 2.87,
+        "ms2": 3.48,
+        "cs1X": 1.05,
+        "cs12": 1.12,
+        "csX2": 1.53,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T13:16:48.583Z"
+    },
+    {
+      "code": "4580266",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "15:45",
+      "league": "IRAN",
+      "home": "Gol Gohar Sirj",
+      "away": "Persepolis",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.44,
+        "msX": 2.84,
+        "ms2": 1.65,
+        "cs1X": 1.51,
+        "cs12": 1.12,
+        "csX2": 1.06,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T13:16:48.583Z"
+    },
+    {
+      "code": "4564563",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "16:00",
+      "league": "KATYK",
+      "home": "Al Duhail Sc",
+      "away": "Markhiya",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.29,
+        "msX": 3.98,
+        "ms2": 4.47,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 1.97,
+        "au25Alt": 2.51,
+        "au25Ust": 1.17,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.28,
+        "kgYok": 2.15,
+        "iy15Alt": 1.54,
+        "iy15Ust": 1.66,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.56,
+        "au35Ust": 1.65,
+        "gol01": 5.99,
+        "gol23": 2.04,
+        "gol46": 2.38,
+        "gol7": 4.86,
+        "iy1": 1.65,
+        "iyX": 2.41,
+        "iy2": 4.4
+      },
+      "openingRecordedAt": "2026-12-18T13:16:48.583Z"
+    },
+    {
+      "code": "4564564",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "18:30",
+      "league": "KATYK",
+      "home": "Al Wakrah",
+      "away": "Al Khor",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.47,
+        "msX": 3.52,
+        "ms2": 3.56,
+        "cs1X": 1,
+        "cs12": 1.05,
+        "csX2": 1.7,
+        "au25Alt": 2.32,
+        "au25Ust": 1.23,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.25,
+        "kgYok": 2.22,
+        "iy15Alt": 1.48,
+        "iy15Ust": 1.74,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.48,
+        "au35Ust": 1.75,
+        "gol01": 5.39,
+        "gol23": 1.96,
+        "gol46": 2.46,
+        "gol7": 5.51,
+        "iy1": 1.85,
+        "iyX": 2.27,
+        "iy2": 3.75
+      },
+      "openingRecordedAt": "2026-12-18T13:16:48.584Z"
+    },
+    {
+      "code": "4585561",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "19:00",
+      "league": "SUUSK",
+      "home": "Al-Qadsiah",
+      "away": "Al Ahli (Cidde)",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.88,
+        "msX": 3.15,
+        "ms2": 2.51,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T13:16:48.584Z"
+    },
+    {
+      "code": "4529542",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "20:30",
+      "league": "İSTL",
+      "home": "Vilanova",
+      "away": "Atletic Lleida",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.47,
+        "msX": 2.75,
+        "ms2": 2.08,
+        "cs1X": 1.29,
+        "cs12": 1.14,
+        "csX2": 1.18,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T13:16:48.584Z"
+    },
+    {
+      "code": "4528927",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "13:45",
+      "league": "İSTL",
+      "home": "Samano",
+      "away": "Escobedo",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.48,
+        "msX": 3.34,
+        "ms2": 3.64,
+        "cs1X": 1,
+        "cs12": 1.06,
+        "csX2": 1.67,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T13:16:48.584Z"
+    },
+    {
+      "code": "4529537",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "14:00",
+      "league": "İSTL",
+      "home": "Cerdanyola Del",
+      "away": "Grama",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.96,
+        "msX": 2.8,
+        "ms2": 1.81,
+        "cs1X": 1.41,
+        "cs12": 1.13,
+        "csX2": 1.11,
+        "au25Alt": 1.44,
+        "au25Ust": 1.81,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.62,
+        "kgYok": 1.59,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T13:16:48.584Z"
+    },
+    {
+      "code": "4530771",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "20:00",
+      "league": "İSTL",
+      "home": "Motril",
+      "away": "Ciudad De Torre",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.4,
+        "msX": 3.17,
+        "ms2": 4.61,
+        "cs1X": 1,
+        "cs12": 1.08,
+        "csX2": 1.78,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T13:16:48.585Z"
+    },
+    {
+      "code": "4571986",
+      "week": 24150,
+      "date": "21.12.2026",
+      "time": "15:30",
+      "league": "ETH",
+      "home": "Cbe",
+      "away": "Hadiya Hosaena",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.92,
+        "msX": 2.56,
+        "ms2": 2.97,
+        "cs1X": 1.11,
+        "cs12": 1.17,
+        "csX2": 1.35,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T13:16:48.585Z"
     }
   ]
 }
