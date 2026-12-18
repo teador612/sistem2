@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T18:46:16.177Z",
+  "updatedAt": "2026-12-18T19:01:38.982Z",
   "matches": [
     {
       "code": "5847028",
@@ -992948,14 +992948,14 @@
       "home": "Estoril U23",
       "away": "Benfica U23",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.34,
@@ -1241133,7 +1241133,7 @@
       "home": "Nimes",
       "away": "Cannes",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1241182,7 +1241182,7 @@
       "home": "Kasimpaşa",
       "away": "Fenerbahçe",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1241231,7 +1241231,7 @@
       "home": "Bursaspor",
       "away": "Ümraniyespor",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "0"
@@ -1241280,9 +1241280,9 @@
       "home": "Nice",
       "away": "Toulouse",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1241329,7 +1241329,7 @@
       "home": "Istra",
       "away": "Osijek",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "3"
@@ -1241378,7 +1241378,7 @@
       "home": "Amed Sk",
       "away": "Göztepe",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "0"
@@ -1241427,7 +1241427,7 @@
       "home": "Reims",
       "away": "Rouen",
       "mbs": 2,
-      "status": 3,
+      "status": 7,
       "score": {
         "home": "2",
         "away": "2"
@@ -1241528,7 +1241528,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1241577,7 +1241577,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "4"
+        "away": "6"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1241623,14 +1241623,14 @@
       "home": "Atl Madrid Ii",
       "away": "Algeciras",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.68,
@@ -1241721,10 +1241721,10 @@
       "home": "Deportivo De L",
       "away": "Athletic Club (",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1241770,10 +1241770,10 @@
       "home": "Dordrecht",
       "away": "Den Bosch",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1241819,10 +1241819,10 @@
       "home": "Psv (B)",
       "away": "Fc Eindhoven",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1241917,10 +1241917,10 @@
       "home": "Volendam",
       "away": "Emmen",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1242015,10 +1242015,10 @@
       "home": "Breda",
       "away": "Roda",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1242064,10 +1242064,10 @@
       "home": "Waalwijk",
       "away": "Ajax (B)",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1242113,10 +1242113,10 @@
       "home": "Telstar",
       "away": "Willem",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1262301,9 +1262301,9 @@
       "home": "Police Xi",
       "away": "Prisons Xi Gabo",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1262350,14 +1262350,14 @@
       "home": "Cfr Cluj",
       "away": "Hunedoara",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.33,
@@ -1262399,14 +1262399,14 @@
       "home": "Viktoria Köln",
       "away": "Waldhof Mannhei",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.32,
@@ -1262451,7 +1262451,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1262499,8 +1262499,8 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
-        "away": "1"
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1262546,10 +1262546,10 @@
       "home": "Conil",
       "away": "Recreativo Huel",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1262595,10 +1262595,10 @@
       "home": "De Graafschap",
       "away": "Heracles",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1262644,10 +1262644,10 @@
       "home": "Genk (K)",
       "away": "",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1262693,10 +1262693,10 @@
       "home": "Patro Eisden",
       "away": "Excelsior Virto",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1262742,10 +1262742,10 @@
       "home": "Rsc Anderlecht",
       "away": "Rfc Seraing",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1271170,10 +1271170,10 @@
       "home": "Es Tunis",
       "away": "Petro Atletico",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1273620,14 +1273620,14 @@
       "home": "Paris Sg U19",
       "away": "Racing Club U19",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.26,
@@ -1273669,10 +1273669,10 @@
       "home": "Belouizdad",
       "away": "Maniema Union",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
