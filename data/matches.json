@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T10:46:31.329Z",
+  "updatedAt": "2026-12-18T11:01:42.628Z",
   "matches": [
     {
       "code": "5847028",
@@ -1277040,6 +1277040,104 @@
         "iy2": 3.7
       },
       "openingRecordedAt": "2026-12-18T10:46:31.328Z"
+    },
+    {
+      "code": "4544208",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "17:00",
+      "league": "INGPL2",
+      "home": "Brentford U21",
+      "away": "Crystal Palace ",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.83,
+        "msX": 3.64,
+        "ms2": 2.36,
+        "cs1X": 1.21,
+        "cs12": 1,
+        "csX2": 1.4,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.15,
+        "kgYok": 2.62,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.63,
+        "au35Ust": 1.57,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T11:01:42.627Z"
+    },
+    {
+      "code": "4520120",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "18:00",
+      "league": "KİRL1",
+      "home": "Loughgall Fc",
+      "away": "Rathfriland Ran",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.32,
+        "msX": 3.69,
+        "ms2": 4.57,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 1.92,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T11:01:42.628Z"
     }
   ]
 }
