@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T06:46:36.974Z",
+  "updatedAt": "2026-12-18T07:16:32.716Z",
   "matches": [
     {
       "code": "5847028",
@@ -1276158,6 +1276158,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-18T06:46:36.972Z"
+    },
+    {
+      "code": "4579847",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "22:00",
+      "league": "CAFŞL",
+      "home": "Maghreb Fes",
+      "away": "Horoya",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.11,
+        "msX": 4.3,
+        "ms2": 8.79,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.59,
+        "au25Alt": 1.47,
+        "au25Ust": 1.76,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.35,
+        "kgYok": 1.22,
+        "iy15Alt": 1.18,
+        "iy15Ust": 2.48,
+        "au15Alt": 2.6,
+        "au15Ust": 1.16,
+        "au35Alt": 1.08,
+        "au35Ust": 3.14,
+        "gol01": 2.63,
+        "gol23": 1.69,
+        "gol46": 3.88,
+        "gol7": 18.5,
+        "iy1": 1.54,
+        "iyX": 2.07,
+        "iy2": 8.75
+      },
+      "openingRecordedAt": "2026-12-18T07:16:32.716Z"
     }
   ]
 }
