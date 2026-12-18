@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T06:31:32.816Z",
+  "updatedAt": "2026-12-18T06:46:36.974Z",
   "matches": [
     {
       "code": "5847028",
@@ -1276109,6 +1276109,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-18T06:31:32.815Z"
+    },
+    {
+      "code": "4587098",
+      "week": 24150,
+      "date": "18.12.2026",
+      "time": "17:00",
+      "league": "CZYR2",
+      "home": "Js Djijel",
+      "away": "Ca Batna",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.67,
+        "msX": 2.18,
+        "ms2": 2.42,
+        "cs1X": 1.2,
+        "cs12": 1.26,
+        "csX2": 1.15,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.02,
+        "kgYok": 1.33,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.83,
+        "au15Ust": 1.43,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T06:46:36.972Z"
     }
   ]
 }
