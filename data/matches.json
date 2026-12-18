@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-18T05:46:13.399Z",
+  "updatedAt": "2026-12-18T06:31:32.816Z",
   "matches": [
     {
       "code": "5847028",
@@ -1275913,6 +1275913,202 @@
         "iy2": 4.41
       },
       "openingRecordedAt": "2026-12-18T05:46:13.399Z"
+    },
+    {
+      "code": "4539142",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "14:30",
+      "league": "TAY",
+      "home": "Chiangrai Utd",
+      "away": "Rasi Salai Unit",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.12,
+        "msX": 4.7,
+        "ms2": 6.84,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.51,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.51,
+        "kgYok": 1.71,
+        "iy15Alt": 1.47,
+        "iy15Ust": 1.76,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.44,
+        "au35Ust": 1.81,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.47,
+        "iyX": 2.48,
+        "iy2": 6.21
+      },
+      "openingRecordedAt": "2026-12-18T06:31:32.814Z"
+    },
+    {
+      "code": "4539143",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "15:00",
+      "league": "TAY",
+      "home": "Sisaket United",
+      "away": "Sukhothai",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.65,
+        "msX": 3.04,
+        "ms2": 3.21,
+        "cs1X": 1.08,
+        "cs12": 1.1,
+        "csX2": 1.52,
+        "au25Alt": 1.73,
+        "au25Ust": 1.49,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.42,
+        "kgYok": 1.84,
+        "iy15Alt": 1.28,
+        "iy15Ust": 2.14,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.13,
+        "iyX": 1.99,
+        "iy2": 3.64
+      },
+      "openingRecordedAt": "2026-12-18T06:31:32.814Z"
+    },
+    {
+      "code": "4539144",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "15:30",
+      "league": "TAY",
+      "home": "Prachuap",
+      "away": "Uthai Thani",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.51,
+        "msX": 3.07,
+        "ms2": 3.88,
+        "cs1X": 1,
+        "cs12": 1.09,
+        "csX2": 1.65,
+        "au25Alt": 1.71,
+        "au25Ust": 1.51,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.47,
+        "kgYok": 1.75,
+        "iy15Alt": 1.28,
+        "iy15Ust": 2.15,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.95,
+        "iyX": 2.02,
+        "iy2": 4.19
+      },
+      "openingRecordedAt": "2026-12-18T06:31:32.814Z"
+    },
+    {
+      "code": "4579872",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "22:00",
+      "league": "CAFKK",
+      "home": "Far Rabat",
+      "away": "Azam Fc",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.11,
+        "msX": 4.19,
+        "ms2": 8.96,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.56,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-18T06:31:32.815Z"
     }
   ]
 }
