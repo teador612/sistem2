@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-19T04:16:25.349Z",
+  "updatedAt": "2026-12-19T04:46:13.350Z",
   "matches": [
     {
       "code": "5847028",
@@ -1263528,8 +1263528,8 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1266466,10 +1266466,10 @@
       "home": "Bezana",
       "away": "Castro",
       "mbs": 3,
-      "status": 0,
+      "status": 9,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1267936,10 +1267936,10 @@
       "home": "Cayon",
       "away": "Naval",
       "mbs": 3,
-      "status": 0,
+      "status": 9,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1271464,14 +1271464,14 @@
       "home": "Monterrey (K)",
       "away": "América (K)",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "4"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 2.68,
@@ -1273720,7 +1273720,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1273819,7 +1273819,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1273867,8 +1273867,8 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1278177,10 +1278177,10 @@
       "home": "Samano",
       "away": "Escobedo",
       "mbs": 3,
-      "status": 0,
+      "status": 9,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1278716,10 +1278716,10 @@
       "home": "Cd Laredo",
       "away": "Revilla",
       "mbs": 3,
-      "status": 0,
+      "status": 9,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1280519,6 +1280519,202 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-19T02:46:12.271Z"
+    },
+    {
+      "code": "4520117",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "18:00",
+      "league": "KİRL1",
+      "home": "Armagh",
+      "away": "Warrenpoint Tow",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.52,
+        "msX": 3.32,
+        "ms2": 1.51,
+        "cs1X": 1.64,
+        "cs12": 1.07,
+        "csX2": 1.05,
+        "au25Alt": 1.93,
+        "au25Ust": 1.37,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.37,
+        "kgYok": 1.93,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 3.81,
+        "au15Ust": 1,
+        "au35Alt": 1.29,
+        "au35Ust": 2.1,
+        "gol01": 4.08,
+        "gol23": 1.81,
+        "gol46": 2.78,
+        "gol7": 8.07,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-19T04:46:13.349Z"
+    },
+    {
+      "code": "4531080",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "18:00",
+      "league": "İSTL",
+      "home": "Cadiz Ii",
+      "away": "Chiclana",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.66,
+        "msX": 2.94,
+        "ms2": 3.25,
+        "cs1X": 1.07,
+        "cs12": 1.11,
+        "csX2": 1.5,
+        "au25Alt": 1.59,
+        "au25Ust": 1.62,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.52,
+        "kgYok": 1.7,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-19T04:46:13.350Z"
+    },
+    {
+      "code": "4579860",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "19:00",
+      "league": "CAFKK",
+      "home": "Al Ahly",
+      "away": "Raja Casablanca",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.11,
+        "msX": 4.64,
+        "ms2": 7.48,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.57,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-19T04:46:13.350Z"
+    },
+    {
+      "code": "4579890",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "22:00",
+      "league": "CAFKK",
+      "home": "Usm Alger",
+      "away": "Cs Sfaxien",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.47,
+        "msX": 2.94,
+        "ms2": 4.34,
+        "cs1X": 1,
+        "cs12": 1.11,
+        "csX2": 1.68,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-19T04:46:13.350Z"
     }
   ]
 }
