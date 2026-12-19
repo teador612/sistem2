@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-19T22:31:42.278Z",
+  "updatedAt": "2026-12-19T23:16:38.993Z",
   "matches": [
     {
       "code": "5847028",
@@ -1255686,14 +1255686,14 @@
       "home": "Deportivo Madr",
       "away": "Colon Santa Fe",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.95,
