@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-19T08:46:10.752Z",
+  "updatedAt": "2026-12-19T09:01:47.828Z",
   "matches": [
     {
       "code": "5847028",
@@ -1244220,9 +1244220,9 @@
       "home": "Kawasaki",
       "away": "Kashiwa",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "3",
+        "home": "4",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1244269,9 +1244269,9 @@
       "home": "Gamba Osaka",
       "away": "Machida Zelvia",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1244367,10 +1244367,10 @@
       "home": "Melbourne City",
       "away": "Melbourne Victo",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1276315,7 +1276315,7 @@
       "home": "Eastern",
       "away": "Lee Man",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "1"
@@ -1283410,6 +1283410,153 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-19T07:46:38.049Z"
+    },
+    {
+      "code": "4533212",
+      "week": 24150,
+      "date": "19.12.2026",
+      "time": "20:00",
+      "league": "İSTL",
+      "home": "San Bartolomé",
+      "away": "Real Unión De T",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.7,
+        "msX": 2.75,
+        "ms2": 1.95,
+        "cs1X": 1.35,
+        "cs12": 1.14,
+        "csX2": 1.14,
+        "au25Alt": 1.5,
+        "au25Ust": 1.72,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.53,
+        "kgYok": 1.68,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-19T09:01:47.827Z"
+    },
+    {
+      "code": "4554636",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "14:00",
+      "league": "ISPU18",
+      "home": "Académico Murc",
+      "away": "Villarreal U19",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 4.55,
+        "msX": 3.71,
+        "ms2": 1.32,
+        "cs1X": 1.93,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 1.86,
+        "au25Ust": 1.41,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.5,
+        "kgYok": 1.72,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-19T09:01:47.827Z"
+    },
+    {
+      "code": "4553370",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "14:00",
+      "league": "ISPU18",
+      "home": "Deportivo Alav",
+      "away": "Unionistas U19",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.43,
+        "msX": 3.55,
+        "ms2": 3.75,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 1.74,
+        "au25Alt": 1.99,
+        "au25Ust": 1.35,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.38,
+        "kgYok": 1.91,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-19T09:01:47.827Z"
     }
   ]
 }
