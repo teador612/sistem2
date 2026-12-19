@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-19T10:01:45.995Z",
+  "updatedAt": "2026-12-19T10:16:41.409Z",
   "matches": [
     {
       "code": "5847028",
@@ -1257008,7 +1257008,7 @@
       "league": "İKP",
       "home": "Aberdeen",
       "away": "Celtic",
-      "mbs": 2,
+      "mbs": 3,
       "status": 0,
       "score": {
         "home": null,
@@ -1281021,7 +1281021,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1281070,7 +1281070,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1285615,6 +1285615,55 @@
         "iy2": 1.29
       },
       "openingRecordedAt": "2026-12-19T09:16:16.606Z"
+    },
+    {
+      "code": "4539145",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "14:00",
+      "league": "TAY",
+      "home": "Chonburi",
+      "away": "Ayutthaya Unite",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.45,
+        "msX": 3.37,
+        "ms2": 3.82,
+        "cs1X": 1,
+        "cs12": 1.06,
+        "csX2": 1.72,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-19T10:16:41.408Z"
     }
   ]
 }
