@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-20T22:02:01.007Z",
+  "updatedAt": "2026-12-20T22:16:40.061Z",
   "matches": [
     {
       "code": "5847028",
@@ -1290427,14 +1290427,14 @@
       "home": "Arratia U19",
       "away": "Leioa U19",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "4"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 11.5,
