@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-20T20:31:54.804Z",
+  "updatedAt": "2026-12-20T20:46:44.854Z",
   "matches": [
     {
       "code": "5847028",
@@ -1261125,14 +1261125,14 @@
       "home": "Atalanta",
       "away": "Napoli",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 2.26,
@@ -1280679,7 +1280679,7 @@
       "status": 3,
       "score": {
         "home": "2",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
