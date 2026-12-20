@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-20T08:16:40.769Z",
+  "updatedAt": "2026-12-20T08:46:42.900Z",
   "matches": [
     {
       "code": "5847028",
@@ -1255931,10 +1255931,10 @@
       "home": "Arema",
       "away": "Persib",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1279941,14 +1279941,14 @@
       "home": "Kui Tan",
       "away": "South China",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.73,
@@ -1280186,10 +1280186,10 @@
       "home": "Hong Kong Fc",
       "away": "Kitchee Footbal",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
