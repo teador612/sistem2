@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-20T20:01:48.784Z",
+  "updatedAt": "2026-12-20T20:16:28.185Z",
   "matches": [
     {
       "code": "5847028",
@@ -1260880,10 +1260880,10 @@
       "home": "Westerlo",
       "away": "Gent",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1261027,9 +1261027,9 @@
       "home": "Psv Eindhoven",
       "away": "Zwolle",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1261174,10 +1261174,10 @@
       "home": "D.La Coruna",
       "away": "Real Madrid",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1261223,10 +1261223,10 @@
       "home": "Castellon",
       "away": "Granada",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1270043,14 +1270043,14 @@
       "home": "Lucena",
       "away": "Atletico Centra",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.47,
@@ -1270533,10 +1270533,10 @@
       "home": "Lens",
       "away": "Reipertswiller",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1280676,7 +1280676,7 @@
       "home": "Usm Alger",
       "away": "Cs Sfaxien",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1285968,7 +1285968,7 @@
       "home": "Logrono (K)",
       "away": "Barcelona (K)",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "4"
