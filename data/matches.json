@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-20T22:31:27.510Z",
+  "updatedAt": "2026-12-20T22:46:28.359Z",
   "matches": [
     {
       "code": "5847028",
@@ -1268426,14 +1268426,14 @@
       "home": "Arsenal Sarand",
       "away": "Camioneros Luja",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.73,
