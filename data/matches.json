@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-20T16:02:11.772Z",
+  "updatedAt": "2026-12-20T16:16:27.486Z",
   "matches": [
     {
       "code": "5847028",
@@ -1258234,14 +1258234,14 @@
       "home": "Odisha Fc",
       "away": "Kerala Blasters",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.95,
@@ -1258430,7 +1258430,7 @@
       "home": "Dinamo Zagreb",
       "away": "Hajduk Split",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "1"
@@ -1258675,9 +1258675,9 @@
       "home": "Kisvarda",
       "away": "Mtk",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1258822,10 +1258822,10 @@
       "home": "Huesca",
       "away": "Real Madrid Ii",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1258871,9 +1258871,9 @@
       "home": "St. Truidense",
       "away": "Kortrijk",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1258920,7 +1258920,7 @@
       "home": "Olympiakos",
       "away": "Panetolikos",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1259018,10 +1259018,10 @@
       "home": "Arenas De Getx",
       "away": "Unionistas De S",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1259067,14 +1259067,14 @@
       "home": "Tenerife",
       "away": "Oviedo",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.92,
@@ -1259116,14 +1259116,14 @@
       "home": "Celta Vigo",
       "away": "Atletico Madrid",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 3.59,
@@ -1259459,10 +1259459,10 @@
       "home": "Carlisle",
       "away": "Aldershot",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1259508,10 +1259508,10 @@
       "home": "Cd Badajoz",
       "away": "Estepona",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1259557,10 +1259557,10 @@
       "home": "Muğlaspor",
       "away": "A. Keçiörengücü",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1259655,10 +1259655,10 @@
       "home": "Osasuna Ii",
       "away": "Naxara",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1259753,10 +1259753,10 @@
       "home": "Real Avila",
       "away": "Talavera Cf",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1268377,7 +1268377,7 @@
       "home": "Sevilla Iii",
       "away": "Bollullos",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1269308,7 +1269308,7 @@
       "home": "Calamocha",
       "away": "Barcelona B",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1269357,7 +1269357,7 @@
       "home": "Uta Arad",
       "away": "Universitatea C",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "2"
@@ -1269654,7 +1269654,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1269798,10 +1269798,10 @@
       "home": "Xerez",
       "away": "Mijas Las Lagun",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1269896,10 +1269896,10 @@
       "home": "Mosconia",
       "away": "Siero",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1270680,7 +1270680,7 @@
       "home": "Olimpico Totan",
       "away": "Alcantarilla",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1270729,7 +1270729,7 @@
       "home": "Sporting Hasse",
       "away": "Lokeren-Temse",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1270781,7 +1270781,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1272395,10 +1272395,10 @@
       "home": "Hibernian (K)",
       "away": "Rangers (K)",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1273081,7 +1273081,7 @@
       "home": "Sporting Covil",
       "away": "Cd Mafra",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1273130,7 +1273130,7 @@
       "home": "Paredes",
       "away": "Varzim",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1273179,7 +1273179,7 @@
       "home": "Oliveirense",
       "away": "Atletico",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1274551,14 +1274551,14 @@
       "home": "Okinawa Sv",
       "away": "Criacao Shinjuk",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.61,
@@ -1274796,7 +1274796,7 @@
       "home": "Ol. Safi",
       "away": "Olympique Dchei",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1274845,10 +1274845,10 @@
       "home": "Pacos Ferreira",
       "away": "Vianense",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "3",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "3",
@@ -1274894,7 +1274894,7 @@
       "home": "Fafe",
       "away": "Leca",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1276756,7 +1276756,7 @@
       "home": "Adama City",
       "away": "Fasil Kenema",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1279843,9 +1279843,9 @@
       "home": "Hamburger Sv (",
       "away": "Bayern München ",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1283567,14 +1283567,14 @@
       "home": "Val Minor U18",
       "away": "Compostela U19",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.63,
@@ -1283714,14 +1283714,14 @@
       "home": "Getafe U18",
       "away": "Sporting Hortal",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.29,
@@ -1283910,14 +1283910,14 @@
       "home": "Leganes U19",
       "away": "Real Madrid U19",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "5",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.45,
@@ -1283959,14 +1283959,14 @@
       "home": "Rayo Majadahon",
       "away": "Toledo U19",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.27,
@@ -1284008,14 +1284008,14 @@
       "home": "Union Adarve U",
       "away": "Las Rozas U18",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.36,
@@ -1284057,14 +1284057,14 @@
       "home": "Ural U19",
       "away": "Deportivo La Co",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 6.71,
@@ -1284155,14 +1284155,14 @@
       "home": "Damm U18",
       "away": "Real Zaragoza U",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.47,
@@ -1284253,14 +1284253,14 @@
       "home": "San Francisco ",
       "away": "Mallorca U19",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "4"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.28,
@@ -1284351,14 +1284351,14 @@
       "home": "Levante U19",
       "away": "Roda U18",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1,
@@ -1284400,14 +1284400,14 @@
       "home": "Real Oviedo U1",
       "away": "Real Aviles U18",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.24,
@@ -1284498,14 +1284498,14 @@
       "home": "Danok Bat U18",
       "away": "Sociedad U19",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.84,
@@ -1285235,7 +1285235,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1285432,7 +1285432,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1285527,10 +1285527,10 @@
       "home": "Al Nassr (Riya",
       "away": "Al Kholood",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1286313,7 +1286313,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1288222,14 +1288222,14 @@
       "home": "Mombasa United",
       "away": "Posta Rangers",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.98,
@@ -1288810,7 +1288810,7 @@
       "home": "Porreres",
       "away": "Migjorn",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1288908,7 +1288908,7 @@
       "home": "Niger Tornadoe",
       "away": "Doma United",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1289398,10 +1289398,10 @@
       "home": "Rayo Alcobenda",
       "away": "Alcorcon U19",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1289447,10 +1289447,10 @@
       "home": "Aoiz",
       "away": "Mutilvera",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1289790,14 +1289790,14 @@
       "home": "Sobradillo U19",
       "away": "Mensajero U18",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.62,
@@ -1289986,14 +1289986,14 @@
       "home": "Tenerife U19",
       "away": "San Jose U18",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1,
@@ -1290035,14 +1290035,14 @@
       "home": "Ud Longuera To",
       "away": "Unión Sur Yaiza",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.47,
@@ -1290084,14 +1290084,14 @@
       "home": "35600 U19",
       "away": "Las Zocas U18",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.32,
@@ -1290133,14 +1290133,14 @@
       "home": "Atlético B. Ho",
       "away": "Arucas U18",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "6",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.53,
@@ -1290182,7 +1290182,7 @@
       "home": "Aduana Stars",
       "away": "Vision",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1290280,14 +1290280,14 @@
       "home": "Sporting Gijon",
       "away": "Celta De Vigo U",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "4"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.82,
@@ -1290329,7 +1290329,7 @@
       "home": "Young Apostles",
       "away": "Hearts Of Oak",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1290476,14 +1290476,14 @@
       "home": "Valle De Arang",
       "away": "Atlético Monzón",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.12,
@@ -1290525,14 +1290525,14 @@
       "home": "Huesca U18",
       "away": "Sabadell U18",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.53,
@@ -1290574,14 +1290574,14 @@
       "home": "Girona U19",
       "away": "Osasuna U19",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.41,
@@ -1290623,14 +1290623,14 @@
       "home": "Alhendín U19",
       "away": "Real Betis U19",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.66,
@@ -1290672,14 +1290672,14 @@
       "home": "Granada U18",
       "away": "Mosquito U19",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.26,
@@ -1290721,14 +1290721,14 @@
       "home": "Almeria U18",
       "away": "Atlético Melill",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1,
@@ -1290770,14 +1290770,14 @@
       "home": "Arenas De Armi",
       "away": "Tomares U18",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.72,
@@ -1291505,10 +1291505,10 @@
       "home": "Oyonesa",
       "away": "Alfaro",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1292279,6 +1292279,153 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-20T15:16:41.273Z"
+    },
+    {
+      "code": "4564569",
+      "week": 24150,
+      "date": "21.12.2026",
+      "time": "18:30",
+      "league": "KATYK",
+      "home": "Mesaimeer",
+      "away": "Al Arabi",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.6,
+        "msX": 3.52,
+        "ms2": 1.46,
+        "cs1X": 1.71,
+        "cs12": 1.05,
+        "csX2": 1,
+        "au25Alt": 2.23,
+        "au25Ust": 1.25,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.29,
+        "kgYok": 2.14,
+        "iy15Alt": 1.45,
+        "iy15Ust": 1.78,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.43,
+        "au35Ust": 1.82,
+        "gol01": 5.06,
+        "gol23": 1.92,
+        "gol46": 2.51,
+        "gol7": 5.97,
+        "iy1": 3.82,
+        "iyX": 2.24,
+        "iy2": 1.85
+      },
+      "openingRecordedAt": "2026-12-20T16:16:27.486Z"
+    },
+    {
+      "code": "4582042",
+      "week": 24150,
+      "date": "21.12.2026",
+      "time": "19:00",
+      "league": "BAHKK",
+      "home": "Al Ittifaq Maq",
+      "away": "Khalidiya",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.81,
+        "msX": 3.11,
+        "ms2": 1.76,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-20T16:16:27.486Z"
+    },
+    {
+      "code": "4588219",
+      "week": 24150,
+      "date": "22.12.2026",
+      "time": "01:05",
+      "league": "JAM",
+      "home": "Chapelton",
+      "away": "Montego Bay Uni",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 11,
+        "msX": 4.93,
+        "ms2": 1,
+        "cs1X": 2.96,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.65,
+        "kgYok": 1.56,
+        "iy15Alt": 1.54,
+        "iy15Ust": 1.67,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.51,
+        "au35Ust": 1.72,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 8.49,
+        "iyX": 2.74,
+        "iy2": 1.31
+      },
+      "openingRecordedAt": "2026-12-20T16:16:27.486Z"
     }
   ]
 }
