@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-20T14:01:44.767Z",
+  "updatedAt": "2026-12-20T14:16:32.324Z",
   "matches": [
     {
       "code": "5847028",
@@ -1257009,14 +1257009,14 @@
       "home": "Aberdeen",
       "away": "Celtic",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 5.21,
@@ -1257257,7 +1257257,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1257401,7 +1257401,7 @@
       "home": "Vaduz",
       "away": "Lugano",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1257450,7 +1257450,7 @@
       "home": "Iğdır Fk",
       "away": "Van Spor Fk",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1257499,9 +1257499,9 @@
       "home": "Samsunspor",
       "away": "Gaziantep Fk",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1257548,7 +1257548,7 @@
       "home": "Albacete",
       "away": "Mallorca",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1257597,9 +1257597,9 @@
       "home": "Vallecano",
       "away": "Malaga",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1258040,7 +1258040,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1258185,10 +1258185,10 @@
       "home": "Catanzaro",
       "away": "Arezzo",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1258332,10 +1258332,10 @@
       "home": "Torino",
       "away": "Cagliari",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1258383,7 +1258383,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1258430,10 +1258430,10 @@
       "home": "Dinamo Zagreb",
       "away": "Hajduk Split",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1258479,10 +1258479,10 @@
       "home": "Unione V.",
       "away": "Monza",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1258577,10 +1258577,10 @@
       "home": "Wealdstone",
       "away": "Barrow",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1268331,7 +1268331,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1269014,7 +1269014,7 @@
       "home": "Man City (K)",
       "away": "Everton (K)",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "5",
         "away": "1"
@@ -1269063,14 +1269063,14 @@
       "home": "Neftchi Baku",
       "away": "Qabala",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.14,
@@ -1269112,10 +1269112,10 @@
       "home": "Sable-Sur-Sart",
       "away": "Rennes",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1269164,7 +1269164,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1270631,10 +1270631,10 @@
       "home": "Leixoes",
       "away": "Farense",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1271905,7 +1271905,7 @@
       "home": "Progrès Sakiet",
       "away": "Us Ben Guerdane",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1271954,7 +1271954,7 @@
       "home": "Hammam-Lif",
       "away": "Monastir",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1272297,7 +1272297,7 @@
       "home": "Glas. City (K)",
       "away": "Hearts (K)",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1273032,9 +1273032,9 @@
       "home": "Hamrun",
       "away": "Sannat Lions",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1274700,7 +1274700,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1275482,7 +1275482,7 @@
       "home": "Widad Amel",
       "away": "Na Hussein Dey",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1278863,7 +1278863,7 @@
       "home": "Gasogi United",
       "away": "Amagaju",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1279990,7 +1279990,7 @@
       "home": "Rb Leipzig (K)",
       "away": "Hoffenheim (K)",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1280090,7 +1280090,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1280284,7 +1280284,7 @@
       "home": "Napsa Stars",
       "away": "Zanaco",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "2"
@@ -1280333,7 +1280333,7 @@
       "home": "Sc Villa",
       "away": "Kampala City",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1284841,7 +1284841,7 @@
       "home": "Mutondo Stars",
       "away": "Chirundu United",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "3"
@@ -1284890,7 +1284890,7 @@
       "home": "Makeni All Sta",
       "away": "Man Utd Zambia ",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1284939,7 +1284939,7 @@
       "home": "Etincelles",
       "away": "Etoile De Lest",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "1"
@@ -1286507,7 +1286507,7 @@
       "home": "Al Ahli",
       "away": "Al Waab",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1288712,7 +1288712,7 @@
       "home": "Leopards Sc",
       "away": "Mathare",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1291838,6 +1291838,202 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-20T13:46:30.413Z"
+    },
+    {
+      "code": "4581466",
+      "week": 24150,
+      "date": "21.12.2026",
+      "time": "13:00",
+      "league": "KEN",
+      "home": "Ulinzi Stars",
+      "away": "Aps Bomet",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.93,
+        "msX": 2.48,
+        "ms2": 1.99,
+        "cs1X": 1.32,
+        "cs12": 1.19,
+        "csX2": 1.11,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.97,
+        "kgYok": 1.35,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.95,
+        "au15Ust": 1.36,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-20T14:16:32.324Z"
+    },
+    {
+      "code": "4581467",
+      "week": 24150,
+      "date": "21.12.2026",
+      "time": "14:00",
+      "league": "KEN",
+      "home": "Migori Youth",
+      "away": "Bandari",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.85,
+        "msX": 2.47,
+        "ms2": 3.29,
+        "cs1X": 1.07,
+        "cs12": 1.19,
+        "csX2": 1.38,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.21,
+        "kgYok": 1.26,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.77,
+        "au15Ust": 1.47,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-20T14:16:32.324Z"
+    },
+    {
+      "code": "4581462",
+      "week": 24150,
+      "date": "21.12.2026",
+      "time": "15:00",
+      "league": "KEN",
+      "home": "Transmara Suga",
+      "away": "Muranga All Sta",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.94,
+        "msX": 2.58,
+        "ms2": 2.9,
+        "cs1X": 1.11,
+        "cs12": 1.17,
+        "csX2": 1.35,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.92,
+        "kgYok": 1.37,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.02,
+        "au15Ust": 1.33,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-20T14:16:32.324Z"
+    },
+    {
+      "code": "4581463",
+      "week": 24150,
+      "date": "21.12.2026",
+      "time": "16:00",
+      "league": "KEN",
+      "home": "Police",
+      "away": "Gor Mahia",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.86,
+        "msX": 2.49,
+        "ms2": 2.02,
+        "cs1X": 1.31,
+        "cs12": 1.18,
+        "csX2": 1.12,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.96,
+        "kgYok": 1.35,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.96,
+        "au15Ust": 1.35,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-20T14:16:32.324Z"
     }
   ]
 }
