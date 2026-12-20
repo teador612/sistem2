@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-20T09:16:28.411Z",
+  "updatedAt": "2026-12-20T09:31:27.108Z",
   "matches": [
     {
       "code": "5847028",
@@ -1255931,14 +1255931,14 @@
       "home": "Arema",
       "away": "Persib",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 3.81,
@@ -1268820,7 +1268820,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1279941,7 +1279941,7 @@
       "home": "Kui Tan",
       "away": "South China",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "1"
@@ -1280186,14 +1280186,14 @@
       "home": "Hong Kong Fc",
       "away": "Kitchee Footbal",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 9.09,
@@ -1290270,6 +1290270,104 @@
         "iy2": 6.65
       },
       "openingRecordedAt": "2026-12-20T09:16:28.411Z"
+    },
+    {
+      "code": "4553125",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "14:00",
+      "league": "ISPU18",
+      "home": "Sporting Gijon",
+      "away": "Celta De Vigo U",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.82,
+        "msX": 3.64,
+        "ms2": 1.41,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 2.48,
+        "au25Ust": 1.18,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-20T09:31:27.107Z"
+    },
+    {
+      "code": "4526498",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "18:00",
+      "league": "GANA",
+      "home": "Young Apostles",
+      "away": "Hearts Of Oak",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.71,
+        "msX": 2.53,
+        "ms2": 2.07,
+        "cs1X": 1.29,
+        "cs12": 1.17,
+        "csX2": 1.14,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.96,
+        "kgYok": 1.35,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.96,
+        "au15Ust": 1.35,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 3.62,
+        "iyX": 1.6,
+        "iy2": 2.87
+      },
+      "openingRecordedAt": "2026-12-20T09:31:27.107Z"
     }
   ]
 }
