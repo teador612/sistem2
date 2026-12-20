@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-20T21:31:48.197Z",
+  "updatedAt": "2026-12-20T21:46:52.324Z",
   "matches": [
     {
       "code": "5847028",
@@ -1261076,14 +1261076,14 @@
       "home": "Villarreal B",
       "away": "Sant Andreu",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.63,
@@ -1261125,7 +1261125,7 @@
       "home": "Atalanta",
       "away": "Napoli",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "2"
@@ -1261177,7 +1261177,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1261272,7 +1261272,7 @@
       "home": "Santa Clara",
       "away": "Guimaraes",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
