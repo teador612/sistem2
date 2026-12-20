@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-20T00:46:29.095Z",
+  "updatedAt": "2026-12-20T01:02:01.007Z",
   "matches": [
     {
       "code": "5847028",
@@ -1257008,7 +1257008,7 @@
       "league": "İKP",
       "home": "Aberdeen",
       "away": "Celtic",
-      "mbs": 3,
+      "mbs": 2,
       "status": 0,
       "score": {
         "home": null,
@@ -1267544,10 +1267544,10 @@
       "home": "Managua",
       "away": "Real Esteli",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1286595,6 +1286595,104 @@
         "iy2": 2.28
       },
       "openingRecordedAt": "2026-12-19T19:16:34.989Z"
+    },
+    {
+      "code": "4531082",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "14:00",
+      "league": "İSTL",
+      "home": "Pozoblanco",
+      "away": "Dos Hermanas 19",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 4.67,
+        "msX": 3.96,
+        "ms2": 1.28,
+        "cs1X": 2.01,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.36,
+        "kgYok": 1.96,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.43,
+        "au35Ust": 1.82,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-20T01:02:01.006Z"
+    },
+    {
+      "code": "4581331",
+      "week": 24150,
+      "date": "20.12.2026",
+      "time": "15:00",
+      "league": "SUUD2",
+      "home": "Al Rawdhah",
+      "away": "Al-Hada",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.78,
+        "msX": 2.85,
+        "ms2": 2.99,
+        "cs1X": 1.11,
+        "cs12": 1.12,
+        "csX2": 1.42,
+        "au25Alt": 1.49,
+        "au25Ust": 1.73,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.57,
+        "kgYok": 1.64,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-20T01:02:01.006Z"
     }
   ]
 }
