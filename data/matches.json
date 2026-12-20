@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-20T07:46:17.802Z",
+  "updatedAt": "2026-12-20T08:16:40.769Z",
   "matches": [
     {
       "code": "5847028",
@@ -936887,7 +936887,7 @@
       "code": "4510092",
       "week": 24150,
       "date": "24.12.2026",
-      "time": "03:00",
+      "time": "18:45",
       "league": "TANZ",
       "home": "Simba",
       "away": "Mbeya City",
@@ -1255833,10 +1255833,10 @@
       "home": "Adelaide Unite",
       "away": "Newcastle Jet",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1268867,7 +1268867,7 @@
       "home": "Sydney (K)",
       "away": "Central Coast M",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1279943,7 +1279943,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1280137,14 +1280137,14 @@
       "home": "Buler Rangers",
       "away": "Wofoo Tai Po",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.06,
