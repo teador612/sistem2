@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T14:01:55.296Z",
+  "updatedAt": "2026-12-21T14:16:30.733Z",
   "matches": [
     {
       "code": "5847028",
@@ -1261370,10 +1261370,10 @@
       "home": "Mardin 1969",
       "away": "Pendikspor",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1286213,10 +1286213,10 @@
       "home": "Ha Noi T&T",
       "away": "M Nam Dinh",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1292093,7 +1292093,7 @@
       "home": "Tusker",
       "away": "3k",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1292191,14 +1292191,14 @@
       "home": "Al Jeel",
       "away": "Al Bukayriyah",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.2,
@@ -1292436,7 +1292436,7 @@
       "home": "Umm Salal",
       "away": "Al Shamal",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1292730,7 +1292730,7 @@
       "home": "Kerkennah",
       "away": "Sporting Ben Ar",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1292828,7 +1292828,7 @@
       "home": "Cs Msaken",
       "away": "Sfax Railways",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1292877,7 +1292877,7 @@
       "home": "Megrine",
       "away": "Cs Chebba",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "2"
@@ -1295376,7 +1295376,7 @@
       "home": "Ibri",
       "away": "Al Nahda",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1295425,7 +1295425,7 @@
       "home": "Us Tataouine",
       "away": "Beni Khalled",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
