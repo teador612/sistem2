@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T20:31:55.175Z",
+  "updatedAt": "2026-12-21T20:46:38.062Z",
   "matches": [
     {
       "code": "5847028",
@@ -838696,14 +838696,14 @@
       "home": "Redditch Unite",
       "away": "Worcester City",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.7,
@@ -1261566,7 +1261566,7 @@
       "home": "Rio Ave",
       "away": "Benfica",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "5"
@@ -1261615,10 +1261615,10 @@
       "home": "Celta Vigo Ii",
       "away": "Eldense",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1261716,7 +1261716,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1292681,14 +1292681,14 @@
       "home": "As Agareb",
       "away": "As Slimane",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 7.73,
@@ -1292779,14 +1292779,14 @@
       "home": "El Makarem De ",
       "away": "Stade Soussien",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.57,
@@ -1292926,14 +1292926,14 @@
       "home": "Bouchamma",
       "away": "Sc Moknine",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.38,
@@ -1298213,7 +1298213,7 @@
       "code": "4523717",
       "week": 24150,
       "date": "23.12.2026",
-      "time": "20:30",
+      "time": "15:30",
       "league": "ARNV",
       "home": "Partizan Tiran",
       "away": "Af Elbasani",
