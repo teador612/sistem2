@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T13:16:37.243Z",
+  "updatedAt": "2026-12-21T13:46:49.582Z",
   "matches": [
     {
       "code": "5847028",
@@ -1278324,14 +1278324,14 @@
       "home": "Cbe",
       "away": "Hadiya Hosaena",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.92,
@@ -1286213,10 +1286213,10 @@
       "home": "Ha Noi T&T",
       "away": "M Nam Dinh",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1292142,14 +1292142,14 @@
       "home": "Sohar Club",
       "away": "Al Nasr",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.7,
@@ -1292733,7 +1292733,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1292879,8 +1292879,8 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1295376,14 +1295376,14 @@
       "home": "Ibri",
       "away": "Al Nahda",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.42,
@@ -1297375,6 +1297375,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-21T13:16:37.242Z"
+    },
+    {
+      "code": "4585548",
+      "week": 24150,
+      "date": "22.12.2026",
+      "time": "16:10",
+      "league": "UMM",
+      "home": "Dhofar Scsc",
+      "away": "Bahla Club",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.33,
+        "msX": 2.68,
+        "ms2": 2.25,
+        "cs1X": 1.23,
+        "cs12": 1.16,
+        "csX2": 1.22,
+        "au25Alt": 1.46,
+        "au25Ust": 1.78,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.56,
+        "kgYok": 1.65,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-21T13:46:49.581Z"
     }
   ]
 }
