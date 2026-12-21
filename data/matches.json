@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T15:16:35.504Z",
+  "updatedAt": "2026-12-21T15:31:52.585Z",
   "matches": [
     {
       "code": "5847028",
@@ -1287490,7 +1287490,7 @@
       "status": 4,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1292242,7 +1292242,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1292289,10 +1292289,10 @@
       "home": "Mesaimeer",
       "away": "Al Arabi",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1292488,7 +1292488,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1297478,15 +1297478,15 @@
       "code": "4544801",
       "week": 24150,
       "date": "21.12.2026",
-      "time": "17:00",
+      "time": "17:02",
       "league": "İTAPŞ1",
       "home": "Albinoleffe U2",
       "away": "Torino U20",
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
-        "away": "2"
+        "home": "2",
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
