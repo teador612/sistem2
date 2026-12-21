@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T02:46:15.992Z",
+  "updatedAt": "2026-12-21T05:16:31.526Z",
   "matches": [
     {
       "code": "5847028",
@@ -1292186,7 +1292186,7 @@
       "code": "4538772",
       "week": 24150,
       "date": "21.12.2026",
-      "time": "17:35",
+      "time": "15:00",
       "league": "SUUD1",
       "home": "Al Jeel",
       "away": "Al Bukayriyah",
@@ -1292965,6 +1292965,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-20T21:02:02.567Z"
+    },
+    {
+      "code": "4556491",
+      "week": 24150,
+      "date": "31.12.2026",
+      "time": "16:00",
+      "league": "RUA",
+      "home": "Bugesera",
+      "away": "Apr Kigali",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.84,
+        "msX": 2.72,
+        "ms2": 1.65,
+        "cs1X": 1.54,
+        "cs12": 1.15,
+        "csX2": 1,
+        "au25Alt": 1.31,
+        "au25Ust": 2.13,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.91,
+        "kgYok": 1.41,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-21T05:16:31.526Z"
     }
   ]
 }
