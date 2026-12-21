@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T13:46:49.582Z",
+  "updatedAt": "2026-12-21T14:01:55.296Z",
   "matches": [
     {
       "code": "5847028",
@@ -1255784,7 +1255784,7 @@
       "home": "Once Caldas",
       "away": "America De Cali",
       "mbs": 3,
-      "status": 4,
+      "status": 8,
       "score": {
         "home": "1",
         "away": "0"
@@ -1286017,7 +1286017,7 @@
       "home": "Sassuolo U20",
       "away": "Roma U20",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1291946,10 +1291946,10 @@
       "home": "Transmara Suga",
       "away": "Muranga All Sta",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1292093,14 +1292093,14 @@
       "home": "Tusker",
       "away": "3k",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.71,
@@ -1292142,7 +1292142,7 @@
       "home": "Sohar Club",
       "away": "Al Nasr",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1292436,14 +1292436,14 @@
       "home": "Umm Salal",
       "away": "Al Shamal",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.04,
@@ -1292730,14 +1292730,14 @@
       "home": "Kerkennah",
       "away": "Sporting Ben Ar",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.06,
@@ -1292828,14 +1292828,14 @@
       "home": "Cs Msaken",
       "away": "Sfax Railways",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.9,
@@ -1292877,14 +1292877,14 @@
       "home": "Megrine",
       "away": "Cs Chebba",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.47,
@@ -1295425,14 +1295425,14 @@
       "home": "Us Tataouine",
       "away": "Beni Khalled",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.26,
@@ -1297424,6 +1297424,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-21T13:46:49.581Z"
+    },
+    {
+      "code": "4588788",
+      "week": 24150,
+      "date": "23.12.2026",
+      "time": "19:00",
+      "league": "SUUSK",
+      "home": "Al Ahli (Cidde",
+      "away": "Al Nassr (Riyad",
+      "mbs": 1,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.26,
+        "msX": 3.23,
+        "ms2": 2.02,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-21T14:01:55.296Z"
     }
   ]
 }
