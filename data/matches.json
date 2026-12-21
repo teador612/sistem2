@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T17:02:11.031Z",
+  "updatedAt": "2026-12-21T17:16:45.699Z",
   "matches": [
     {
       "code": "5847028",
@@ -1261421,7 +1261421,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1291652,10 +1291652,10 @@
       "home": "Sunderland (B)",
       "away": "Fulham (B)",
       "mbs": 3,
-      "status": 0,
+      "status": 9,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1292235,14 +1292235,14 @@
       "code": "4585546",
       "week": 24150,
       "date": "21.12.2026",
-      "time": "18:13",
+      "time": "18:10",
       "league": "UMM",
       "home": "Al Shabab",
       "away": "Saham",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1292292,7 +1292292,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1292338,7 +1292338,7 @@
       "home": "Al Ittifaq Maq",
       "away": "Khalidiya",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1292583,7 +1292583,7 @@
       "home": "Al Muharraq",
       "away": "Al Ahli Manama",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
