@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T07:46:17.017Z",
+  "updatedAt": "2026-12-21T08:16:46.923Z",
   "matches": [
     {
       "code": "5847028",
@@ -1261321,10 +1261321,10 @@
       "home": "Macarthur",
       "away": "Cc Mariners",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
