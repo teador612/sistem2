@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T16:16:50.752Z",
+  "updatedAt": "2026-12-21T16:31:36.930Z",
   "matches": [
     {
       "code": "5847028",
@@ -1292240,7 +1292240,7 @@
       "home": "Al Shabab",
       "away": "Saham",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "1"
@@ -1292289,14 +1292289,14 @@
       "home": "Mesaimeer",
       "away": "Al Arabi",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 3.6,
@@ -1292487,7 +1292487,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
