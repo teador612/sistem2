@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T21:31:59.458Z",
+  "updatedAt": "2026-12-21T21:46:46.364Z",
   "matches": [
     {
       "code": "5847028",
@@ -838696,7 +838696,7 @@
       "home": "Redditch Unite",
       "away": "Worcester City",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "2"
@@ -1261762,14 +1261762,14 @@
       "home": "Famalicao",
       "away": "Porto",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "3"
       },
       "openingOdds": {
         "ms1": 6.34,
