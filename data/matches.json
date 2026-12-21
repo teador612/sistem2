@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T18:46:19.708Z",
+  "updatedAt": "2026-12-21T19:16:37.175Z",
   "matches": [
     {
       "code": "5847028",
@@ -1261419,9 +1261419,9 @@
       "home": "Manisa Futbol ",
       "away": "Sarıyer",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "5",
+        "home": "6",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1261468,10 +1261468,10 @@
       "home": "Trabzonspor",
       "away": "Kocaelispor",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1261517,14 +1261517,14 @@
       "home": "Universitatea ",
       "away": "Otelul Galati",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.19,
@@ -1261566,10 +1261566,10 @@
       "home": "Rio Ave",
       "away": "Benfica",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1275036,19 +1275036,19 @@
       "code": "4522587",
       "week": 24150,
       "date": "21.12.2026",
-      "time": "20:30",
+      "time": "20:00",
       "league": "SUUD",
       "home": "Al Ittihad (Ci",
       "away": "Al Shabab (Riya",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "4"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "3"
       },
       "openingOdds": {
         "ms1": 1.78,
@@ -1279892,7 +1279892,7 @@
       "home": "Wolfsburg (K)",
       "away": "Union Berlin (K",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "4",
         "away": "1"
@@ -1285129,8 +1285129,8 @@
     {
       "code": "4553124",
       "week": 24150,
-      "date": "20.12.2026",
-      "time": "18:30",
+      "date": "23.12.2026",
+      "time": "20:45",
       "league": "ISPU18",
       "home": "Solares U19",
       "away": "Bansander U19",
@@ -1286360,7 +1286360,7 @@
       "home": "Ham Kam",
       "away": "Kongsvinger",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1289888,14 +1289888,14 @@
       "home": "Waterhouse",
       "away": "Portmore United",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.56,
@@ -1291701,10 +1291701,10 @@
       "home": "Newcastle (B)",
       "away": "Bournemouth U21",
       "mbs": 3,
-      "status": 0,
+      "status": 9,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1297772,7 +1297772,7 @@
       "code": "4585549",
       "week": 24150,
       "date": "22.12.2026",
-      "time": "18:10",
+      "time": "18:30",
       "league": "UMM",
       "home": "Al Musannah",
       "away": "Al Seeb",
