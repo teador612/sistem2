@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T20:16:22.731Z",
+  "updatedAt": "2026-12-21T20:31:55.175Z",
   "matches": [
     {
       "code": "5847028",
@@ -838698,7 +838698,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1261568,8 +1261568,8 @@
       "mbs": 1,
       "status": 3,
       "score": {
-        "home": "1",
-        "away": "4"
+        "home": "2",
+        "away": "5"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1261615,14 +1261615,14 @@
       "home": "Celta Vigo Ii",
       "away": "Eldense",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 2.32,
