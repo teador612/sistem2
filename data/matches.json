@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T19:46:49.176Z",
+  "updatedAt": "2026-12-21T20:01:59.003Z",
   "matches": [
     {
       "code": "5847028",
@@ -838696,10 +838696,10 @@
       "home": "Redditch Unite",
       "away": "Worcester City",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1261517,9 +1261517,9 @@
       "home": "Universitatea ",
       "away": "Otelul Galati",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "4",
+        "home": "6",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1261566,7 +1261566,7 @@
       "home": "Rio Ave",
       "away": "Benfica",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "2"
@@ -1261617,7 +1261617,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
