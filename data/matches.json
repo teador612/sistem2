@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T11:46:46.399Z",
+  "updatedAt": "2026-12-21T12:16:48.325Z",
   "matches": [
     {
       "code": "5847028",
@@ -1286115,14 +1286115,14 @@
       "home": "Da Nang",
       "away": "Cand",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 5,
@@ -1286164,14 +1286164,14 @@
       "home": "Van Hoa Hai Ph",
       "away": "Clb Tp Ho Chi M",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 2.48,
@@ -1289741,14 +1289741,14 @@
       "home": "Bac Ninh",
       "away": "Thanh Hoa",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.95,
@@ -1290868,7 +1290868,7 @@
       "home": "Lazio U20",
       "away": "Hellas Verona U",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1291848,7 +1291848,7 @@
       "home": "Ulinzi Stars",
       "away": "Aps Bomet",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "1"
@@ -1291897,14 +1291897,14 @@
       "home": "Migori Youth",
       "away": "Bandari",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.85,
@@ -1292044,14 +1292044,14 @@
       "home": "Shabana",
       "away": "Kcb",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.85,
@@ -1297277,6 +1297277,55 @@
         "iy2": 2.25
       },
       "openingRecordedAt": "2026-12-21T11:46:46.398Z"
+    },
+    {
+      "code": "4547722",
+      "week": 24150,
+      "date": "22.12.2026",
+      "time": "16:00",
+      "league": "UGA",
+      "home": "Police",
+      "away": "Ura",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.03,
+        "msX": 2.71,
+        "ms2": 2.58,
+        "cs1X": 1.17,
+        "cs12": 1.15,
+        "csX2": 1.3,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-21T12:16:48.324Z"
     }
   ]
 }
