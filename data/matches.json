@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T16:46:17.827Z",
+  "updatedAt": "2026-12-21T17:02:11.031Z",
   "matches": [
     {
       "code": "5847028",
@@ -1261419,10 +1261419,10 @@
       "home": "Manisa Futbol ",
       "away": "Sarıyer",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1261468,10 +1261468,10 @@
       "home": "Trabzonspor",
       "away": "Kocaelispor",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1279892,10 +1279892,10 @@
       "home": "Wolfsburg (K)",
       "away": "Union Berlin (K",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1286360,10 +1286360,10 @@
       "home": "Ham Kam",
       "away": "Kongsvinger",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1292291,7 +1292291,7 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1292338,14 +1292338,14 @@
       "home": "Al Ittifaq Maq",
       "away": "Khalidiya",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.81,
@@ -1292485,9 +1292485,9 @@
       "home": "Ranchers Bees",
       "away": "Kun Khalifat",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "3",
+        "home": "4",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1292534,7 +1292534,7 @@
       "home": "Fanja",
       "away": "Sur",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1292583,14 +1292583,14 @@
       "home": "Al Muharraq",
       "away": "Al Ahli Manama",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.33,
