@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24150,
-  "updatedAt": "2026-12-21T05:16:31.526Z",
+  "updatedAt": "2026-12-21T06:31:33.848Z",
   "matches": [
     {
       "code": "5847028",
@@ -1293014,6 +1293014,153 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-21T05:16:31.526Z"
+    },
+    {
+      "code": "4550454",
+      "week": 24150,
+      "date": "22.12.2026",
+      "time": "11:30",
+      "league": "ENDL1",
+      "home": "Dewa United",
+      "away": "Bali United",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.36,
+        "msX": 3.68,
+        "ms2": 4.12,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 1.84,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.31,
+        "kgYok": 2.07,
+        "iy15Alt": 1.47,
+        "iy15Ust": 1.77,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.45,
+        "au35Ust": 1.8,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.74,
+        "iyX": 2.29,
+        "iy2": 4.21
+      },
+      "openingRecordedAt": "2026-12-21T06:31:33.848Z"
+    },
+    {
+      "code": "4551394",
+      "week": 24150,
+      "date": "22.12.2026",
+      "time": "13:00",
+      "league": "VİET",
+      "home": "Lg Hn Acb",
+      "away": "Hong Linh Ha Ti",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.42,
+        "msX": 2.4,
+        "ms2": 2.39,
+        "cs1X": 1.2,
+        "cs12": 1.21,
+        "csX2": 1.2,
+        "au25Alt": 1.32,
+        "au25Ust": 2.04,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.68,
+        "kgYok": 1.53,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 3.03,
+        "iyX": 1.72,
+        "iy2": 3
+      },
+      "openingRecordedAt": "2026-12-21T06:31:33.848Z"
+    },
+    {
+      "code": "4523226",
+      "week": 24150,
+      "date": "22.12.2026",
+      "time": "14:00",
+      "league": "PORU23",
+      "home": "Sporting Braga",
+      "away": "Estrela U23",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.45,
+        "msX": 3.44,
+        "ms2": 3.76,
+        "cs1X": 1,
+        "cs12": 1.05,
+        "csX2": 1.72,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-21T06:31:33.848Z"
     }
   ]
 }
