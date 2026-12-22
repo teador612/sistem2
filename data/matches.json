@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T05:46:26.963Z",
+  "updatedAt": "2026-12-22T07:02:06.747Z",
   "matches": [
     {
       "code": "5847028",
@@ -1295614,7 +1295614,7 @@
     },
     {
       "code": "4550457",
-      "week": 24150,
+      "week": 24151,
       "date": "22.12.2026",
       "time": "15:00",
       "league": "ENDL1",
@@ -1299433,6 +1299433,55 @@
         "iy2": 2.01
       },
       "openingRecordedAt": "2026-12-22T05:46:26.963Z"
+    },
+    {
+      "code": "4584356",
+      "week": 24151,
+      "date": "22.12.2026",
+      "time": "20:30",
+      "league": "TÜK",
+      "home": "Fenerbahçe",
+      "away": "Erzincanspor",
+      "mbs": 1,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1,
+        "msX": 10.4,
+        "ms2": 17.15,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 5.24,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.92,
+        "kgYok": 1.11,
+        "iy15Alt": 1.61,
+        "iy15Ust": 1.59,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.6,
+        "au35Ust": 1.59,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.09,
+        "iyX": 3.42,
+        "iy2": 25.5
+      },
+      "openingRecordedAt": "2026-12-22T07:02:06.746Z"
     }
   ]
 }
