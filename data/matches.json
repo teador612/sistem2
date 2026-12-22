@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T07:02:06.747Z",
+  "updatedAt": "2026-12-22T07:16:21.391Z",
   "matches": [
     {
       "code": "5847028",
@@ -469719,21 +469719,21 @@
     },
     {
       "code": "4588227",
-      "week": null,
-      "date": "12.09.2026",
-      "time": "22:00",
-      "league": "İNP",
-      "home": "SUNDERLAND",
-      "away": "ARSENAL",
-      "mbs": null,
-      "status": 4,
+      "week": 24151,
+      "date": "24.12.2026",
+      "time": "23:00",
+      "league": "JAM",
+      "home": "Racing United",
+      "away": "Mount Pleasant ",
+      "mbs": 3,
+      "status": 0,
       "score": {
-        "home": "0",
-        "away": "2"
+        "home": null,
+        "away": null
       },
       "halfTimeScore": {
-        "home": "0",
-        "away": "0"
+        "home": null,
+        "away": null
       },
       "openingOdds": {
         "ms1": 6.75,
@@ -1299482,6 +1299482,202 @@
         "iy2": 25.5
       },
       "openingRecordedAt": "2026-12-22T07:02:06.746Z"
+    },
+    {
+      "code": "4588226",
+      "week": 24151,
+      "date": "24.12.2026",
+      "time": "02:00",
+      "league": "JAM",
+      "home": "Waterhouse",
+      "away": "Humble Lions",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1,
+        "msX": 7.55,
+        "ms2": 14.4,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 3.34,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-22T07:16:21.391Z"
+    },
+    {
+      "code": "4582008",
+      "week": 24151,
+      "date": "24.12.2026",
+      "time": "19:00",
+      "league": "BAH2",
+      "home": "Buri",
+      "away": "Bahrain Sc",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.25,
+        "msX": 3.07,
+        "ms2": 1.63,
+        "cs1X": 1.53,
+        "cs12": 1.1,
+        "csX2": 1.07,
+        "au25Alt": 1.67,
+        "au25Ust": 1.54,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.47,
+        "kgYok": 1.76,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-22T07:16:21.391Z"
+    },
+    {
+      "code": "4582009",
+      "week": 24151,
+      "date": "24.12.2026",
+      "time": "19:00",
+      "league": "BAH2",
+      "home": "Qalali",
+      "away": "Budaiya",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 17.15,
+        "msX": 8.54,
+        "ms2": 1,
+        "cs1X": 4.33,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.81,
+        "kgYok": 1.44,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.86,
+        "au35Ust": 1.41,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-22T07:16:21.391Z"
+    },
+    {
+      "code": "4588231",
+      "week": 24151,
+      "date": "24.12.2026",
+      "time": "23:00",
+      "league": "JAM",
+      "home": "Dunbeholden",
+      "away": "Arnett Gardens",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.88,
+        "msX": 3.24,
+        "ms2": 1.69,
+        "cs1X": 1.48,
+        "cs12": 1.08,
+        "csX2": 1.11,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-22T07:16:21.391Z"
     }
   ]
 }
