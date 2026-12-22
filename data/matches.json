@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T14:01:59.430Z",
+  "updatedAt": "2026-12-22T14:16:49.292Z",
   "matches": [
     {
       "code": "5847028",
@@ -1293465,9 +1293465,9 @@
       "home": "Maroons",
       "away": "Express",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1293514,7 +1293514,7 @@
       "home": "Mbarara City",
       "away": "Bul",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1293612,10 +1293612,10 @@
       "home": "Fc Goa",
       "away": "Atk Mohun Bagan",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1295624,7 +1295624,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1296699,10 +1296699,10 @@
       "home": "Al Zulfi",
       "away": "Al Akhdoud",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1297287,7 +1297287,7 @@
       "home": "Police",
       "away": "Ura",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1297380,19 +1297380,19 @@
       "code": "4585548",
       "week": 24151,
       "date": "22.12.2026",
-      "time": "16:10",
+      "time": "16:17",
       "league": "UMM",
       "home": "Dhofar Scsc",
       "away": "Bahla Club",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.33,
@@ -1297679,7 +1297679,7 @@
       "home": "Es Tunis",
       "away": "Es Zarzis",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
@@ -1297919,7 +1297919,7 @@
       "code": "4570478",
       "week": 24151,
       "date": "23.12.2026",
-      "time": "03:00",
+      "time": "16:00",
       "league": "ZAM",
       "home": "Nkana",
       "away": "Konkola Blades",
@@ -1298659,7 +1298659,7 @@
       "home": "Kalaa Sport",
       "away": "Olympique Du Ke",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "2"
@@ -1298708,7 +1298708,7 @@
       "home": "Club Sportif K",
       "away": "Kasserine",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1298757,7 +1298757,7 @@
       "home": "Stade Gabesien",
       "away": "Kairouan",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1298806,7 +1298806,7 @@
       "home": "Us Ksour Sef",
       "away": "Gafsa",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
