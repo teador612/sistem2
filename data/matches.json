@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T15:16:39.837Z",
+  "updatedAt": "2026-12-22T15:31:56.082Z",
   "matches": [
     {
       "code": "5847028",
@@ -1293663,8 +1293663,8 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1293712,7 +1293712,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1293859,7 +1293859,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1297826,10 +1297826,10 @@
       "home": "Jeddah Club",
       "away": "Al Anwar",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1298953,10 +1298953,10 @@
       "home": "Kasimpaşa",
       "away": "Malatya Yeşilyu",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "4",
-        "away": "2"
+        "home": "5",
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1299004,7 +1299004,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1299051,10 +1299051,10 @@
       "home": "Başakşehir Fk",
       "away": "Bursaspor",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1300413,6 +1300413,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-22T14:46:34.062Z"
+    },
+    {
+      "code": "4539668",
+      "week": 24151,
+      "date": "24.12.2026",
+      "time": "16:00",
+      "league": "TUN1",
+      "home": "Olympique Beja",
+      "away": "Cs Sfaxien",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.94,
+        "msX": 2.66,
+        "ms2": 1.62,
+        "cs1X": 1.53,
+        "cs12": 1.15,
+        "csX2": 1,
+        "au25Alt": 1.21,
+        "au25Ust": 2.39,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.11,
+        "kgYok": 1.29,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.95,
+        "au15Ust": 1.36,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 1.93,
+        "gol23": 1.75,
+        "gol46": 5.87,
+        "gol7": 34.5,
+        "iy1": 4.9,
+        "iyX": 1.65,
+        "iy2": 2.3
+      },
+      "openingRecordedAt": "2026-12-22T15:31:56.081Z"
     }
   ]
 }
