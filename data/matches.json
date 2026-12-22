@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T07:16:21.391Z",
+  "updatedAt": "2026-12-22T07:46:35.988Z",
   "matches": [
     {
       "code": "5847028",
@@ -1297036,7 +1297036,7 @@
     {
       "code": "4582005",
       "week": 24151,
-      "date": "23.12.2026",
+      "date": "25.12.2026",
       "time": "19:00",
       "league": "BAH2",
       "home": "Etehad Al Reef",
@@ -1298262,7 +1298262,7 @@
       "code": "4582007",
       "week": 24151,
       "date": "23.12.2026",
-      "time": "19:00",
+      "time": "19:30",
       "league": "BAH2",
       "home": "Busaiteen",
       "away": "Umm Al Hassam",
@@ -1299585,7 +1299585,7 @@
       "code": "4582009",
       "week": 24151,
       "date": "24.12.2026",
-      "time": "19:00",
+      "time": "19:30",
       "league": "BAH2",
       "home": "Qalali",
       "away": "Budaiya",
@@ -1299678,6 +1299678,104 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-22T07:16:21.391Z"
+    },
+    {
+      "code": "4586516",
+      "week": 24151,
+      "date": "23.12.2026",
+      "time": "14:30",
+      "league": "IRANAZ",
+      "home": "Naft Gachsaran",
+      "away": "Mes Rafsanjan",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.74,
+        "msX": 2.31,
+        "ms2": 2.24,
+        "cs1X": 1.24,
+        "cs12": 1.23,
+        "csX2": 1.14,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-22T07:46:35.987Z"
+    },
+    {
+      "code": "4582010",
+      "week": 24151,
+      "date": "23.12.2026",
+      "time": "19:00",
+      "league": "BAH2",
+      "home": "Al Ittihad",
+      "away": "Isa Town",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.65,
+        "msX": 3.11,
+        "ms2": 3.12,
+        "cs1X": 1.09,
+        "cs12": 1.09,
+        "csX2": 1.51,
+        "au25Alt": 1.75,
+        "au25Ust": 1.47,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.42,
+        "kgYok": 1.84,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-22T07:46:35.987Z"
     }
   ]
 }
