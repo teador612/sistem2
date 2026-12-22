@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T13:16:35.772Z",
+  "updatedAt": "2026-12-22T13:46:54.125Z",
   "matches": [
     {
       "code": "5847028",
@@ -1293318,7 +1293318,7 @@
       "home": "Bengaluru",
       "away": "Punjab Fc",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1293370,7 +1293370,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1293467,7 +1293467,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1295621,14 +1295621,14 @@
       "home": "Persijap",
       "away": "Persija Jakarta",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 10.75,
@@ -1296699,7 +1296699,7 @@
       "home": "Al Zulfi",
       "away": "Al Akhdoud",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "1"
@@ -1297336,14 +1297336,14 @@
       "home": "Smail",
       "away": "Oman Fc",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.06,
@@ -1297385,10 +1297385,10 @@
       "home": "Dhofar Scsc",
       "away": "Bahla Club",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1297581,10 +1297581,10 @@
       "home": "Al-Raed",
       "away": "Al-Jandal",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1298662,7 +1298662,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1298708,14 +1298708,14 @@
       "home": "Club Sportif K",
       "away": "Kasserine",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.7,
@@ -1298904,7 +1298904,7 @@
       "home": "Konyaspor",
       "away": "Ümraniyespor",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "1"
@@ -1298953,10 +1298953,10 @@
       "home": "Kasimpaşa",
       "away": "Malatya Yeşilyu",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1300266,6 +1300266,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-22T13:16:35.772Z"
+    },
+    {
+      "code": "4539671",
+      "week": 24151,
+      "date": "23.12.2026",
+      "time": "16:00",
+      "league": "TUN1",
+      "home": "Marsa",
+      "away": "Club Africain",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.96,
+        "msX": 2.3,
+        "ms2": 2.11,
+        "cs1X": 1.28,
+        "cs12": 1.23,
+        "csX2": 1.11,
+        "au25Alt": 1.13,
+        "au25Ust": 2.74,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.13,
+        "kgYok": 1.29,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.78,
+        "au15Ust": 1.46,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 1.76,
+        "gol23": 1.8,
+        "gol46": 7.01,
+        "gol7": 34.5,
+        "iy1": 3.9,
+        "iyX": 1.54,
+        "iy2": 2.92
+      },
+      "openingRecordedAt": "2026-12-22T13:46:54.124Z"
     }
   ]
 }
