@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T12:16:35.483Z",
+  "updatedAt": "2026-12-22T12:46:48.619Z",
   "matches": [
     {
       "code": "5847028",
@@ -1293125,7 +1293125,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1293222,7 +1293222,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1293271,7 +1293271,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "3",
+        "home": "4",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1293318,14 +1293318,14 @@
       "home": "Bengaluru",
       "away": "Punjab Fc",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.47,
@@ -1293370,7 +1293370,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1295574,7 +1295574,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1296155,15 +1296155,15 @@
       "code": "4586513",
       "week": 24151,
       "date": "22.12.2026",
-      "time": "13:30",
+      "time": "13:34",
       "league": "IRANAZ",
       "home": "Sanat Mes Kerm",
       "away": "Pars Jam Busheh",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1296209,9 +1296209,9 @@
       "home": "Saipa",
       "away": "Fard Alborz",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "3",
+        "home": "4",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1296699,10 +1296699,10 @@
       "home": "Al Zulfi",
       "away": "Al Akhdoud",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1297581,10 +1297581,10 @@
       "home": "Al-Raed",
       "away": "Al-Jandal",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1298904,7 +1298904,7 @@
       "home": "Konyaspor",
       "away": "Ümraniyespor",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1300070,6 +1300070,104 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-22T10:16:36.089Z"
+    },
+    {
+      "code": "4580269",
+      "week": 24151,
+      "date": "23.12.2026",
+      "time": "14:30",
+      "league": "IRAN",
+      "home": "Shahrdari Arak",
+      "away": "Tractor Fc",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.44,
+        "msX": 2.56,
+        "ms2": 1.77,
+        "cs1X": 1.43,
+        "cs12": 1.17,
+        "csX2": 1.06,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-22T12:46:48.618Z"
+    },
+    {
+      "code": "4580270",
+      "week": 24151,
+      "date": "23.12.2026",
+      "time": "14:45",
+      "league": "IRAN",
+      "home": "Malavan Fc",
+      "away": "Esteghlal",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 7.09,
+        "msX": 3.46,
+        "ms2": 1.23,
+        "cs1X": 2.14,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-22T12:46:48.619Z"
     }
   ]
 }
