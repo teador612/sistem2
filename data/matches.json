@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T17:01:47.622Z",
+  "updatedAt": "2026-12-22T17:16:37.314Z",
   "matches": [
     {
       "code": "5847028",
@@ -1297780,7 +1297780,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1297828,8 +1297828,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1300609,6 +1300609,153 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-22T16:46:51.354Z"
+    },
+    {
+      "code": "4538167",
+      "week": 24151,
+      "date": "24.12.2026",
+      "time": "15:30",
+      "league": "MSR2",
+      "home": "Haras El Hodoo",
+      "away": "Maleyet Kafr El",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.84,
+        "msX": 2.35,
+        "ms2": 3.6,
+        "cs1X": 1,
+        "cs12": 1.22,
+        "csX2": 1.39,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.2,
+        "kgYok": 1.26,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.77,
+        "au15Ust": 1.47,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-22T17:16:37.313Z"
+    },
+    {
+      "code": "4538168",
+      "week": 24151,
+      "date": "24.12.2026",
+      "time": "15:30",
+      "league": "MSR2",
+      "home": "Ismaily",
+      "away": "Team",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.17,
+        "msX": 2.44,
+        "ms2": 2.65,
+        "cs1X": 1.15,
+        "cs12": 1.2,
+        "csX2": 1.26,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.02,
+        "kgYok": 1.33,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.88,
+        "au15Ust": 1.4,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-22T17:16:37.313Z"
+    },
+    {
+      "code": "4538170",
+      "week": 24151,
+      "date": "24.12.2026",
+      "time": "15:30",
+      "league": "MSR2",
+      "home": "La Viena Fc",
+      "away": "Baladiyyat",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.65,
+        "msX": 2.27,
+        "ms2": 2.33,
+        "cs1X": 1.22,
+        "cs12": 1.23,
+        "csX2": 1.16,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.08,
+        "kgYok": 1.3,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.8,
+        "au15Ust": 1.45,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-22T17:16:37.313Z"
     }
   ]
 }
