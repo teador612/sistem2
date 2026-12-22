@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T07:46:35.988Z",
+  "updatedAt": "2026-12-22T08:46:49.764Z",
   "matches": [
     {
       "code": "5847028",
@@ -1293024,10 +1293024,10 @@
       "home": "Dewa United",
       "away": "Bali United",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1295474,10 +1295474,10 @@
       "home": "Psim Yogyakart",
       "away": "Garudayaksa",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1295523,10 +1295523,10 @@
       "home": "Malut United",
       "away": "Pss Sleman",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
