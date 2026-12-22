@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T21:16:22.607Z",
+  "updatedAt": "2026-12-22T21:46:40.651Z",
   "matches": [
     {
       "code": "5847028",
@@ -1219230,10 +1219230,10 @@
       "home": "Taunton Town",
       "away": "Frome Town",
       "mbs": 3,
-      "status": 2,
+      "status": 4,
       "score": {
         "home": "2",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "2",
@@ -1219279,7 +1219279,7 @@
       "home": "Mansfield",
       "away": "Leyton Orient",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1294398,8 +1294398,8 @@
       "mbs": 1,
       "status": 3,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1294445,14 +1294445,14 @@
       "home": "Sporting Cp",
       "away": "Estoril",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1,
