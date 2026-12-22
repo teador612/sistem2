@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T17:46:24.993Z",
+  "updatedAt": "2026-12-22T18:16:37.427Z",
   "matches": [
     {
       "code": "5847028",
@@ -1294004,10 +1294004,10 @@
       "home": "Ghazl El Mehal",
       "away": "Al Mokawloon Al",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1294053,10 +1294053,10 @@
       "home": "National Bank ",
       "away": "Al Qanah",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1294102,10 +1294102,10 @@
       "home": "Porto (B)",
       "away": "Sporting Cp (B)",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1299445,8 +1299445,8 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "3",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
