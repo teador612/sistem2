@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-22T17:16:37.314Z",
+  "updatedAt": "2026-12-22T17:46:24.993Z",
   "matches": [
     {
       "code": "5847028",
@@ -1297777,7 +1297777,7 @@
       "home": "Al Musannah",
       "away": "Al Seeb",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "2"
@@ -1297826,7 +1297826,7 @@
       "home": "Jeddah Club",
       "away": "Al Anwar",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "1"
@@ -1299051,7 +1299051,7 @@
       "home": "Başakşehir Fk",
       "away": "Bursaspor",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "0"
@@ -1299443,10 +1299443,10 @@
       "home": "Fenerbahçe",
       "away": "Erzincanspor",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
