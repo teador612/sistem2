@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T02:16:52.289Z",
+  "updatedAt": "2026-12-23T03:16:37.775Z",
   "matches": [
     {
       "code": "5847028",
@@ -1295768,14 +1295768,14 @@
       "home": "América (K)",
       "away": "Monterrey (K)",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.35,
@@ -1300075,7 +1300075,7 @@
       "code": "4580269",
       "week": 24151,
       "date": "23.12.2026",
-      "time": "14:30",
+      "time": "16:30",
       "league": "IRAN",
       "home": "Shahrdari Arak",
       "away": "Tractor Fc",
