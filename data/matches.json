@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T19:16:29.181Z",
+  "updatedAt": "2026-12-23T19:46:52.483Z",
   "matches": [
     {
       "code": "5847028",
@@ -1256568,10 +1256568,10 @@
       "home": "Rayo Cantabria",
       "away": "Bergantinos",
       "mbs": 3,
-      "status": 9,
+      "status": 0,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": null,
+        "away": null
       },
       "halfTimeScore": {
         "home": null,
@@ -1285135,7 +1285135,7 @@
       "home": "Solares U19",
       "away": "Bansander U19",
       "mbs": 3,
-      "status": 2,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "2"
@@ -1295917,7 +1295917,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1298365,7 +1298365,7 @@
       "home": "Vllaznia",
       "away": "Fk Vora",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "0"
@@ -1301011,7 +1301011,7 @@
       "home": "Galatasaray",
       "away": "Muş Spor",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "7",
         "away": "0"
