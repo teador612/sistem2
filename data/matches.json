@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T05:46:23.587Z",
+  "updatedAt": "2026-12-23T06:16:45.999Z",
   "matches": [
     {
       "code": "5847028",
@@ -936836,21 +936836,21 @@
     },
     {
       "code": "4510091",
-      "week": 24142,
-      "date": "23.10.2026",
-      "time": "03:00",
+      "week": 24151,
+      "date": "24.12.2026",
+      "time": "20:30",
       "league": "TANZ",
       "home": "Dodoma Jiji",
       "away": "Young Africans",
       "mbs": 3,
-      "status": 9,
+      "status": 0,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": null,
+        "away": null
       },
       "halfTimeScore": {
-        "home": "0",
-        "away": "0"
+        "home": null,
+        "away": null
       },
       "openingOdds": {
         "ms1": 6.44,
