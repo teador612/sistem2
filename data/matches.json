@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T20:16:52.348Z",
+  "updatedAt": "2026-12-23T20:46:21.096Z",
   "matches": [
     {
       "code": "5847028",
@@ -1295131,10 +1295131,10 @@
       "home": "Tondela",
       "away": "Benfica (B)",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1298416,7 +1298416,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
