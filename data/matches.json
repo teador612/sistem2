@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T07:16:28.033Z",
+  "updatedAt": "2026-12-23T08:46:29.711Z",
   "matches": [
     {
       "code": "5847028",
@@ -1294494,10 +1294494,10 @@
       "home": "Madura United",
       "away": "Persita Tangera",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
