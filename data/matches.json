@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T14:01:58.854Z",
+  "updatedAt": "2026-12-23T14:16:51.796Z",
   "matches": [
     {
       "code": "5847028",
@@ -1294543,14 +1294543,14 @@
       "home": "Persib",
       "away": "Bhayangkara Sur",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.27,
@@ -1295817,7 +1295817,7 @@
       "home": "Kigezi Home Bo",
       "away": "Blacks Power",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1295866,7 +1295866,7 @@
       "home": "Ntugasaze",
       "away": "Updf",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "2"
@@ -1296993,9 +1296993,9 @@
       "home": "Al Salt",
       "away": "Doqarah",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1297924,7 +1297924,7 @@
       "home": "Nkana",
       "away": "Konkola Blades",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1297976,7 +1297976,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "3"
+        "away": "4"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1298073,7 +1298073,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1299100,7 +1299100,7 @@
       "home": "Sidama Bunna",
       "away": "Ethiopian Insur",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1299149,9 +1299149,9 @@
       "home": "Aris",
       "away": "Niki Volos",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "3",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1299487,7 +1299487,7 @@
       "code": "4588226",
       "week": 24151,
       "date": "24.12.2026",
-      "time": "02:00",
+      "time": "03:00",
       "league": "JAM",
       "home": "Waterhouse",
       "away": "Humble Lions",
@@ -1300031,14 +1300031,14 @@
       "home": "Shahin Bandar ",
       "away": "Besat Kermansha",
       "mbs": 3,
-      "status": 1,
+      "status": 4,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.08,
@@ -1300129,14 +1300129,14 @@
       "home": "Malavan Fc",
       "away": "Esteghlal",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 7.09,
@@ -1300276,7 +1300276,7 @@
       "home": "Marsa",
       "away": "Club Africain",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1300325,9 +1300325,9 @@
       "home": "Al Hilal Omdur",
       "away": "Gicumbi",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1300472,10 +1300472,10 @@
       "home": "Reyady Abaseya",
       "away": "Ansar",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1300864,7 +1300864,7 @@
       "home": "Erzurumspor Fk",
       "away": "Antalyaspor",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "3",
         "away": "0"
@@ -1300913,10 +1300913,10 @@
       "home": "Fatih Karagümr",
       "away": "Rizespor",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1301060,7 +1301060,7 @@
       "home": "Naft Masjed So",
       "away": "Havadar",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "2"
@@ -1301207,9 +1301207,9 @@
       "home": "Red Arrows",
       "away": "Kabwe Warriors",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
