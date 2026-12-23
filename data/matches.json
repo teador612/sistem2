@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T10:46:34.950Z",
+  "updatedAt": "2026-12-23T11:02:10.679Z",
   "matches": [
     {
       "code": "5847028",
@@ -1296356,10 +1296356,10 @@
       "home": "Rasi Salai Uni",
       "away": "Prachuap",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1299884,14 +1299884,14 @@
       "home": "Yokohama Fc",
       "away": "Yokohama Marino",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.19,
@@ -1299933,14 +1299933,14 @@
       "home": "Shimizu",
       "away": "Kashima",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.18,
@@ -1300766,14 +1300766,14 @@
       "home": "Bandirmaspor",
       "away": "Gençlerbirliği",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 8.19,
