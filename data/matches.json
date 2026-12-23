@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T20:46:21.096Z",
+  "updatedAt": "2026-12-23T21:16:24.537Z",
   "matches": [
     {
       "code": "5847028",
@@ -1295131,14 +1295131,14 @@
       "home": "Tondela",
       "away": "Benfica (B)",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.71,
@@ -1298414,14 +1298414,14 @@
       "home": "Far Rabat",
       "away": "Amal Tiznit",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.08,
@@ -1299345,14 +1299345,14 @@
       "home": "Portmore Unite",
       "away": "Cavalier Sc",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.6,
