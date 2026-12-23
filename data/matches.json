@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T19:46:52.483Z",
+  "updatedAt": "2026-12-23T20:16:52.348Z",
   "matches": [
     {
       "code": "5847028",
@@ -1294788,10 +1294788,10 @@
       "home": "Olympiakos",
       "away": "Aek",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1294837,7 +1294837,7 @@
       "home": "Smouha",
       "away": "Pyramids Fc",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1295915,9 +1295915,9 @@
       "home": "Portimonense",
       "away": "Lusitania De Lo",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1295964,7 +1295964,7 @@
       "home": "Al Zamalek Cai",
       "away": "El Geish",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1296503,7 +1296503,7 @@
       "home": "Maghreb Fes",
       "away": "Moghreb Tetouan",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1298414,10 +1298414,10 @@
       "home": "Far Rabat",
       "away": "Amal Tiznit",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1299345,10 +1299345,10 @@
       "home": "Portmore Unite",
       "away": "Cavalier Sc",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
