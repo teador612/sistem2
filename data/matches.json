@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T17:31:41.565Z",
+  "updatedAt": "2026-12-23T17:46:29.525Z",
   "matches": [
     {
       "code": "5847028",
@@ -1108539,7 +1108539,7 @@
       "home": "Caernarfon",
       "away": "Haverfordwest",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1219279,7 +1219279,7 @@
       "home": "Mansfield",
       "away": "Leyton Orient",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1287683,10 +1287683,10 @@
       "home": "Marina U18",
       "away": "Victoria Cf U18",
       "mbs": 3,
-      "status": 9,
+      "status": 0,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": null,
+        "away": null
       },
       "halfTimeScore": {
         "home": null,
@@ -1290378,10 +1290378,10 @@
       "home": "Gimnástica U19",
       "away": "Racing Santande",
       "mbs": 3,
-      "status": 9,
+      "status": 0,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": null,
+        "away": null
       },
       "halfTimeScore": {
         "home": null,
@@ -1294739,7 +1294739,7 @@
       "home": "Ajman",
       "away": "Al Wasl",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "2"
@@ -1297094,7 +1297094,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1298365,10 +1298365,10 @@
       "home": "Vllaznia",
       "away": "Fk Vora",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1301013,7 +1301013,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1301491,6 +1301491,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-23T12:02:04.775Z"
+    },
+    {
+      "code": "4538172",
+      "week": 24151,
+      "date": "24.12.2026",
+      "time": "15:30",
+      "league": "MSR2",
+      "home": "Nasr",
+      "away": "Telecom Egypt",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.29,
+        "msX": 2.54,
+        "ms2": 2.39,
+        "cs1X": 1.2,
+        "cs12": 1.17,
+        "csX2": 1.23,
+        "au25Alt": 1.29,
+        "au25Ust": 2.12,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.77,
+        "kgYok": 1.47,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-23T17:46:29.524Z"
     }
   ]
 }
