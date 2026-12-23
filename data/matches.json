@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T17:16:39.404Z",
+  "updatedAt": "2026-12-23T17:31:41.565Z",
   "matches": [
     {
       "code": "5847028",
@@ -1108539,7 +1108539,7 @@
       "home": "Caernarfon",
       "away": "Haverfordwest",
       "mbs": 3,
-      "status": 4,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1219279,7 +1219279,7 @@
       "home": "Mansfield",
       "away": "Leyton Orient",
       "mbs": 2,
-      "status": 4,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1294741,7 +1294741,7 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1297094,7 +1297094,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1297436,8 +1297436,8 @@
       "mbs": 1,
       "status": 3,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1298267,14 +1298267,14 @@
       "home": "Busaiteen",
       "away": "Umm Al Hassam",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.69,
@@ -1300964,8 +1300964,8 @@
       "mbs": 1,
       "status": 3,
       "score": {
-        "home": "1",
-        "away": "1"
+        "home": "3",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1301011,10 +1301011,10 @@
       "home": "Galatasaray",
       "away": "Muş Spor",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
