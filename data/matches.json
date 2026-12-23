@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T22:01:47.173Z",
+  "updatedAt": "2026-12-23T22:16:22.635Z",
   "matches": [
     {
       "code": "5847028",
@@ -1295033,14 +1295033,14 @@
       "home": "Ayr Utd",
       "away": "Morton",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.42,
@@ -1295131,10 +1295131,10 @@
       "home": "Tondela",
       "away": "Benfica (B)",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1296013,14 +1296013,14 @@
       "home": "Stranraer",
       "away": "Annan",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "4"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "4"
       },
       "openingOdds": {
         "ms1": 1.19,
