@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T14:46:38.994Z",
+  "updatedAt": "2026-12-24T15:16:23.232Z",
   "matches": [
     {
       "code": "5847028",
@@ -1296062,10 +1296062,10 @@
       "home": "Al Ittihad Al ",
       "away": "Zed",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1300423,7 +1300423,7 @@
       "home": "Olympique Beja",
       "away": "Cs Sfaxien",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "3"
@@ -1301251,15 +1301251,15 @@
       "code": "4583252",
       "week": 24151,
       "date": "24.12.2026",
-      "time": "16:15",
+      "time": "17:25",
       "league": "KUVEK",
       "home": "Khaitan",
       "away": "Al Tadhamon",
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1301452,14 +1301452,14 @@
       "home": "Peykan",
       "away": "Sepahan",
       "mbs": 2,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.71,
@@ -1301648,14 +1301648,14 @@
       "home": "Göztepe",
       "away": "Çorum",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.22,
