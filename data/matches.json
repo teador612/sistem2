@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T12:02:02.029Z",
+  "updatedAt": "2026-12-24T12:16:58.689Z",
   "matches": [
     {
       "code": "5847028",
@@ -1297140,7 +1297140,7 @@
       "home": "Pattani",
       "away": "Chonburi",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1298463,10 +1298463,10 @@
       "home": "Al Jazeera",
       "away": "Al Arabi",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1301602,7 +1301602,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1306298,7 +1306298,7 @@
       "code": "4572725",
       "week": 24151,
       "date": "25.12.2026",
-      "time": "14:55",
+      "time": "18:40",
       "league": "SUUD2",
       "home": "Mudhar",
       "away": "Afif",
