@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T18:16:52.097Z",
+  "updatedAt": "2026-12-24T18:31:51.345Z",
   "matches": [
     {
       "code": "5847028",
@@ -936843,14 +936843,14 @@
       "home": "Dodoma Jiji",
       "away": "Young Africans",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
-        "away": "0"
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 6.44,
@@ -1296113,7 +1296113,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1296653,7 +1296653,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1298561,14 +1298561,14 @@
       "home": "Teuta",
       "away": "Egnatia",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.87,
@@ -1298610,14 +1298610,14 @@
       "home": "Dinamo Tirana",
       "away": "Tirana",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.78,
@@ -1299590,7 +1299590,7 @@
       "home": "Qalali",
       "away": "Budaiya",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "6"
@@ -1301697,14 +1301697,14 @@
       "home": "Beşiktaş",
       "away": "Eskişehirspor",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1,
