@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T15:16:23.232Z",
+  "updatedAt": "2026-12-24T15:31:51.413Z",
   "matches": [
     {
       "code": "5847028",
@@ -936738,9 +936738,9 @@
     },
     {
       "code": "4550147",
-      "week": 24142,
-      "date": "26.10.2026",
-      "time": "21:15",
+      "week": 24151,
+      "date": "27.12.2026",
+      "time": "19:00",
       "league": "AŞMP",
       "home": "Al Nassr (Riya",
       "away": "Al Wasl",
@@ -1298512,9 +1298512,9 @@
       "home": "Al Kahraba",
       "away": "Al Mosul",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1301158,7 +1301158,7 @@
       "home": "Shenavarsazi Q",
       "away": "Ario Eslamshahr",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1301256,14 +1301256,14 @@
       "home": "Khaitan",
       "away": "Al Tadhamon",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 3.13,
@@ -1317416,6 +1317416,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-24T14:16:49.632Z"
+    },
+    {
+      "code": "4593763",
+      "week": 24151,
+      "date": "27.12.2026",
+      "time": "07:10",
+      "league": "JPK",
+      "home": "Kashiwa",
+      "away": "Gamba Osaka",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.69,
+        "msX": 3.24,
+        "ms2": 2.87,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-24T15:31:51.412Z"
     }
   ]
 }
