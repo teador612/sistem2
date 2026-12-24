@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T09:16:49.142Z",
+  "updatedAt": "2026-12-24T10:16:45.143Z",
   "matches": [
     {
       "code": "5847028",
@@ -1298309,9 +1298309,9 @@
     },
     {
       "code": "4582006",
-      "week": 24150,
-      "date": "23.12.2026",
-      "time": "19:00",
+      "week": 24151,
+      "date": "25.12.2026",
+      "time": "19:30",
       "league": "BAH2",
       "home": "Al Tamadun",
       "away": "Al Shabab Manam",
@@ -1301550,10 +1301550,10 @@
       "home": "Gaziantep Fk",
       "away": "Balikesirspor",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1316877,6 +1316877,153 @@
         "iy2": 4.58
       },
       "openingRecordedAt": "2026-12-24T09:16:49.142Z"
+    },
+    {
+      "code": "4538175",
+      "week": 24151,
+      "date": "25.12.2026",
+      "time": "15:30",
+      "league": "MSR2",
+      "home": "Mega Sport",
+      "away": "El Mansura",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.66,
+        "msX": 2.79,
+        "ms2": 1.62,
+        "cs1X": 1.53,
+        "cs12": 1.13,
+        "csX2": 1,
+        "au25Alt": 1.32,
+        "au25Ust": 2.03,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.84,
+        "kgYok": 1.41,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-24T10:16:45.142Z"
+    },
+    {
+      "code": "4588921",
+      "week": 24151,
+      "date": "26.12.2026",
+      "time": "16:00",
+      "league": "CZYR2",
+      "home": "Usm El Harrach",
+      "away": "Saida",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.23,
+        "msX": 3.42,
+        "ms2": 7.04,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.14,
+        "au25Alt": 1.36,
+        "au25Ust": 1.94,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.21,
+        "kgYok": 1.25,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-24T10:16:45.142Z"
+    },
+    {
+      "code": "4537926",
+      "week": 24151,
+      "date": "28.12.2026",
+      "time": "18:00",
+      "league": "MSR",
+      "home": "El Gounah",
+      "away": "Ghazl El Mehall",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.38,
+        "msX": 2.28,
+        "ms2": 2.56,
+        "cs1X": 1.17,
+        "cs12": 1.23,
+        "csX2": 1.21,
+        "au25Alt": 1.18,
+        "au25Ust": 2.48,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.93,
+        "kgYok": 1.37,
+        "iy15Alt": 1.05,
+        "iy15Ust": 3.36,
+        "au15Alt": 1.93,
+        "au15Ust": 1.37,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 1.91,
+        "gol23": 1.75,
+        "gol46": 5.97,
+        "gol7": 34.5,
+        "iy1": 3.13,
+        "iyX": 1.59,
+        "iy2": 3.33
+      },
+      "openingRecordedAt": "2026-12-24T10:16:45.142Z"
     }
   ]
 }
