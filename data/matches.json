@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T12:46:38.089Z",
+  "updatedAt": "2026-12-24T13:16:52.392Z",
   "matches": [
     {
       "code": "5847028",
@@ -1295229,10 +1295229,10 @@
       "home": "Al Nasr",
       "away": "Khorfakkan Club",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1297140,9 +1297140,9 @@
       "home": "Pattani",
       "away": "Chonburi",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1297238,14 +1297238,14 @@
       "home": "Lamphun Warrio",
       "away": "Ratchaburi Fc",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.86,
@@ -1298463,14 +1298463,14 @@
       "home": "Al Jazeera",
       "away": "Al Arabi",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.7,
@@ -1298512,10 +1298512,10 @@
       "home": "Al Kahraba",
       "away": "Al Mosul",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1300227,14 +1300227,14 @@
       "home": "Al Taraji",
       "away": "Al-Rayyan",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.9,
@@ -1300423,10 +1300423,10 @@
       "home": "Olympique Beja",
       "away": "Cs Sfaxien",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1301158,10 +1301158,10 @@
       "home": "Shenavarsazi Q",
       "away": "Ario Eslamshahr",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1301251,7 +1301251,7 @@
       "code": "4583252",
       "week": 24151,
       "date": "24.12.2026",
-      "time": "16:15",
+      "time": "17:15",
       "league": "KUVEK",
       "home": "Khaitan",
       "away": "Al Tadhamon",
@@ -1301599,14 +1301599,14 @@
       "home": "A. Keçiörengüc",
       "away": "Kocaelispor",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "3"
       },
       "openingOdds": {
         "ms1": 3.57,
@@ -1317220,6 +1317220,104 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-24T12:46:38.088Z"
+    },
+    {
+      "code": "4585535",
+      "week": 24151,
+      "date": "26.12.2026",
+      "time": "18:45",
+      "league": "UMMSK",
+      "home": "Sohar Club",
+      "away": "Al Nahda",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 5.96,
+        "msX": 4.11,
+        "ms2": 1.19,
+        "cs1X": 2.24,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 1.73,
+        "au25Ust": 1.49,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.73,
+        "kgYok": 1.49,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-24T13:16:52.392Z"
+    },
+    {
+      "code": "4539676",
+      "week": 24151,
+      "date": "27.12.2026",
+      "time": "16:00",
+      "league": "TUN1",
+      "home": "Es Zarzis",
+      "away": "Etoile Sportive",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.31,
+        "msX": 2.55,
+        "ms2": 2.37,
+        "cs1X": 1.21,
+        "cs12": 1.17,
+        "csX2": 1.23,
+        "au25Alt": 1.25,
+        "au25Ust": 2.24,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.85,
+        "kgYok": 1.41,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.07,
+        "au15Ust": 1.31,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 2.06,
+        "gol23": 1.72,
+        "gol46": 5.31,
+        "gol7": 34.5,
+        "iy1": 3.1,
+        "iyX": 1.64,
+        "iy2": 3.17
+      },
+      "openingRecordedAt": "2026-12-24T13:16:52.392Z"
     }
   ]
 }
