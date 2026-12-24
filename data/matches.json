@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T15:31:51.413Z",
+  "updatedAt": "2026-12-24T15:46:54.620Z",
   "matches": [
     {
       "code": "5847028",
@@ -1295278,10 +1295278,10 @@
       "home": "Al Sharjah",
       "away": "Al Ain",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
