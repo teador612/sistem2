@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T10:46:28.172Z",
+  "updatedAt": "2026-12-24T11:17:03.538Z",
   "matches": [
     {
       "code": "5847028",
@@ -1297140,10 +1297140,10 @@
       "home": "Pattani",
       "away": "Chonburi",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1301550,14 +1301550,14 @@
       "home": "Gaziantep Fk",
       "away": "Balikesirspor",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "3",
+        "home": "4",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1,
