@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T11:46:49.747Z",
+  "updatedAt": "2026-12-24T12:02:02.029Z",
   "matches": [
     {
       "code": "5847028",
@@ -1297140,14 +1297140,14 @@
       "home": "Pattani",
       "away": "Chonburi",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.84,
@@ -1297238,10 +1297238,10 @@
       "home": "Lamphun Warrio",
       "away": "Ratchaburi Fc",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1300227,10 +1300227,10 @@
       "home": "Al Taraji",
       "away": "Al-Rayyan",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1301550,7 +1301550,7 @@
       "home": "Gaziantep Fk",
       "away": "Balikesirspor",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "5",
         "away": "0"
@@ -1301599,10 +1301599,10 @@
       "home": "A. Keçiörengüc",
       "away": "Kocaelispor",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1317122,6 +1317122,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-24T10:46:28.172Z"
+    },
+    {
+      "code": "4580274",
+      "week": 24151,
+      "date": "25.12.2026",
+      "time": "14:30",
+      "league": "IRAN",
+      "home": "Nassaji Mazand",
+      "away": "Sanat Naft",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.65,
+        "msX": 2.74,
+        "ms2": 3.59,
+        "cs1X": 1,
+        "cs12": 1.14,
+        "csX2": 1.51,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-24T12:02:02.028Z"
     }
   ]
 }
