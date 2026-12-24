@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T02:01:51.924Z",
+  "updatedAt": "2026-12-24T04:16:52.617Z",
   "matches": [
     {
       "code": "5847028",
@@ -1233930,14 +1233930,14 @@
       "home": "Alajuelense",
       "away": "Cs Cartagines",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.04,
@@ -1290372,7 +1290372,7 @@
     {
       "code": "4553127",
       "week": 24151,
-      "date": "20.12.2026",
+      "date": "03.01.2027",
       "time": "14:00",
       "league": "ISPU18",
       "home": "Gimnástica U19",
@@ -1301447,7 +1301447,7 @@
       "code": "4580272",
       "week": 24151,
       "date": "24.12.2026",
-      "time": "15:45",
+      "time": "16:00",
       "league": "IRAN",
       "home": "Peykan",
       "away": "Sepahan",
