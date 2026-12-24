@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T18:02:11.375Z",
+  "updatedAt": "2026-12-24T18:16:52.097Z",
   "matches": [
     {
       "code": "5847028",
@@ -1295327,10 +1295327,10 @@
       "home": "Petrojet",
       "away": "Modern Sc",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1296111,10 +1296111,10 @@
       "home": "Ceramica Cleop",
       "away": "Al Ahly",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1296650,10 +1296650,10 @@
       "home": "Raja Casablanc",
       "away": "Wydad Casablanc",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1299592,8 +1299592,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
-        "away": "5"
+        "home": "1",
+        "away": "6"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1301699,7 +1301699,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
