@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-24T20:31:34.447Z",
+  "updatedAt": "2026-12-24T21:02:10.983Z",
   "matches": [
     {
       "code": "5847028",
@@ -1299639,14 +1299639,14 @@
       "home": "Dunbeholden",
       "away": "Arnett Gardens",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.88,
