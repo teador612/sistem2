@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-23T22:16:22.635Z",
+  "updatedAt": "2026-12-24T00:16:53.372Z",
   "matches": [
     {
       "code": "5847028",
@@ -1299492,10 +1299492,10 @@
       "home": "Waterhouse",
       "away": "Humble Lions",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
