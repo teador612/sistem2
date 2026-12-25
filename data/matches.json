@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-25T12:46:35.016Z",
+  "updatedAt": "2026-12-25T13:02:13.752Z",
   "matches": [
     {
       "code": "5847028",
@@ -1306358,8 +1306358,8 @@
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.74,
@@ -1306403,7 +1306403,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1309439,7 +1309439,7 @@
       "home": "Al Shorta",
       "away": "Al Jawiya",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1309488,14 +1309488,14 @@
       "home": "Chainat Hornbi",
       "away": "Tero Sasana",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.6,
@@ -1309539,8 +1309539,8 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "3",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1309586,10 +1309586,10 @@
       "home": "Persepolis",
       "away": "Chadormalu",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1309635,10 +1309635,10 @@
       "home": "Emirates",
       "away": "Dubba Al Husun",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1309684,10 +1309684,10 @@
       "home": "Al Arabi",
       "away": "Gulf Heroes",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1309733,10 +1309733,10 @@
       "home": "Al Jazira",
       "away": "Al Dhafra",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1317132,10 +1317132,10 @@
       "home": "Nassaji Mazand",
       "away": "Sanat Naft",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1318298,6 +1318298,55 @@
         "iy2": 3.04
       },
       "openingRecordedAt": "2026-12-25T10:16:27.002Z"
+    },
+    {
+      "code": "4510090",
+      "week": 24151,
+      "date": "25.12.2026",
+      "time": "16:00",
+      "league": "TANZ",
+      "home": "Singida Black ",
+      "away": "Tabora United",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.35,
+        "msX": 3.31,
+        "ms2": 4.79,
+        "cs1X": 1,
+        "cs12": 1.06,
+        "csX2": 1.85,
+        "au25Alt": 1.51,
+        "au25Ust": 1.71,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.76,
+        "kgYok": 1.47,
+        "iy15Alt": 1.2,
+        "iy15Ust": 2.42,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.84,
+        "iyX": 1.95,
+        "iy2": 5.22
+      },
+      "openingRecordedAt": "2026-12-25T13:02:13.751Z"
     }
   ]
 }
