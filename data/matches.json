@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-25T16:01:59.762Z",
+  "updatedAt": "2026-12-25T16:16:49.273Z",
   "matches": [
     {
       "code": "5847028",
@@ -1297042,10 +1297042,10 @@
       "home": "Etehad Al Reef",
       "away": "Al Hala Muharra",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1306690,15 +1306690,15 @@
       "code": "4587121",
       "week": 24151,
       "date": "25.12.2026",
-      "time": "23:00",
+      "time": "19:00",
       "league": "FAS",
       "home": "Kawkab Marrake",
       "away": "Fus Rabat",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1309777,7 +1309777,7 @@
       "code": "4588915",
       "week": 24151,
       "date": "25.12.2026",
-      "time": "17:00",
+      "time": "17:04",
       "league": "CZYR2",
       "home": "Sidi Mhamed Be",
       "away": "Rc Kouba",
@@ -1309831,7 +1309831,7 @@
       "home": "Wa Tlemcen",
       "away": "Widad Amel",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "1"
@@ -1309929,7 +1309929,7 @@
       "home": "Usm Annaba",
       "away": "Msp Batna",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1310076,7 +1310076,7 @@
       "home": "Js Djijel",
       "away": "Mo Bejaia",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1310370,7 +1310370,7 @@
       "home": "Al Ittifaq Maq",
       "away": "Aali Fc",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1317573,7 +1317573,7 @@
       "home": "Na Hussein Dey",
       "away": "Asm Oran",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1317622,9 +1317622,9 @@
       "home": "As Khroub",
       "away": "Beni Oulbane",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "2"
       },
       "halfTimeScore": {
