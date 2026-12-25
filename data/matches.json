@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-25T16:46:53.547Z",
+  "updatedAt": "2026-12-25T17:01:44.453Z",
   "matches": [
     {
       "code": "5847028",
@@ -1297042,14 +1297042,14 @@
       "home": "Etehad Al Reef",
       "away": "Al Hala Muharra",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "3"
       },
       "openingOdds": {
         "ms1": 11.15,
@@ -1306303,7 +1306303,7 @@
       "home": "Mudhar",
       "away": "Afif",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1306695,14 +1306695,14 @@
       "home": "Kawkab Marrake",
       "away": "Fus Rabat",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.3,
@@ -1310370,7 +1310370,7 @@
       "home": "Al Ittifaq Maq",
       "away": "Aali Fc",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1310517,7 +1310517,7 @@
       "home": "Al Nasr",
       "away": "Fanja",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1317625,7 +1317625,7 @@
       "status": 4,
       "score": {
         "home": "3",
-        "away": "2"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
