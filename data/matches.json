@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-25T17:16:37.663Z",
+  "updatedAt": "2026-12-25T17:31:51.926Z",
   "matches": [
     {
       "code": "5847028",
@@ -1297042,7 +1297042,7 @@
       "home": "Etehad Al Reef",
       "away": "Al Hala Muharra",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "3"
@@ -1298316,14 +1298316,14 @@
       "home": "Al Tamadun",
       "away": "Al Shabab Manam",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 4.19,
@@ -1306306,7 +1306306,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1306646,7 +1306646,7 @@
       "home": "Baish",
       "away": "Al Safa",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "2"
@@ -1310468,7 +1310468,7 @@
       "home": "Al Ahli Dubai",
       "away": "Al Wahda",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "2"
@@ -1310568,7 +1310568,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
