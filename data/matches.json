@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-25T05:16:21.505Z",
+  "updatedAt": "2026-12-25T07:16:36.694Z",
   "matches": [
     {
       "code": "5847028",
@@ -1317906,6 +1317906,104 @@
         "iy2": 3.52
       },
       "openingRecordedAt": "2026-12-25T05:16:21.505Z"
+    },
+    {
+      "code": "4541147",
+      "week": 24151,
+      "date": "25.12.2026",
+      "time": "15:30",
+      "league": "IRAK",
+      "home": "Gaz Al-Shamal",
+      "away": "Naft",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.78,
+        "msX": 2.15,
+        "ms2": 2.36,
+        "cs1X": 1.21,
+        "cs12": 1.27,
+        "csX2": 1.13,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.14,
+        "kgYok": 1.28,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.72,
+        "au15Ust": 1.49,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 3.65,
+        "iyX": 1.52,
+        "iy2": 3.17
+      },
+      "openingRecordedAt": "2026-12-25T07:16:36.693Z"
+    },
+    {
+      "code": "4526504",
+      "week": 24151,
+      "date": "25.12.2026",
+      "time": "18:00",
+      "league": "GANA",
+      "home": "Port City",
+      "away": "Gamba All Black",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.44,
+        "msX": 2.8,
+        "ms2": 5.05,
+        "cs1X": 1,
+        "cs12": 1.12,
+        "csX2": 1.72,
+        "au25Alt": 1.29,
+        "au25Ust": 2.13,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.03,
+        "kgYok": 1.32,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.96,
+        "iyX": 1.78,
+        "iy2": 5.63
+      },
+      "openingRecordedAt": "2026-12-25T07:16:36.694Z"
     }
   ]
 }
