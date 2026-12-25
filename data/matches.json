@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-25T19:16:39.282Z",
+  "updatedAt": "2026-12-25T21:46:40.814Z",
   "matches": [
     {
       "code": "5847028",
@@ -1318308,14 +1318308,14 @@
       "home": "Singida Black ",
       "away": "Tabora United",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.35,
