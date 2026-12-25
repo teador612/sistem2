@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-25T07:31:59.784Z",
+  "updatedAt": "2026-12-25T10:16:27.003Z",
   "matches": [
     {
       "code": "5847028",
@@ -1253082,8 +1253082,8 @@
     },
     {
       "code": "4494038",
-      "week": 24150,
-      "date": "19.12.2026",
+      "week": 24151,
+      "date": "04.01.2027",
       "time": "19:00",
       "league": "İS4",
       "home": "Coruxo",
@@ -1318249,6 +1318249,55 @@
         "iy2": 7.07
       },
       "openingRecordedAt": "2026-12-25T07:31:59.784Z"
+    },
+    {
+      "code": "4537933",
+      "week": 24151,
+      "date": "29.12.2026",
+      "time": "18:00",
+      "league": "MSR",
+      "home": "Al Qanah",
+      "away": "Petrojet",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.27,
+        "msX": 2.56,
+        "ms2": 2.4,
+        "cs1X": 1.2,
+        "cs12": 1.17,
+        "csX2": 1.23,
+        "au25Alt": 1.36,
+        "au25Ust": 1.95,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.65,
+        "kgYok": 1.56,
+        "iy15Alt": 1.13,
+        "iy15Ust": 2.75,
+        "au15Alt": 2.39,
+        "au15Ust": 1.21,
+        "au35Alt": 1,
+        "au35Ust": 3.49,
+        "gol01": 2.4,
+        "gol23": 1.7,
+        "gol46": 4.3,
+        "gol7": 23.15,
+        "iy1": 2.91,
+        "iyX": 1.74,
+        "iy2": 3.04
+      },
+      "openingRecordedAt": "2026-12-25T10:16:27.002Z"
     }
   ]
 }
