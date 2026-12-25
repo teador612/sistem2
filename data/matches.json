@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-25T13:02:13.752Z",
+  "updatedAt": "2026-12-25T13:16:55.573Z",
   "matches": [
     {
       "code": "5847028",
@@ -1266460,8 +1266460,8 @@
     {
       "code": "4528930",
       "week": 24151,
-      "date": "03.01.2027",
-      "time": "03:00",
+      "date": "30.12.2026",
+      "time": "22:00",
       "league": "İSTL",
       "home": "Bezana",
       "away": "Castro",
@@ -1278711,7 +1278711,7 @@
       "code": "4528931",
       "week": 24151,
       "date": "03.01.2027",
-      "time": "03:00",
+      "time": "18:00",
       "league": "İSTL",
       "home": "Cd Laredo",
       "away": "Revilla",
@@ -1282239,7 +1282239,7 @@
       "code": "4528925",
       "week": 24151,
       "date": "03.01.2027",
-      "time": "03:00",
+      "time": "14:00",
       "league": "İSTL",
       "home": "Cultural Guarn",
       "away": "Barquereno",
@@ -1283170,7 +1283170,7 @@
       "code": "4528924",
       "week": 24151,
       "date": "03.01.2027",
-      "time": "03:00",
+      "time": "18:00",
       "league": "İSTL",
       "home": "Atlético Miner",
       "away": "Vimenor",
@@ -1306347,12 +1306347,12 @@
       "code": "4572724",
       "week": 24151,
       "date": "25.12.2026",
-      "time": "14:55",
+      "time": "15:00",
       "league": "SUUD2",
       "home": "Al Sahel",
       "away": "Al-Qalah",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1306401,14 +1306401,14 @@
       "home": "Al Nairyah",
       "away": "Arar",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.6,
@@ -1306453,7 +1306453,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1306599,7 +1306599,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1309488,7 +1309488,7 @@
       "home": "Chainat Hornbi",
       "away": "Tero Sasana",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1309537,14 +1309537,14 @@
       "home": "Cand",
       "away": "Bac Ninh",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.07,
@@ -1309638,7 +1309638,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1309686,7 +1309686,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1309735,7 +1309735,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1316056,7 +1316056,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1316103,10 +1316103,10 @@
       "home": "Stade Tunis",
       "away": "Jeunesse Sporti",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1316152,10 +1316152,10 @@
       "home": "Ca Bizertin",
       "away": "Progrès Sakiet ",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
