@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-25T17:01:44.453Z",
+  "updatedAt": "2026-12-25T17:16:37.663Z",
   "matches": [
     {
       "code": "5847028",
@@ -1306646,14 +1306646,14 @@
       "home": "Baish",
       "away": "Al Safa",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 1.71,
@@ -1306695,7 +1306695,7 @@
       "home": "Kawkab Marrake",
       "away": "Fus Rabat",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1310470,8 +1310470,8 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1310566,10 +1310566,10 @@
       "home": "Usm Alger",
       "away": "Mc Alger",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
