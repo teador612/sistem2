@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-26T18:46:34.566Z",
+  "updatedAt": "2026-12-26T19:16:54.132Z",
   "matches": [
     {
       "code": "5847028",
@@ -1306060,7 +1306060,7 @@
       "mbs": 1,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1308263,7 +1308263,7 @@
       "home": "Oh Leuven",
       "away": "Westerlo",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1308312,14 +1308312,14 @@
       "home": "Moghreb Tetoua",
       "away": "Far Rabat",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 7.32,
@@ -1312575,14 +1312575,14 @@
       "home": "Adama City",
       "away": "Bahardar",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.23,
@@ -1314241,9 +1314241,9 @@
       "home": "Belouizdad",
       "away": "Olympique Akbou",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1314290,10 +1314290,10 @@
       "home": "Kilmarnock",
       "away": "Glasgow Rangers",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "2"
+        "away": "4"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1318112,9 +1318112,9 @@
       "home": "Yacoub El Mans",
       "away": "Ol. Safi",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1318357,7 +1318357,7 @@
       "home": "Us Goreenne",
       "away": "Guediawaye Fc",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "2"
