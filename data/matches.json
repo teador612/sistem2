@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-26T07:16:34.832Z",
+  "updatedAt": "2026-12-26T08:46:34.207Z",
   "matches": [
     {
       "code": "5847028",
@@ -1310615,10 +1310615,10 @@
       "home": "Malut United",
       "away": "Dewa United",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1310664,10 +1310664,10 @@
       "home": "Bali United",
       "away": "Persebaya",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1316348,10 +1316348,10 @@
       "home": "Western Sydney",
       "away": "Newcastle Jet",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
