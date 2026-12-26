@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-26T18:16:18.373Z",
+  "updatedAt": "2026-12-26T18:32:06.876Z",
   "matches": [
     {
       "code": "5847028",
@@ -1306058,14 +1306058,14 @@
       "home": "Hull",
       "away": "Liverpool",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 4.78,
@@ -1308263,7 +1308263,7 @@
       "home": "Oh Leuven",
       "away": "Westerlo",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1314293,7 +1314293,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1318360,7 +1318360,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1320650,6 +1320650,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-26T17:02:13.007Z"
+    },
+    {
+      "code": "4518828",
+      "week": 24151,
+      "date": "28.12.2026",
+      "time": "18:00",
+      "league": "İNGNLP",
+      "home": "Chichester Cit",
+      "away": "Gosport Borough",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.49,
+        "msX": 3.65,
+        "ms2": 3.28,
+        "cs1X": 1.07,
+        "cs12": 1,
+        "csX2": 1.66,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.17,
+        "kgYok": 2.5,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.65,
+        "au35Ust": 1.56,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-26T18:32:06.876Z"
     }
   ]
 }
