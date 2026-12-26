@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-26T17:31:33.603Z",
+  "updatedAt": "2026-12-26T17:46:45.328Z",
   "matches": [
     {
       "code": "5847028",
@@ -1305029,7 +1305029,7 @@
       "home": "Rotherham",
       "away": "Rochdale",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "3"
@@ -1306058,10 +1306058,10 @@
       "home": "Hull",
       "away": "Liverpool",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1308214,9 +1308214,9 @@
       "home": "Real Bedford",
       "away": "Hitchin Town",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1311252,14 +1311252,14 @@
       "home": "Mekelakeya",
       "away": "Hadiya Hosaena",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.59,
@@ -1311448,14 +1311448,14 @@
       "home": "Awassa Kenema",
       "away": "Ethiopia Bunna",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.63,
@@ -1317230,7 +1317230,7 @@
       "home": "Sohar Club",
       "away": "Al Nahda",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
