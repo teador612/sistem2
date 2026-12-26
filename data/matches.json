@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-26T05:16:34.111Z",
+  "updatedAt": "2026-12-26T06:16:53.560Z",
   "matches": [
     {
       "code": "5847028",
@@ -1319033,6 +1319033,104 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-26T05:16:34.111Z"
+    },
+    {
+      "code": "4539436",
+      "week": 24151,
+      "date": "27.12.2026",
+      "time": "14:30",
+      "league": "TAY1",
+      "home": "Songkhla",
+      "away": "Kasetsart",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.4,
+        "msX": 3.44,
+        "ms2": 4.17,
+        "cs1X": 1,
+        "cs12": 1.05,
+        "csX2": 1.79,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-26T06:16:53.559Z"
+    },
+    {
+      "code": "4547729",
+      "week": 24151,
+      "date": "28.12.2026",
+      "time": "16:00",
+      "league": "UGA",
+      "home": "Nec",
+      "away": "Vipers",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.22,
+        "msX": 2.5,
+        "ms2": 2.52,
+        "cs1X": 1.17,
+        "cs12": 1.18,
+        "csX2": 1.24,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.85,
+        "kgYok": 1.41,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.07,
+        "au15Ust": 1.31,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.98,
+        "iyX": 1.64,
+        "iy2": 3.31
+      },
+      "openingRecordedAt": "2026-12-26T06:16:53.559Z"
     }
   ]
 }
