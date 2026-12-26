@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-26T06:46:37.252Z",
+  "updatedAt": "2026-12-26T07:16:34.832Z",
   "matches": [
     {
       "code": "5847028",
@@ -1319572,6 +1319572,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-26T06:46:37.252Z"
+    },
+    {
+      "code": "4570477",
+      "week": 24151,
+      "date": "27.12.2026",
+      "time": "16:00",
+      "league": "ZAM",
+      "home": "Kansanshi Dyna",
+      "away": "Zanaco",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.99,
+        "msX": 2.53,
+        "ms2": 1.93,
+        "cs1X": 1.35,
+        "cs12": 1.17,
+        "csX2": 1.11,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-26T07:16:34.832Z"
     }
   ]
 }
