@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-26T10:46:39.115Z",
+  "updatedAt": "2026-12-26T11:01:52.276Z",
   "matches": [
     {
       "code": "5847028",
@@ -1310762,10 +1310762,10 @@
       "home": "Buriram Utd",
       "away": "Bangkok United",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
