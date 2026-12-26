@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-26T11:01:52.276Z",
+  "updatedAt": "2026-12-26T11:16:50.312Z",
   "matches": [
     {
       "code": "5847028",
@@ -1306744,10 +1306744,10 @@
       "home": "Caerau Ely",
       "away": "Cardiff Draconi",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1310713,10 +1310713,10 @@
       "home": "Phrae United",
       "away": "Chiangmai Unite",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
