@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-27T12:02:24.789Z",
+  "updatedAt": "2026-12-27T12:16:25.486Z",
   "matches": [
     {
       "code": "5847028",
@@ -1314535,7 +1314535,7 @@
       "home": "Chaves",
       "away": "Torreense",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1314584,7 +1314584,7 @@
       "home": "Chonburi",
       "away": "Sukhothai",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1314633,10 +1314633,10 @@
       "home": "Ratchaburi Fc",
       "away": "Rasi Salai Unit",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1314734,7 +1314734,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1314832,7 +1314832,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1318161,10 +1318161,10 @@
       "home": "Al-Hada",
       "away": "Al Najoom",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1319045,7 +1319045,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1319190,7 +1319190,7 @@
       "home": "Khonkaen Utd",
       "away": "Uttaradit",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1319239,7 +1319239,7 @@
       "home": "Nakhon Ratchas",
       "away": "Satun",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1319288,10 +1319288,10 @@
       "home": "Negele Arsi Ke",
       "away": "Fasil Kenema",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
