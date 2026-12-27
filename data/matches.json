@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-27T21:16:22.432Z",
+  "updatedAt": "2026-12-27T22:16:57.303Z",
   "matches": [
     {
       "code": "5847028",
@@ -1315417,14 +1315417,14 @@
       "home": "Farense",
       "away": "Portimonense",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.92,
