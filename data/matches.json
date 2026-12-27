@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-27T09:31:59.764Z",
+  "updatedAt": "2026-12-27T10:16:54.046Z",
   "matches": [
     {
       "code": "5847028",
@@ -1314486,14 +1314486,14 @@
       "home": "Adelaide Unite",
       "away": "Cc Mariners",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.53,
@@ -1318253,8 +1318253,8 @@
     {
       "code": "4537933",
       "week": 24151,
-      "date": "29.12.2026",
-      "time": "18:00",
+      "date": "28.12.2026",
+      "time": "21:00",
       "league": "MSR",
       "home": "Al Qanah",
       "away": "Petrojet",
@@ -1321826,6 +1321826,202 @@
         "iy2": 5.08
       },
       "openingRecordedAt": "2026-12-27T09:31:59.764Z"
+    },
+    {
+      "code": "4556575",
+      "week": 24151,
+      "date": "28.12.2026",
+      "time": "16:00",
+      "league": "RUA",
+      "home": "Musanze",
+      "away": "Bugesera",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.02,
+        "msX": 2.56,
+        "ms2": 2.77,
+        "cs1X": 1.13,
+        "cs12": 1.17,
+        "csX2": 1.31,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-27T10:16:54.045Z"
+    },
+    {
+      "code": "4516220",
+      "week": 24151,
+      "date": "28.12.2026",
+      "time": "18:00",
+      "league": "İCON",
+      "home": "Hampton Richmo",
+      "away": "Hemel",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.01,
+        "msX": 2.89,
+        "ms2": 2.48,
+        "cs1X": 1.18,
+        "cs12": 1.12,
+        "csX2": 1.32,
+        "au25Alt": 1.61,
+        "au25Ust": 1.59,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.46,
+        "kgYok": 1.78,
+        "iy15Alt": 1.23,
+        "iy15Ust": 2.31,
+        "au15Alt": 3.02,
+        "au15Ust": 1.09,
+        "au35Alt": 1.15,
+        "au35Ust": 2.63,
+        "gol01": 3.11,
+        "gol23": 1.72,
+        "gol46": 3.32,
+        "gol7": 12.85,
+        "iy1": 2.56,
+        "iyX": 1.9,
+        "iy2": 3.04
+      },
+      "openingRecordedAt": "2026-12-27T10:16:54.045Z"
+    },
+    {
+      "code": "4516216",
+      "week": 24151,
+      "date": "28.12.2026",
+      "time": "18:00",
+      "league": "İCON",
+      "home": "Chesham United",
+      "away": "Slough Town",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.53,
+        "msX": 3.4,
+        "ms2": 3.28,
+        "cs1X": 1.07,
+        "cs12": 1.06,
+        "csX2": 1.61,
+        "au25Alt": 2.08,
+        "au25Ust": 1.3,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.31,
+        "kgYok": 2.07,
+        "iy15Alt": 1.4,
+        "iy15Ust": 1.88,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.36,
+        "au35Ust": 1.94,
+        "gol01": 4.55,
+        "gol23": 1.86,
+        "gol46": 2.63,
+        "gol7": 6.87,
+        "iy1": 1.97,
+        "iyX": 2.15,
+        "iy2": 3.62
+      },
+      "openingRecordedAt": "2026-12-27T10:16:54.046Z"
+    },
+    {
+      "code": "4516218",
+      "week": 24151,
+      "date": "28.12.2026",
+      "time": "18:00",
+      "league": "İCON",
+      "home": "Dover Athletic",
+      "away": "Ebbsfleet",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 4.23,
+        "msX": 3.61,
+        "ms2": 1.36,
+        "cs1X": 1.84,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 1.93,
+        "au25Ust": 1.37,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.43,
+        "kgYok": 1.82,
+        "iy15Alt": 1.35,
+        "iy15Ust": 1.97,
+        "au15Alt": 3.78,
+        "au15Ust": 1,
+        "au35Alt": 1.29,
+        "au35Ust": 2.12,
+        "gol01": 4.04,
+        "gol23": 1.8,
+        "gol46": 2.8,
+        "gol7": 8.2,
+        "iy1": 4.46,
+        "iyX": 2.15,
+        "iy2": 1.78
+      },
+      "openingRecordedAt": "2026-12-27T10:16:54.046Z"
     }
   ]
 }
