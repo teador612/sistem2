@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-27T11:46:50.477Z",
+  "updatedAt": "2026-12-27T12:02:24.789Z",
   "matches": [
     {
       "code": "5847028",
@@ -1314535,14 +1314535,14 @@
       "home": "Chaves",
       "away": "Torreense",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.09,
@@ -1314584,14 +1314584,14 @@
       "home": "Chonburi",
       "away": "Sukhothai",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.41,
@@ -1314633,14 +1314633,14 @@
       "home": "Ratchaburi Fc",
       "away": "Rasi Salai Unit",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1,
@@ -1314829,10 +1314829,10 @@
       "home": "Bg Pathum Unit",
       "away": "Lamphun Warrior",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1318553,10 +1318553,10 @@
       "home": "Esan Pattaya",
       "away": "Nakhon Pathom",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1319045,7 +1319045,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1319190,14 +1319190,14 @@
       "home": "Khonkaen Utd",
       "away": "Uttaradit",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.5,
@@ -1319239,14 +1319239,14 @@
       "home": "Nakhon Ratchas",
       "away": "Satun",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.78,
@@ -1322071,6 +1322071,55 @@
         "iy2": 3.08
       },
       "openingRecordedAt": "2026-12-27T11:31:45.524Z"
+    },
+    {
+      "code": "4564578",
+      "week": 24151,
+      "date": "28.12.2026",
+      "time": "18:30",
+      "league": "KATYK",
+      "home": "Shahaniya",
+      "away": "Mesaimeer",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.44,
+        "msX": 3.68,
+        "ms2": 3.56,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 1.73,
+        "au25Alt": 1.92,
+        "au25Ust": 1.37,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.41,
+        "kgYok": 1.85,
+        "iy15Alt": 1.34,
+        "iy15Ust": 2.01,
+        "au15Alt": 3.7,
+        "au15Ust": 1,
+        "au35Alt": 1.28,
+        "au35Ust": 2.15,
+        "gol01": 3.94,
+        "gol23": 1.79,
+        "gol46": 2.83,
+        "gol7": 8.49,
+        "iy1": 1.92,
+        "iyX": 2.09,
+        "iy2": 4
+      },
+      "openingRecordedAt": "2026-12-27T12:02:24.788Z"
     }
   ]
 }
