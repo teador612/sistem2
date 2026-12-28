@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-28T11:31:57.162Z",
+  "updatedAt": "2026-12-28T11:46:26.856Z",
   "matches": [
     {
       "code": "5847028",
@@ -1328392,6 +1328392,153 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-28T11:31:57.161Z"
+    },
+    {
+      "code": "4588925",
+      "week": 24151,
+      "date": "29.12.2026",
+      "time": "16:00",
+      "league": "CZYR2",
+      "home": "Asm Oran",
+      "away": "Wa Tlemcen",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.21,
+        "msX": 3.41,
+        "ms2": 7.95,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.2,
+        "au25Alt": 1.32,
+        "au25Ust": 2.03,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.42,
+        "kgYok": 1.2,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-28T11:46:26.856Z"
+    },
+    {
+      "code": "4588926",
+      "week": 24151,
+      "date": "29.12.2026",
+      "time": "16:00",
+      "league": "CZYR2",
+      "home": "Rc Kouba",
+      "away": "Gc Mascara",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.44,
+        "msX": 2.95,
+        "ms2": 4.7,
+        "cs1X": 1,
+        "cs12": 1.11,
+        "csX2": 1.73,
+        "au25Alt": 1.31,
+        "au25Ust": 2.05,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.99,
+        "kgYok": 1.35,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-28T11:46:26.856Z"
+    },
+    {
+      "code": "4588924",
+      "week": 24151,
+      "date": "29.12.2026",
+      "time": "16:00",
+      "league": "CZYR2",
+      "home": "Jsm Tiaret",
+      "away": "Na Hussein Dey",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.4,
+        "msX": 3.08,
+        "ms2": 4.85,
+        "cs1X": 1,
+        "cs12": 1.09,
+        "csX2": 1.79,
+        "au25Alt": 1.35,
+        "au25Ust": 1.96,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.95,
+        "kgYok": 1.36,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-28T11:46:26.856Z"
     }
   ]
 }
