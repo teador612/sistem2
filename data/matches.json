@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-28T18:02:07.100Z",
+  "updatedAt": "2026-12-28T18:17:00.459Z",
   "matches": [
     {
       "code": "5847028",
@@ -1318210,10 +1318210,10 @@
       "home": "Al Ahly",
       "away": "Al Ittihad Al S",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1318259,10 +1318259,10 @@
       "home": "Al Qanah",
       "away": "Petrojet",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
