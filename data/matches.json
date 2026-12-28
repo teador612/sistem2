@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-28T18:17:00.459Z",
+  "updatedAt": "2026-12-28T18:46:59.015Z",
   "matches": [
     {
       "code": "5847028",
@@ -1309243,14 +1309243,14 @@
       "home": "Cheshunt",
       "away": "Enfield Town",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.86,
@@ -1315907,14 +1315907,14 @@
       "home": "Maritimo",
       "away": "Braga",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.52,
