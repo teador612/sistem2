@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-28T11:16:46.688Z",
+  "updatedAt": "2026-12-28T11:31:57.162Z",
   "matches": [
     {
       "code": "5847028",
@@ -1328343,6 +1328343,55 @@
         "iy2": 3.28
       },
       "openingRecordedAt": "2026-12-28T11:16:46.687Z"
+    },
+    {
+      "code": "4588938",
+      "week": 24151,
+      "date": "29.12.2026",
+      "time": "16:00",
+      "league": "CZYR2",
+      "home": "Msp Batna",
+      "away": "Us Chaouia",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.5,
+        "msX": 2.92,
+        "ms2": 4.17,
+        "cs1X": 1,
+        "cs12": 1.11,
+        "csX2": 1.65,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-28T11:31:57.161Z"
     }
   ]
 }
