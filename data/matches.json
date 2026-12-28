@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-28T07:16:39.545Z",
+  "updatedAt": "2026-12-28T08:16:42.169Z",
   "matches": [
     {
       "code": "5847028",
@@ -1315466,9 +1315466,9 @@
       "home": "Western Sydney",
       "away": "Canberra United",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1315515,10 +1315515,10 @@
       "home": "Sydney",
       "away": "Macarthur",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1327172,7 +1327172,7 @@
       "code": "4580278",
       "week": 24151,
       "date": "29.12.2026",
-      "time": "16:45",
+      "time": "15:45",
       "league": "IRAN",
       "home": "Mes Shahr-E Ba",
       "away": "Tractor Fc",
