@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-28T17:31:42.724Z",
+  "updatedAt": "2026-12-28T17:46:44.892Z",
   "matches": [
     {
       "code": "5847028",
@@ -1329029,6 +1329029,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-28T17:16:28.496Z"
+    },
+    {
+      "code": "4588942",
+      "week": 24151,
+      "date": "29.12.2026",
+      "time": "16:00",
+      "league": "CZYR2",
+      "home": "B. Thour",
+      "away": "Skikda",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.8,
+        "msX": 2.85,
+        "ms2": 1.58,
+        "cs1X": 1.57,
+        "cs12": 1.12,
+        "csX2": 1,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.96,
+        "kgYok": 1.35,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.14,
+        "au15Ust": 1.29,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-28T17:46:44.891Z"
     }
   ]
 }
