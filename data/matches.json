@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-28T21:16:43.304Z",
+  "updatedAt": "2026-12-28T21:46:56.328Z",
   "matches": [
     {
       "code": "5847028",
@@ -1316005,14 +1316005,14 @@
       "home": "Porto",
       "away": "Nacional Madeir",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1,
