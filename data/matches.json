@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-28T11:46:26.856Z",
+  "updatedAt": "2026-12-28T12:02:17.487Z",
   "matches": [
     {
       "code": "5847028",
@@ -1316838,10 +1316838,10 @@
       "home": "Borneo Fc",
       "away": "Madura United",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1328539,6 +1328539,202 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-28T11:46:26.856Z"
+    },
+    {
+      "code": "4572685",
+      "week": 24151,
+      "date": "29.12.2026",
+      "time": "15:30",
+      "league": "SUUD2",
+      "home": "Hottain",
+      "away": "Mudhar",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.44,
+        "msX": 2.77,
+        "ms2": 2.09,
+        "cs1X": 1.29,
+        "cs12": 1.14,
+        "csX2": 1.19,
+        "au25Alt": 1.42,
+        "au25Ust": 1.84,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.62,
+        "kgYok": 1.59,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-28T12:02:17.487Z"
+    },
+    {
+      "code": "4588923",
+      "week": 24151,
+      "date": "29.12.2026",
+      "time": "16:00",
+      "league": "CZYR2",
+      "home": "Rc Arbaa",
+      "away": "Sidi Mhamed Ben",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.59,
+        "msX": 2.83,
+        "ms2": 3.8,
+        "cs1X": 1,
+        "cs12": 1.12,
+        "csX2": 1.57,
+        "au25Alt": 1.34,
+        "au25Ust": 2,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.84,
+        "kgYok": 1.42,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-28T12:02:17.487Z"
+    },
+    {
+      "code": "4588943",
+      "week": 24151,
+      "date": "29.12.2026",
+      "time": "16:00",
+      "league": "CZYR2",
+      "home": "Mo Constantine",
+      "away": "Js Djijel",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.43,
+        "msX": 2.87,
+        "ms2": 4.93,
+        "cs1X": 1,
+        "cs12": 1.11,
+        "csX2": 1.73,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.17,
+        "kgYok": 1.27,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.04,
+        "au15Ust": 1.32,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-28T12:02:17.487Z"
+    },
+    {
+      "code": "4562875",
+      "week": 24151,
+      "date": "07.01.2027",
+      "time": "23:00",
+      "league": "JAM",
+      "home": "Cavalier Sc",
+      "away": "Portmore United",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.75,
+        "msX": 3.2,
+        "ms2": 1.53,
+        "cs1X": 1.66,
+        "cs12": 1.09,
+        "csX2": 1,
+        "au25Alt": 1.74,
+        "au25Ust": 1.52,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.49,
+        "kgYok": 1.78,
+        "iy15Alt": 1.29,
+        "iy15Ust": 2.18,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 4.13,
+        "iyX": 2.04,
+        "iy2": 2
+      },
+      "openingRecordedAt": "2026-12-28T12:02:17.487Z"
     }
   ]
 }
