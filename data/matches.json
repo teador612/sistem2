@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-28T13:16:54.635Z",
+  "updatedAt": "2026-12-28T13:31:43.538Z",
   "matches": [
     {
       "code": "5847028",
@@ -1320856,14 +1320856,14 @@
       "home": "Ethiopian Insu",
       "away": "Halaba Ketema",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.77,
@@ -1322130,14 +1322130,14 @@
       "home": "Al Taee",
       "away": "Al Jeel",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.97,
@@ -1322571,14 +1322571,14 @@
       "home": "Al-Jandal",
       "away": "Al Ula",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 7.97,
