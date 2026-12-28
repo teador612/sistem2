@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-28T09:16:53.871Z",
+  "updatedAt": "2026-12-28T09:46:27.594Z",
   "matches": [
     {
       "code": "5847028",
@@ -1316789,14 +1316789,14 @@
       "home": "Arema",
       "away": "Persita Tangera",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.56,
@@ -1327706,6 +1327706,55 @@
         "iy2": 4.35
       },
       "openingRecordedAt": "2026-12-28T07:16:39.545Z"
+    },
+    {
+      "code": "4519692",
+      "week": 24151,
+      "date": "29.12.2026",
+      "time": "22:45",
+      "league": "İNGNLP",
+      "home": "Leek Town",
+      "away": "Alfreton",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.59,
+        "msX": 3.17,
+        "ms2": 3.26,
+        "cs1X": 1.07,
+        "cs12": 1.08,
+        "csX2": 1.56,
+        "au25Alt": 1.78,
+        "au25Ust": 1.46,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.41,
+        "kgYok": 1.84,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-28T09:46:27.594Z"
     }
   ]
 }
