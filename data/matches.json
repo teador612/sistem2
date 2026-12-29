@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T12:32:13.175Z",
+  "updatedAt": "2026-12-29T12:46:35.211Z",
   "matches": [
     {
       "code": "5847028",
@@ -1328549,10 +1328549,10 @@
       "home": "Hottain",
       "away": "Mudhar",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1329578,10 +1329578,10 @@
       "home": "Telecom Egypt",
       "away": "El Harby",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1330499,6 +1330499,55 @@
         "iy2": 2.95
       },
       "openingRecordedAt": "2026-12-29T11:32:10.151Z"
+    },
+    {
+      "code": "4580331",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "16:00",
+      "league": "MSRK",
+      "home": "Pyramids Fc",
+      "away": "National Bank O",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.25,
+        "msX": 3.65,
+        "ms2": 5.75,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-29T12:46:35.210Z"
     }
   ]
 }
