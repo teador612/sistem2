@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T09:16:58.591Z",
+  "updatedAt": "2026-12-29T09:46:44.475Z",
   "matches": [
     {
       "code": "5847028",
@@ -1327079,14 +1327079,14 @@
       "home": "Melbourne Vict",
       "away": "Wellington Phoe",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 2.06,
