@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T18:46:39.498Z",
+  "updatedAt": "2026-12-29T19:01:53.105Z",
   "matches": [
     {
       "code": "5847028",
@@ -1323208,14 +1323208,14 @@
       "home": "Modern Sc",
       "away": "Masryal Masry P",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.84,
@@ -1323257,14 +1323257,14 @@
       "home": "Zed",
       "away": "Smouha",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.07,
@@ -1323306,14 +1323306,14 @@
       "home": "Wrexham",
       "away": "Blackburn",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.56,
@@ -1323355,14 +1323355,14 @@
       "home": "Penafiel",
       "away": "Amarante Fc",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.9,
@@ -1323407,7 +1323407,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1323453,10 +1323453,10 @@
       "home": "Forest Green",
       "away": "Solihull Moors",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1328794,10 +1328794,10 @@
       "home": "Mc Alger",
       "away": "Js Saoura",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1331185,6 +1331185,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-29T18:17:01.131Z"
+    },
+    {
+      "code": "4588244",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "02:00",
+      "league": "JAM",
+      "home": "Waterhouse",
+      "away": "Chapelton",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.17,
+        "msX": 4.17,
+        "ms2": 6.75,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.35,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-29T19:01:53.105Z"
     }
   ]
 }
