@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-29T04:02:16.715Z",
+  "updatedAt": "2026-12-29T04:46:46.648Z",
   "matches": [
     {
       "code": "5847028",
@@ -1329519,6 +1329519,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-29T04:02:16.715Z"
+    },
+    {
+      "code": "4538183",
+      "week": 24151,
+      "date": "30.12.2026",
+      "time": "15:30",
+      "league": "MSR2",
+      "home": "Masar",
+      "away": "Haras El Hodood",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.87,
+        "msX": 2.44,
+        "ms2": 3.3,
+        "cs1X": 1.07,
+        "cs12": 1.19,
+        "csX2": 1.37,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.02,
+        "kgYok": 1.33,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.91,
+        "au15Ust": 1.38,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-29T04:46:46.648Z"
     }
   ]
 }
