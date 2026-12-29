@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T19:01:53.105Z",
+  "updatedAt": "2026-12-29T19:17:00.700Z",
   "matches": [
     {
       "code": "5847028",
@@ -1323208,7 +1323208,7 @@
       "home": "Modern Sc",
       "away": "Masryal Masry P",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1323257,7 +1323257,7 @@
       "home": "Zed",
       "away": "Smouha",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1323306,7 +1323306,7 @@
       "home": "Wrexham",
       "away": "Blackburn",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1323355,7 +1323355,7 @@
       "home": "Penafiel",
       "away": "Amarante Fc",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1323406,7 +1323406,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1328647,14 +1328647,14 @@
       "home": "Mo Constantine",
       "away": "Js Djijel",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.43,
@@ -1329382,14 +1329382,14 @@
       "home": "Azazga",
       "away": "Paradou",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.84,
@@ -1329431,14 +1329431,14 @@
       "home": "Beni Oulbane",
       "away": "Usm Annaba",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.4,
@@ -1330019,14 +1330019,14 @@
       "home": "Irb Nezla",
       "away": "Ca Batna",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 4.02,
@@ -1330258,7 +1330258,7 @@
     {
       "code": "4538181",
       "week": 24152,
-      "date": "30.12.2026",
+      "date": "31.12.2026",
       "time": "15:30",
       "league": "MSR2",
       "home": "Team",
