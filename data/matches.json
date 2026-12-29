@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T13:02:22.478Z",
+  "updatedAt": "2026-12-29T13:16:43.991Z",
   "matches": [
     {
       "code": "5847028",
@@ -1322914,7 +1322914,7 @@
       "home": "Kheybar Khorra",
       "away": "Esteghlal",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
@@ -1322965,7 +1322965,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1327180,7 +1327180,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1327858,7 +1327858,7 @@
       "code": "4509985",
       "week": 24152,
       "date": "29.12.2026",
-      "time": "18:30",
+      "time": "16:00",
       "league": "TANZ",
       "home": "Kagera Sugar",
       "away": "Pamba Jiji",
@@ -1328010,14 +1328010,14 @@
       "home": "Al Bukayriyah",
       "away": "Al Najma",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.16,
@@ -1328353,10 +1328353,10 @@
       "home": "Msp Batna",
       "away": "Us Chaouia",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1328402,10 +1328402,10 @@
       "home": "Asm Oran",
       "away": "Wa Tlemcen",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
