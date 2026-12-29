@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-29T03:16:25.577Z",
+  "updatedAt": "2026-12-29T04:02:16.715Z",
   "matches": [
     {
       "code": "5847028",
@@ -1329470,6 +1329470,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-29T03:16:25.577Z"
+    },
+    {
+      "code": "4588928",
+      "week": 24151,
+      "date": "30.12.2026",
+      "time": "16:00",
+      "league": "CZYR2",
+      "home": "Saida",
+      "away": "Kolea",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.4,
+        "msX": 3.04,
+        "ms2": 4.91,
+        "cs1X": 1,
+        "cs12": 1.09,
+        "csX2": 1.78,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-29T04:02:16.715Z"
     }
   ]
 }
