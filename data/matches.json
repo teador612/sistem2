@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T21:47:03.449Z",
+  "updatedAt": "2026-12-29T22:16:42.212Z",
   "matches": [
     {
       "code": "5847028",
@@ -1324286,7 +1324286,7 @@
       "home": "Sheffield Wed",
       "away": "Mansfield",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "5",
         "away": "0"
@@ -1325462,9 +1325462,9 @@
       "home": "Birmingham",
       "away": "Cardiff",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "4"
       },
       "halfTimeScore": {
@@ -1325511,10 +1325511,10 @@
       "home": "Reading",
       "away": "Peterborough",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1325560,10 +1325560,10 @@
       "home": "Southam",
       "away": "West Ham",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1325609,7 +1325609,7 @@
       "home": "Everton",
       "away": "Manchester City",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1325658,7 +1325658,7 @@
       "home": "Benfica",
       "away": "Sporting Cp",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "1"
@@ -1329088,14 +1329088,14 @@
       "home": "Bahla Club",
       "away": "Al Musannah",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.71,
