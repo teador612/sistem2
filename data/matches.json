@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T15:16:39.463Z",
+  "updatedAt": "2026-12-29T15:32:04.830Z",
   "matches": [
     {
       "code": "5847028",
@@ -1323063,7 +1323063,7 @@
       "mbs": 2,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1327278,7 +1327278,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1328059,7 +1328059,7 @@
       "home": "Al Nasr",
       "away": "Smail",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "0"
@@ -1328108,10 +1328108,10 @@
       "home": "Al Wahda",
       "away": "Jeddah Club",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1329083,7 +1329083,7 @@
       "code": "4595017",
       "week": 24152,
       "date": "29.12.2026",
-      "time": "18:15",
+      "time": "18:25",
       "league": "UMM",
       "home": "Bahla Club",
       "away": "Al Musannah",
@@ -1329970,10 +1329970,10 @@
       "home": "Taghit",
       "away": "Blida",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1330842,6 +1330842,104 @@
         "iy2": 4.63
       },
       "openingRecordedAt": "2026-12-29T15:16:39.463Z"
+    },
+    {
+      "code": "4509987",
+      "week": 24152,
+      "date": "30.12.2026",
+      "time": "16:00",
+      "league": "TANZ",
+      "home": "Fountain Gate",
+      "away": "Geita Gold",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.06,
+        "msX": 2.6,
+        "ms2": 2.66,
+        "cs1X": 1.15,
+        "cs12": 1.17,
+        "csX2": 1.3,
+        "au25Alt": 1.29,
+        "au25Ust": 2.12,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.78,
+        "kgYok": 1.45,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.77,
+        "iyX": 1.68,
+        "iy2": 3.44
+      },
+      "openingRecordedAt": "2026-12-29T15:32:04.830Z"
+    },
+    {
+      "code": "4570551",
+      "week": 24152,
+      "date": "30.12.2026",
+      "time": "16:00",
+      "league": "ZAM",
+      "home": "Green Buffaloe",
+      "away": "Kabwe Warriors",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.96,
+        "msX": 2.45,
+        "ms2": 3.03,
+        "cs1X": 1.12,
+        "cs12": 1.19,
+        "csX2": 1.3,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.83,
+        "kgYok": 1.42,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.1,
+        "au15Ust": 1.29,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-29T15:32:04.830Z"
     }
   ]
 }
