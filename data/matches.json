@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T15:02:27.904Z",
+  "updatedAt": "2026-12-29T15:16:39.463Z",
   "matches": [
     {
       "code": "5847028",
@@ -1327275,10 +1327275,10 @@
       "home": "Al Talaba",
       "away": "Al Mosul",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1328353,7 +1328353,7 @@
       "home": "Msp Batna",
       "away": "Us Chaouia",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "0"
@@ -1328451,7 +1328451,7 @@
       "home": "Rc Kouba",
       "away": "Gc Mascara",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1328500,10 +1328500,10 @@
       "home": "Jsm Tiaret",
       "away": "Na Hussein Dey",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1330646,6 +1330646,202 @@
         "iy2": 5.04
       },
       "openingRecordedAt": "2026-12-29T13:46:56.101Z"
+    },
+    {
+      "code": "4537678",
+      "week": 24152,
+      "date": "30.12.2026",
+      "time": "15:15",
+      "league": "MALES",
+      "home": "Kuching Fa",
+      "away": "Pulau Pinang",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1,
+        "msX": 5.07,
+        "ms2": 10.75,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.98,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.87,
+        "kgYok": 1.41,
+        "iy15Alt": 1.41,
+        "iy15Ust": 1.86,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.33,
+        "au35Ust": 2.02,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.35,
+        "iyX": 2.53,
+        "iy2": 8.96
+      },
+      "openingRecordedAt": "2026-12-29T15:16:39.462Z"
+    },
+    {
+      "code": "4580329",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "16:00",
+      "league": "MSRK",
+      "home": "Al Zamalek Cai",
+      "away": "Enppi",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.73,
+        "msX": 2.67,
+        "ms2": 3.38,
+        "cs1X": 1.06,
+        "cs12": 1.15,
+        "csX2": 1.46,
+        "au25Alt": 1.34,
+        "au25Ust": 2,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.77,
+        "kgYok": 1.47,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.33,
+        "iyX": 1.74,
+        "iy2": 4.07
+      },
+      "openingRecordedAt": "2026-12-29T15:16:39.463Z"
+    },
+    {
+      "code": "4540986",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "16:30",
+      "league": "IRAK",
+      "home": "Al Gharraf",
+      "away": "Al Karma",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 4.04,
+        "msX": 2.92,
+        "ms2": 1.52,
+        "cs1X": 1.63,
+        "cs12": 1.11,
+        "csX2": 1,
+        "au25Alt": 1.42,
+        "au25Ust": 1.84,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.74,
+        "kgYok": 1.48,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 4.6,
+        "iyX": 1.84,
+        "iy2": 2.05
+      },
+      "openingRecordedAt": "2026-12-29T15:16:39.463Z"
+    },
+    {
+      "code": "4540981",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "17:00",
+      "league": "IRAK",
+      "home": "Duhok",
+      "away": "Al Kahraba",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.5,
+        "msX": 2.98,
+        "ms2": 4.04,
+        "cs1X": 1,
+        "cs12": 1.1,
+        "csX2": 1.65,
+        "au25Alt": 1.42,
+        "au25Ust": 1.83,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.75,
+        "kgYok": 1.48,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.04,
+        "iyX": 1.84,
+        "iy2": 4.63
+      },
+      "openingRecordedAt": "2026-12-29T15:16:39.463Z"
     }
   ]
 }
