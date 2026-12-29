@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24151,
-  "updatedAt": "2026-12-28T22:46:42.575Z",
+  "updatedAt": "2026-12-29T01:02:09.745Z",
   "matches": [
     {
       "code": "5847028",
@@ -1329274,6 +1329274,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-28T19:16:45.469Z"
+    },
+    {
+      "code": "4546178",
+      "week": 24151,
+      "date": "30.12.2026",
+      "time": "22:00",
+      "league": "CZYR",
+      "home": "Belouizdad",
+      "away": "Cs Constantine",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.27,
+        "msX": 3.32,
+        "ms2": 6.32,
+        "cs1X": 1,
+        "cs12": 1.05,
+        "csX2": 2.03,
+        "au25Alt": 1.41,
+        "au25Ust": 1.85,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.02,
+        "kgYok": 1.33,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.48,
+        "au15Ust": 1.18,
+        "au35Alt": 1.05,
+        "au35Ust": 3.32,
+        "gol01": 2.5,
+        "gol23": 1.69,
+        "gol46": 4.09,
+        "gol7": 20.65,
+        "iy1": 1.72,
+        "iyX": 1.94,
+        "iy2": 6.57
+      },
+      "openingRecordedAt": "2026-12-29T01:02:09.744Z"
     }
   ]
 }
