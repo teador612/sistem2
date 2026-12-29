@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T17:17:00.667Z",
+  "updatedAt": "2026-12-29T17:46:44.055Z",
   "matches": [
     {
       "code": "5847028",
@@ -1323110,9 +1323110,9 @@
       "home": "Al Ain",
       "away": "Ajman",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1323161,8 +1323161,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
-        "away": "1"
+        "home": "3",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1328108,7 +1328108,7 @@
       "home": "Al Wahda",
       "away": "Jeddah Club",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "0"
@@ -1328843,14 +1328843,14 @@
       "home": "Temouchent",
       "away": "Usm Alger",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.47,
@@ -1331038,6 +1331038,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-29T16:16:29.972Z"
+    },
+    {
+      "code": "4508521",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "17:30",
+      "league": "GAL",
+      "home": "Ammanford",
+      "away": "Trefelin",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.44,
+        "msX": 2.99,
+        "ms2": 1.99,
+        "cs1X": 1.32,
+        "cs12": 1.11,
+        "csX2": 1.19,
+        "au25Alt": 1.8,
+        "au25Ust": 1.45,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.35,
+        "kgYok": 1.96,
+        "iy15Alt": 1.29,
+        "iy15Ust": 2.09,
+        "au15Alt": 3.5,
+        "au15Ust": 1,
+        "au35Alt": 1.23,
+        "au35Ust": 2.27,
+        "gol01": 3.69,
+        "gol23": 1.77,
+        "gol46": 2.95,
+        "gol7": 9.52,
+        "iy1": 2.92,
+        "iyX": 1.99,
+        "iy2": 2.49
+      },
+      "openingRecordedAt": "2026-12-29T17:46:44.055Z"
     }
   ]
 }
