@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T07:46:46.732Z",
+  "updatedAt": "2026-12-29T08:46:58.039Z",
   "matches": [
     {
       "code": "5847028",
@@ -1281649,17 +1281649,17 @@
     },
     {
       "code": "4530776",
-      "week": 24151,
-      "date": "19.12.2026",
+      "week": 24152,
+      "date": "30.12.2026",
       "time": "19:00",
       "league": "İSTL",
       "home": "Cantoria 2017",
       "away": "Ud San Pedro",
       "mbs": 3,
-      "status": 9,
+      "status": 0,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": null,
+        "away": null
       },
       "halfTimeScore": {
         "home": null,
@@ -1327079,10 +1327079,10 @@
       "home": "Melbourne Vict",
       "away": "Wellington Phoe",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
