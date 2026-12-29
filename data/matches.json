@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T11:16:25.179Z",
+  "updatedAt": "2026-12-29T11:32:10.152Z",
   "matches": [
     {
       "code": "5847028",
@@ -1330450,6 +1330450,55 @@
         "iy2": 1.48
       },
       "openingRecordedAt": "2026-12-29T11:16:25.179Z"
+    },
+    {
+      "code": "4540985",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "14:15",
+      "league": "IRAK",
+      "home": "Al Karkh",
+      "away": "Zakho",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.31,
+        "msX": 2.74,
+        "ms2": 2.22,
+        "cs1X": 1.24,
+        "cs12": 1.14,
+        "csX2": 1.23,
+        "au25Alt": 1.35,
+        "au25Ust": 1.96,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.7,
+        "kgYok": 1.52,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 3.04,
+        "iyX": 1.72,
+        "iy2": 2.95
+      },
+      "openingRecordedAt": "2026-12-29T11:32:10.151Z"
     }
   ]
 }
