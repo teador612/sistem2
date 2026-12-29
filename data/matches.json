@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T14:46:29.917Z",
+  "updatedAt": "2026-12-29T15:02:27.904Z",
   "matches": [
     {
       "code": "5847028",
@@ -1322963,10 +1322963,10 @@
       "home": "Al Sharjah",
       "away": "Al Nasr",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "4",
-        "away": "1"
+        "away": "0"
       },
       "halfTimeScore": {
         "home": "3",
@@ -1323012,7 +1323012,7 @@
       "home": "Dubai United",
       "away": "Khorfakkan Club",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1323061,10 +1323061,10 @@
       "home": "Wadi Degla",
       "away": "Asyut Petroleum",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1327226,10 +1327226,10 @@
       "home": "El Geish",
       "away": "Ceramica Cleopa",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1327814,7 +1327814,7 @@
       "home": "Kampala City",
       "away": "Kitara",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1327863,7 +1327863,7 @@
       "home": "Kagera Sugar",
       "away": "Pamba Jiji",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1328059,14 +1328059,14 @@
       "home": "Al Nasr",
       "away": "Smail",
       "mbs": 3,
-      "status": 0,
+      "status": 3,
       "score": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.23,
@@ -1328355,7 +1328355,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1328402,9 +1328402,9 @@
       "home": "Asm Oran",
       "away": "Wa Tlemcen",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1329039,10 +1329039,10 @@
       "home": "B. Thour",
       "away": "Skikda",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1329137,9 +1329137,9 @@
       "home": "Magra",
       "away": "As Khroub",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "1"
       },
       "halfTimeScore": {
