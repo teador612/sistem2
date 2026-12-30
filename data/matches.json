@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-30T10:47:01.308Z",
+  "updatedAt": "2026-12-30T11:02:24.896Z",
   "matches": [
     {
       "code": "5847028",
@@ -1330313,10 +1330313,10 @@
       "home": "Buriram Utd",
       "away": "Bg Pathum Unite",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1330362,10 +1330362,10 @@
       "home": "Chiangrai Utd",
       "away": "Port Fc",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
