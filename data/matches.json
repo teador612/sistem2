@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-30T06:02:06.320Z",
+  "updatedAt": "2026-12-30T06:32:02.250Z",
   "matches": [
     {
       "code": "5847028",
@@ -941491,9 +941491,9 @@
     },
     {
       "code": "4508923",
-      "week": 24142,
-      "date": "24.10.2026",
-      "time": "16:30",
+      "week": 24152,
+      "date": "09.01.2027",
+      "time": "17:30",
       "league": "GALFAW",
       "home": "Pontardawe",
       "away": "Ynyshir Albions",
@@ -1331381,6 +1331381,153 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-30T05:02:22.006Z"
+    },
+    {
+      "code": "4583695",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "15:00",
+      "league": "ÜRD",
+      "home": "Doqarah",
+      "away": "Al-Ramtha",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.47,
+        "msX": 2.9,
+        "ms2": 1.63,
+        "cs1X": 1.53,
+        "cs12": 1.11,
+        "csX2": 1.05,
+        "au25Alt": 1.5,
+        "au25Ust": 1.72,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.6,
+        "kgYok": 1.6,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 4.03,
+        "iyX": 1.87,
+        "iy2": 2.15
+      },
+      "openingRecordedAt": "2026-12-30T06:32:02.250Z"
+    },
+    {
+      "code": "4588241",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "23:00",
+      "league": "JAM",
+      "home": "Tivoli Gardens",
+      "away": "Tru-Juice",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.05,
+        "msX": 3.26,
+        "ms2": 1.63,
+        "cs1X": 1.53,
+        "cs12": 1.08,
+        "csX2": 1.1,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-30T06:32:02.250Z"
+    },
+    {
+      "code": "4588246",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "23:00",
+      "league": "JAM",
+      "home": "Cavalier Sc",
+      "away": "Mount Pleasant ",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.52,
+        "msX": 3.16,
+        "ms2": 1.54,
+        "cs1X": 1.61,
+        "cs12": 1.08,
+        "csX2": 1.05,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-30T06:32:02.250Z"
     }
   ]
 }
