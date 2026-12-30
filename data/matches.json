@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-30T13:32:10.120Z",
+  "updatedAt": "2026-12-30T13:47:01.532Z",
   "matches": [
     {
       "code": "5847028",
@@ -1296260,7 +1296260,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1325756,14 +1325756,14 @@
       "home": "Al Ahli Dubai",
       "away": "Al Ittihad Kalb",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.32,
@@ -1325854,10 +1325854,10 @@
       "home": "Al Minaa Basra",
       "away": "Al Shorta",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": null,
@@ -1327373,14 +1327373,14 @@
       "home": "Al Wahda",
       "away": "Hatta Dubai",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.2,
@@ -1327422,10 +1327422,10 @@
       "home": "Naft",
       "away": "Al Zawraa",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1329188,7 +1329188,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1329529,7 +1329529,7 @@
       "home": "Masar",
       "away": "Haras El Hodood",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1329725,7 +1329725,7 @@
       "home": "Kahraba Ismail",
       "away": "El Saka El Hadi",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1330117,7 +1330117,7 @@
       "home": "Mega Sport",
       "away": "Nasr",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1330215,7 +1330215,7 @@
       "home": "Pharco",
       "away": "La Viena Fc",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1330952,7 +1330952,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
