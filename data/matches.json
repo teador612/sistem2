@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-30T06:32:02.250Z",
+  "updatedAt": "2026-12-30T06:46:59.143Z",
   "matches": [
     {
       "code": "5847028",
@@ -1327324,14 +1327324,14 @@
       "home": "Brisbane Roar ",
       "away": "Perth Glory (K)",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.22,
@@ -1327961,14 +1327961,14 @@
       "home": "Al-Kawkab",
       "away": "Jerash Fc",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 2.22,
@@ -1328249,7 +1328249,7 @@
     {
       "code": "4538785",
       "week": 24152,
-      "date": "30.12.2026",
+      "date": "31.12.2026",
       "time": "15:40",
       "league": "SUUD1",
       "home": "Damak",
