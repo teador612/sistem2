@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-30T18:46:31.406Z",
+  "updatedAt": "2026-12-30T19:02:30.542Z",
   "matches": [
     {
       "code": "5847028",
@@ -1266466,10 +1266466,10 @@
       "home": "Bezana",
       "away": "Castro",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1326050,14 +1326050,14 @@
       "home": "Benfica (B)",
       "away": "Sporting Cp (B)",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.03,
@@ -1327520,14 +1327520,14 @@
       "home": "Feirense",
       "away": "Tondela",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "2"
       },
       "openingOdds": {
         "ms1": 3.66,
@@ -1329823,14 +1329823,14 @@
       "home": "Wydad Casablan",
       "away": "Far Rabat",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.57,
