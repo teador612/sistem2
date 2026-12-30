@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-29T22:46:27.639Z",
+  "updatedAt": "2026-12-30T05:02:22.006Z",
   "matches": [
     {
       "code": "5847028",
@@ -1331234,6 +1331234,153 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-29T19:01:53.105Z"
+    },
+    {
+      "code": "4582320",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "14:00",
+      "league": "POK",
+      "home": "Felgueiras 193",
+      "away": "Estrela",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.16,
+        "msX": 2.93,
+        "ms2": 1.7,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-30T05:02:22.006Z"
+    },
+    {
+      "code": "4588245",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "23:00",
+      "league": "JAM",
+      "home": "Portmore Unite",
+      "away": "Arnett Gardens",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.6,
+        "msX": 3.12,
+        "ms2": 3.29,
+        "cs1X": 1.07,
+        "cs12": 1.09,
+        "csX2": 1.55,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-30T05:02:22.006Z"
+    },
+    {
+      "code": "4581263",
+      "week": 24152,
+      "date": "09.01.2027",
+      "time": "15:50",
+      "league": "SUUD2",
+      "home": "Baish",
+      "away": "Al-Rayyan",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.98,
+        "msX": 2.91,
+        "ms2": 2.61,
+        "cs1X": 1.18,
+        "cs12": 1.14,
+        "csX2": 1.35,
+        "au25Alt": 1.54,
+        "au25Ust": 1.72,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.55,
+        "kgYok": 1.7,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-30T05:02:22.006Z"
     }
   ]
 }
