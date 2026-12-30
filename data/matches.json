@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-30T16:46:49.758Z",
+  "updatedAt": "2026-12-30T17:01:53.110Z",
   "matches": [
     {
       "code": "5847028",
@@ -1325903,9 +1325903,9 @@
       "home": "Al Jazira",
       "away": "Banniyas",
       "mbs": 2,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1325952,14 +1325952,14 @@
       "home": "Al Faisaly Amm",
       "away": "Al Salt",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.42,
@@ -1326001,14 +1326001,14 @@
       "home": "Newroz",
       "away": "Erbil Sc",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.04,
@@ -1327471,14 +1327471,14 @@
       "home": "Al Jawiya",
       "away": "Al Golan",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.09,
@@ -1329774,14 +1329774,14 @@
       "home": "Widad Temara",
       "away": "Raja Casablanca",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.17,
@@ -1331097,7 +1331097,7 @@
       "home": "Entebbe Uppc",
       "away": "Sc Villa",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
