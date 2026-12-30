@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-30T11:02:24.896Z",
+  "updatedAt": "2026-12-30T11:32:16.858Z",
   "matches": [
     {
       "code": "5847028",
@@ -1331577,6 +1331577,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-30T09:16:54.795Z"
+    },
+    {
+      "code": "4520133",
+      "week": 24152,
+      "date": "31.12.2026",
+      "time": "18:00",
+      "league": "KİRL1",
+      "home": "Ards Fc",
+      "away": "Ballinamallard",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.68,
+        "msX": 3.09,
+        "ms2": 3.03,
+        "cs1X": 1.1,
+        "cs12": 1.1,
+        "csX2": 1.49,
+        "au25Alt": 1.64,
+        "au25Ust": 1.57,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.49,
+        "kgYok": 1.73,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 3.05,
+        "au15Ust": 1.09,
+        "au35Alt": 1.16,
+        "au35Ust": 2.61,
+        "gol01": 3.15,
+        "gol23": 1.72,
+        "gol46": 3.29,
+        "gol7": 12.55,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-30T11:32:16.857Z"
     }
   ]
 }
