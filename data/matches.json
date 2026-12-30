@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-30T10:02:18.229Z",
+  "updatedAt": "2026-12-30T10:16:57.619Z",
   "matches": [
     {
       "code": "5847028",
@@ -1307822,10 +1307822,10 @@
       "home": "Caernarfon",
       "away": "Airbus Uk",
       "mbs": 3,
-      "status": 9,
+      "status": 0,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": null,
+        "away": null
       },
       "halfTimeScore": {
         "home": null,
