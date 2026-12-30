@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-30T05:02:22.006Z",
+  "updatedAt": "2026-12-30T06:02:06.320Z",
   "matches": [
     {
       "code": "5847028",
@@ -912532,9 +912532,9 @@
     },
     {
       "code": "4508922",
-      "week": 24142,
-      "date": "24.10.2026",
-      "time": "16:30",
+      "week": 24152,
+      "date": "09.01.2027",
+      "time": "17:00",
       "league": "GALFAW",
       "home": "Baglan Dragons",
       "away": "Aberystwyth Tow",
@@ -1212216,17 +1212216,17 @@
     },
     {
       "code": "4585552",
-      "week": 24150,
-      "date": "12.12.2026",
+      "week": 24152,
+      "date": "09.01.2027",
       "time": "17:00",
       "league": "GALWK",
       "home": "Caernarfon",
       "away": "Cambrian",
       "mbs": 3,
-      "status": 9,
+      "status": 0,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": null,
+        "away": null
       },
       "halfTimeScore": {
         "home": null,
@@ -1327324,10 +1327324,10 @@
       "home": "Brisbane Roar ",
       "away": "Perth Glory (K)",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1330798,7 +1330798,7 @@
       "code": "4540981",
       "week": 24152,
       "date": "31.12.2026",
-      "time": "17:00",
+      "time": "14:15",
       "league": "IRAK",
       "home": "Duhok",
       "away": "Al Kahraba",
