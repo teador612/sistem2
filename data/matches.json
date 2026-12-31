@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T04:16:53.619Z",
+  "updatedAt": "2026-12-31T04:31:41.471Z",
   "matches": [
     {
       "code": "5847028",
@@ -1331195,14 +1331195,14 @@
       "home": "Waterhouse",
       "away": "Chapelton",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "6",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "4",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.17,
