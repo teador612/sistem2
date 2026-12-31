@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T16:16:52.223Z",
+  "updatedAt": "2026-12-31T16:32:06.433Z",
   "matches": [
     {
       "code": "5847028",
@@ -1327030,7 +1327030,7 @@
       "home": "Strabane Athle",
       "away": "Warrenpoint Tow",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1328304,7 +1328304,7 @@
       "home": "Al Kholood",
       "away": "Al Hazm",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1330607,10 +1330607,10 @@
       "home": "Naft Maysan",
       "away": "Karbala",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1331051,7 +1331051,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1331587,10 +1331587,10 @@
       "home": "Ards Fc",
       "away": "Ballinamallard",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1349119,6 +1349119,349 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-31T16:16:52.223Z"
+    },
+    {
+      "code": "4595214",
+      "week": 24152,
+      "date": "01.01.2027",
+      "time": "12:00",
+      "league": "MYN",
+      "home": "Sagaing United",
+      "away": "Yangon United",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 9.73,
+        "msX": 6.18,
+        "ms2": 1,
+        "cs1X": 3.22,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.46,
+        "kgYok": 1.78,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.81,
+        "au35Ust": 1.44,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-31T16:32:06.432Z"
+    },
+    {
+      "code": "4595216",
+      "week": 24152,
+      "date": "02.01.2027",
+      "time": "11:30",
+      "league": "MYN",
+      "home": "Shan United",
+      "away": "Yangon City",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.63,
+        "msX": 3.48,
+        "ms2": 2.87,
+        "cs1X": 1.11,
+        "cs12": 1.06,
+        "csX2": 1.53,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.31,
+        "kgYok": 2.07,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.34,
+        "au35Ust": 1.99,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-31T16:32:06.432Z"
+    },
+    {
+      "code": "4595215",
+      "week": 24152,
+      "date": "02.01.2027",
+      "time": "12:00",
+      "league": "MYN",
+      "home": "Hantharwady Un",
+      "away": "Dagon",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.32,
+        "msX": 3.52,
+        "ms2": 1.51,
+        "cs1X": 1.64,
+        "cs12": 1.05,
+        "csX2": 1.06,
+        "au25Alt": 1.91,
+        "au25Ust": 1.38,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.39,
+        "kgYok": 1.9,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-31T16:32:06.432Z"
+    },
+    {
+      "code": "4544817",
+      "week": 24152,
+      "date": "02.01.2027",
+      "time": "15:00",
+      "league": "İTAPŞ1",
+      "home": "Milan U20",
+      "away": "Como U20",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.49,
+        "msX": 3.28,
+        "ms2": 3.68,
+        "cs1X": 1,
+        "cs12": 1.07,
+        "csX2": 1.66,
+        "au25Alt": 1.75,
+        "au25Ust": 1.47,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.47,
+        "kgYok": 1.76,
+        "iy15Alt": 1.29,
+        "iy15Ust": 2.14,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.96,
+        "iyX": 2.02,
+        "iy2": 4.09
+      },
+      "openingRecordedAt": "2026-12-31T16:32:06.432Z"
+    },
+    {
+      "code": "4574680",
+      "week": 24152,
+      "date": "02.01.2027",
+      "time": "15:50",
+      "league": "BAE2",
+      "home": "Dubba Al Fujai",
+      "away": "Dubai City",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.14,
+        "msX": 4.46,
+        "ms2": 6.82,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.44,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.51,
+        "kgYok": 1.71,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.42,
+        "au35Ust": 1.84,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-31T16:32:06.432Z"
+    },
+    {
+      "code": "4574683",
+      "week": 24152,
+      "date": "02.01.2027",
+      "time": "15:55",
+      "league": "BAE2",
+      "home": "Al Ittifaq",
+      "away": "Al Bataeh",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 3.41,
+        "msX": 3.14,
+        "ms2": 1.57,
+        "cs1X": 1.58,
+        "cs12": 1.09,
+        "csX2": 1.06,
+        "au25Alt": 1.65,
+        "au25Ust": 1.56,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.5,
+        "kgYok": 1.72,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-31T16:32:06.432Z"
+    },
+    {
+      "code": "4570483",
+      "week": 24152,
+      "date": "02.01.2027",
+      "time": "16:00",
+      "league": "ZAM",
+      "home": "Nkana",
+      "away": "Power Dynamos",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.85,
+        "msX": 2.47,
+        "ms2": 2.03,
+        "cs1X": 1.3,
+        "cs12": 1.19,
+        "csX2": 1.12,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-31T16:32:06.432Z"
     }
   ]
 }
