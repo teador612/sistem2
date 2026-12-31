@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T13:32:13.987Z",
+  "updatedAt": "2026-12-31T13:46:46.885Z",
   "matches": [
     {
       "code": "5847028",
@@ -1326932,10 +1326932,10 @@
       "home": "Airbus Uk",
       "away": "Gap Connahs Qua",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1327618,7 +1327618,7 @@
       "home": "Cardiff Mu",
       "away": "Barry Town",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
@@ -1330754,10 +1330754,10 @@
       "home": "Al Gharraf",
       "away": "Al Karma",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1331146,7 +1331146,7 @@
       "home": "The New Saints",
       "away": "Holywell Town",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "3",
         "away": "1"
