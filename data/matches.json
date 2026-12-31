@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T10:16:46.945Z",
+  "updatedAt": "2026-12-31T11:02:12.345Z",
   "matches": [
     {
       "code": "5847028",
@@ -1331244,10 +1331244,10 @@
       "home": "Felgueiras 193",
       "away": "Estrela",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1348629,6 +1348629,55 @@
         "iy2": 1.52
       },
       "openingRecordedAt": "2026-12-31T08:32:08.067Z"
+    },
+    {
+      "code": "4531090",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "19:00",
+      "league": "İSTL",
+      "home": "Racing Portuen",
+      "away": "Xerez Deportivo",
+      "mbs": 1,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.67,
+        "msX": 3.07,
+        "ms2": 3.59,
+        "cs1X": 1.09,
+        "cs12": 1.15,
+        "csX2": 1.63,
+        "au25Alt": 1.56,
+        "au25Ust": 1.78,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.66,
+        "kgYok": 1.67,
+        "iy15Alt": 1.23,
+        "iy15Ust": 2.61,
+        "au15Alt": 2.94,
+        "au15Ust": 1.16,
+        "au35Alt": 1.13,
+        "au35Ust": 3.16,
+        "gol01": 2.88,
+        "gol23": 1.73,
+        "gol46": 3.77,
+        "gol7": 16.7,
+        "iy1": 2.25,
+        "iyX": 1.93,
+        "iy2": 4.19
+      },
+      "openingRecordedAt": "2026-12-31T11:02:12.345Z"
     }
   ]
 }
