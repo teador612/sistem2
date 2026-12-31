@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T08:16:59.637Z",
+  "updatedAt": "2026-12-31T08:32:08.067Z",
   "matches": [
     {
       "code": "5847028",
@@ -1348580,6 +1348580,55 @@
         "iy2": 4.37
       },
       "openingRecordedAt": "2026-12-31T08:02:24.285Z"
+    },
+    {
+      "code": "4576096",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "18:45",
+      "league": "BAE",
+      "home": "Hatta Dubai",
+      "away": "Al Ahli Dubai",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 5.89,
+        "msX": 4.66,
+        "ms2": 1.16,
+        "cs1X": 2.37,
+        "cs12": 1,
+        "csX2": 1,
+        "au25Alt": 2.35,
+        "au25Ust": 1.22,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.43,
+        "kgYok": 1.83,
+        "iy15Alt": 1.49,
+        "iy15Ust": 1.72,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.47,
+        "au35Ust": 1.76,
+        "gol01": 5.34,
+        "gol23": 1.96,
+        "gol46": 2.47,
+        "gol7": 5.57,
+        "iy1": 5.55,
+        "iyX": 2.45,
+        "iy2": 1.52
+      },
+      "openingRecordedAt": "2026-12-31T08:32:08.067Z"
     }
   ]
 }
