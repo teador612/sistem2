@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T06:32:00.134Z",
+  "updatedAt": "2026-12-31T06:46:54.891Z",
   "matches": [
     {
       "code": "5847028",
@@ -1326837,7 +1326837,7 @@
       "status": 3,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1331626,6 +1331626,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-30T11:32:16.857Z"
+    },
+    {
+      "code": "4585217",
+      "week": 24152,
+      "date": "04.01.2027",
+      "time": "20:30",
+      "league": "TSK",
+      "home": "Galatasaray",
+      "away": "Konyaspor",
+      "mbs": 1,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.29,
+        "msX": 4.12,
+        "ms2": 5.39,
+        "cs1X": 1,
+        "cs12": 1,
+        "csX2": 2.26,
+        "au25Alt": 2.13,
+        "au25Ust": 1.37,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.51,
+        "kgYok": 1.86,
+        "iy15Alt": 1.43,
+        "iy15Ust": 1.98,
+        "au15Alt": 4.48,
+        "au15Ust": 1,
+        "au35Alt": 1.37,
+        "au35Ust": 2.11,
+        "gol01": 4.48,
+        "gol23": 1.88,
+        "gol46": 2.77,
+        "gol7": 7.64,
+        "iy1": 1.7,
+        "iyX": 2.35,
+        "iy2": 5.31
+      },
+      "openingRecordedAt": "2026-12-31T06:46:54.890Z"
     }
   ]
 }
