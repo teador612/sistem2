@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T15:32:00.712Z",
+  "updatedAt": "2026-12-31T15:47:05.702Z",
   "matches": [
     {
       "code": "5847028",
@@ -1327033,7 +1327033,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1328307,7 +1328307,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1330509,7 +1330509,7 @@
       "home": "Pyramids Fc",
       "away": "National Bank O",
       "mbs": 3,
-      "status": 5,
+      "status": 6,
       "score": {
         "home": "0",
         "away": "0"
@@ -1330754,7 +1330754,7 @@
       "home": "Al Gharraf",
       "away": "Al Karma",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "3"
@@ -1331048,14 +1331048,14 @@
       "home": "Ammanford",
       "away": "Trefelin",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.44,
