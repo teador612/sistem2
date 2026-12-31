@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T17:47:00.189Z",
+  "updatedAt": "2026-12-31T18:17:02.538Z",
   "matches": [
     {
       "code": "5847028",
@@ -1327667,14 +1327667,14 @@
       "home": "Al Ittihad (Ci",
       "away": "Al Taawon",
       "mbs": 1,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.37,
@@ -1330607,10 +1330607,10 @@
       "home": "Naft Maysan",
       "away": "Karbala",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1349707,6 +1349707,104 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-31T17:47:00.188Z"
+    },
+    {
+      "code": "4516932",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "17:00",
+      "league": "POR3",
+      "home": "Atletico",
+      "away": "Cf Os Belenense",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.25,
+        "msX": 2.86,
+        "ms2": 2.2,
+        "cs1X": 1.25,
+        "cs12": 1.12,
+        "csX2": 1.23,
+        "au25Alt": 1.45,
+        "au25Ust": 1.78,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.59,
+        "kgYok": 1.61,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.93,
+        "iyX": 1.78,
+        "iy2": 2.88
+      },
+      "openingRecordedAt": "2026-12-31T18:17:02.537Z"
+    },
+    {
+      "code": "4516933",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "23:30",
+      "league": "POR3",
+      "home": "Cd Mafra",
+      "away": "Oliveirense",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.66,
+        "msX": 2.93,
+        "ms2": 3.28,
+        "cs1X": 1.07,
+        "cs12": 1.11,
+        "csX2": 1.51,
+        "au25Alt": 1.49,
+        "au25Ust": 1.72,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.6,
+        "kgYok": 1.6,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.22,
+        "iyX": 1.85,
+        "iy2": 3.89
+      },
+      "openingRecordedAt": "2026-12-31T18:17:02.537Z"
     }
   ]
 }
