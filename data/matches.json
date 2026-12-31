@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T07:46:59.129Z",
+  "updatedAt": "2026-12-31T08:02:24.285Z",
   "matches": [
     {
       "code": "5847028",
@@ -1326883,10 +1326883,10 @@
       "home": "Cc Mariners",
       "away": "Melbourne City",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1348433,6 +1348433,153 @@
         "iy2": 1.87
       },
       "openingRecordedAt": "2026-12-31T07:46:59.128Z"
+    },
+    {
+      "code": "4595093",
+      "week": 24152,
+      "date": "01.01.2027",
+      "time": "16:15",
+      "league": "KATEK",
+      "home": "Al Muaidar",
+      "away": "Mesaimeer",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.76,
+        "msX": 3.43,
+        "ms2": 2.57,
+        "cs1X": 1.17,
+        "cs12": 1.06,
+        "csX2": 1.44,
+        "au25Alt": 1.98,
+        "au25Ust": 1.35,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.32,
+        "kgYok": 2.04,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 3.87,
+        "au15Ust": 1,
+        "au35Alt": 1.31,
+        "au35Ust": 2.07,
+        "gol01": 4.16,
+        "gol23": 1.82,
+        "gol46": 2.74,
+        "gol7": 7.82,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-31T08:02:24.284Z"
+    },
+    {
+      "code": "4595094",
+      "week": 24152,
+      "date": "01.01.2027",
+      "time": "19:00",
+      "league": "KATEK",
+      "home": "Khuraitiat",
+      "away": "Al Waab",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.09,
+        "msX": 2.79,
+        "ms2": 2.44,
+        "cs1X": 1.19,
+        "cs12": 1.14,
+        "csX2": 1.29,
+        "au25Alt": 1.41,
+        "au25Ust": 1.84,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.63,
+        "kgYok": 1.58,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 2.5,
+        "au15Ust": 1.18,
+        "au35Alt": 1.06,
+        "au35Ust": 3.29,
+        "gol01": 2.52,
+        "gol23": 1.69,
+        "gol46": 4.06,
+        "gol7": 20.4,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-31T08:02:24.284Z"
+    },
+    {
+      "code": "4537938",
+      "week": 24152,
+      "date": "04.01.2027",
+      "time": "21:00",
+      "league": "MSR",
+      "home": "Al Zamalek Cai",
+      "away": "Wadi Degla",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.65,
+        "msX": 2.74,
+        "ms2": 3.63,
+        "cs1X": 1,
+        "cs12": 1.14,
+        "csX2": 1.52,
+        "au25Alt": 1.32,
+        "au25Ust": 2.04,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.84,
+        "kgYok": 1.42,
+        "iy15Alt": 1.11,
+        "iy15Ust": 2.87,
+        "au15Alt": 2.25,
+        "au15Ust": 1.24,
+        "au35Alt": 1,
+        "au35Ust": 3.78,
+        "gol01": 2.26,
+        "gol23": 1.71,
+        "gol46": 4.66,
+        "gol7": 27.5,
+        "iy1": 2.26,
+        "iyX": 1.73,
+        "iy2": 4.37
+      },
+      "openingRecordedAt": "2026-12-31T08:02:24.285Z"
     }
   ]
 }
