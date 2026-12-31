@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T17:31:51.108Z",
+  "updatedAt": "2026-12-31T17:47:00.189Z",
   "matches": [
     {
       "code": "5847028",
@@ -1327669,7 +1327669,7 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1349658,6 +1349658,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2026-12-31T16:46:48.525Z"
+    },
+    {
+      "code": "4570484",
+      "week": 24152,
+      "date": "02.01.2027",
+      "time": "16:00",
+      "league": "ZAM",
+      "home": "Zanaco",
+      "away": "Trident",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.41,
+        "msX": 2.98,
+        "ms2": 4.98,
+        "cs1X": 1,
+        "cs12": 1.1,
+        "csX2": 1.78,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2026-12-31T17:47:00.188Z"
     }
   ]
 }
