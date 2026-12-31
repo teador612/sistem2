@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T11:02:12.345Z",
+  "updatedAt": "2026-12-31T11:32:08.856Z",
   "matches": [
     {
       "code": "5847028",
@@ -1330460,10 +1330460,10 @@
       "home": "Al Karkh",
       "away": "Zakho",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1330803,10 +1330803,10 @@
       "home": "Duhok",
       "away": "Al Kahraba",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
