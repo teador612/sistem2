@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T16:46:48.525Z",
+  "updatedAt": "2026-12-31T17:16:49.924Z",
   "matches": [
     {
       "code": "5847028",
@@ -1327025,12 +1327025,12 @@
       "code": "4520139",
       "week": 24152,
       "date": "31.12.2026",
-      "time": "18:00",
+      "time": "18:01",
       "league": "KİRL1",
       "home": "Strabane Athle",
       "away": "Warrenpoint Tow",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "2"
@@ -1327667,10 +1327667,10 @@
       "home": "Al Ittihad (Ci",
       "away": "Al Taawon",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1328304,10 +1328304,10 @@
       "home": "Al Kholood",
       "away": "Al Hazm",
       "mbs": 1,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1328887,7 +1328887,7 @@
       "code": "4595022",
       "week": 24152,
       "date": "31.12.2026",
-      "time": "18:20",
+      "time": "19:36",
       "league": "UMM",
       "home": "Sohar Club",
       "away": "Saham",
@@ -1328895,7 +1328895,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1330607,14 +1330607,14 @@
       "home": "Naft Maysan",
       "away": "Karbala",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.46,
@@ -1331048,7 +1331048,7 @@
       "home": "Ammanford",
       "away": "Trefelin",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "3"
@@ -1331587,7 +1331587,7 @@
       "home": "Ards Fc",
       "away": "Ballinamallard",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
