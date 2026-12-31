@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2026-12-31T12:46:59.007Z",
+  "updatedAt": "2026-12-31T13:02:14.978Z",
   "matches": [
     {
       "code": "5847028",
@@ -1292975,10 +1292975,10 @@
       "home": "Bugesera",
       "away": "Apr Kigali",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1326935,7 +1326935,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1328990,10 +1328990,10 @@
       "home": "Sur",
       "away": "Dhofar Scsc",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1330261,8 +1330261,8 @@
       "date": "31.12.2026",
       "time": "15:30",
       "league": "MSR2",
-      "home": "Team",
-      "away": "Derot",
+      "home": "Team Cairo",
+      "away": "Dayrout",
       "mbs": 3,
       "status": 1,
       "score": {
@@ -1330509,10 +1330509,10 @@
       "home": "Pyramids Fc",
       "away": "National Bank O",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1330705,10 +1330705,10 @@
       "home": "Al Zamalek Cai",
       "away": "Enppi",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1331244,7 +1331244,7 @@
       "home": "Felgueiras 193",
       "away": "Estrela",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "0"
@@ -1331391,14 +1331391,14 @@
       "home": "Doqarah",
       "away": "Al-Ramtha",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.47,
