@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-01T04:47:01.135Z",
+  "updatedAt": "2027-01-01T05:02:08.070Z",
   "matches": [
     {
       "code": "5847028",
@@ -1343690,14 +1343690,14 @@
       "home": "Auckland",
       "away": "Adelaide United",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.78,
