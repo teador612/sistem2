@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-01T09:46:42.600Z",
+  "updatedAt": "2027-01-01T10:01:59.512Z",
   "matches": [
     {
       "code": "5847028",
@@ -1347120,7 +1347120,7 @@
       "home": "Western Sydney",
       "away": "Macarthur",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "3",
         "away": "1"
@@ -1349129,14 +1349129,14 @@
       "home": "Sagaing United",
       "away": "Yangon United",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "3"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "3"
       },
       "openingOdds": {
         "ms1": 9.73,
