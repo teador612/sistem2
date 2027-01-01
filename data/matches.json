@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-01T12:32:13.217Z",
+  "updatedAt": "2027-01-01T12:46:46.406Z",
   "matches": [
     {
       "code": "5847028",
@@ -1343984,10 +1343984,10 @@
       "home": "Al-Rayyan",
       "away": "Al-Ain",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1344033,10 +1344033,10 @@
       "home": "Al Qotah",
       "away": "Al Nairyah",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1344084,7 +1344084,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1344131,10 +1344131,10 @@
       "home": "Al-Qalah",
       "away": "Baish",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1351089,10 +1351089,10 @@
       "home": "Arar",
       "away": "Al Sahel",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1351138,10 +1351138,10 @@
       "home": "Afif",
       "away": "Al Taraji",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1351324,6 +1351324,153 @@
         "iy2": 22.7
       },
       "openingRecordedAt": "2027-01-01T06:46:56.030Z"
+    },
+    {
+      "code": "4547732",
+      "week": 24152,
+      "date": "02.01.2027",
+      "time": "16:00",
+      "league": "UGA",
+      "home": "Kitara",
+      "away": "Ura",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.84,
+        "msX": 2.65,
+        "ms2": 3.04,
+        "cs1X": 1.1,
+        "cs12": 1.16,
+        "csX2": 1.39,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2027-01-01T12:46:46.405Z"
+    },
+    {
+      "code": "4595422",
+      "week": 24152,
+      "date": "02.01.2027",
+      "time": "19:00",
+      "league": "SEN",
+      "home": "Generation Foo",
+      "away": "Us Goreenne",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2,
+        "msX": 2.4,
+        "ms2": 3.02,
+        "cs1X": 1.1,
+        "cs12": 1.2,
+        "csX2": 1.32,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2027-01-01T12:46:46.406Z"
+    },
+    {
+      "code": "4595096",
+      "week": 24152,
+      "date": "02.01.2027",
+      "time": "19:00",
+      "league": "KATEK",
+      "home": "Markhiya",
+      "away": "Al Khor",
+      "mbs": 2,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.73,
+        "msX": 3.49,
+        "ms2": 2.61,
+        "cs1X": 1.16,
+        "cs12": 1.06,
+        "csX2": 1.46,
+        "au25Alt": 2.09,
+        "au25Ust": 1.29,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.29,
+        "kgYok": 2.13,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 1.36,
+        "au35Ust": 1.95,
+        "gol01": 4.52,
+        "gol23": 1.86,
+        "gol46": 2.64,
+        "gol7": 6.93,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2027-01-01T12:46:46.406Z"
     }
   ]
 }
