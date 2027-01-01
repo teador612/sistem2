@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-01T04:32:12.065Z",
+  "updatedAt": "2027-01-01T04:47:01.135Z",
   "matches": [
     {
       "code": "5847028",
@@ -1343739,10 +1343739,10 @@
       "home": "Kashima",
       "away": "Gamba Osaka",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
