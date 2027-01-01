@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-01T20:47:02.359Z",
+  "updatedAt": "2027-01-01T21:02:25.397Z",
   "matches": [
     {
       "code": "5847028",
@@ -1333645,7 +1333645,7 @@
       "home": "Loughgall Fc",
       "away": "Queens Universi",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
@@ -1333694,14 +1333694,14 @@
       "home": "Leeds Utd",
       "away": "Everton",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.59,
@@ -1348638,7 +1348638,7 @@
       "league": "İSTL",
       "home": "Racing Portuen",
       "away": "Xerez Deportivo",
-      "mbs": 3,
+      "mbs": 1,
       "status": 0,
       "score": {
         "home": null,
