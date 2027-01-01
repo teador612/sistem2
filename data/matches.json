@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-01T20:32:01.134Z",
+  "updatedAt": "2027-01-01T20:47:02.359Z",
   "matches": [
     {
       "code": "5847028",
@@ -1333645,14 +1333645,14 @@
       "home": "Loughgall Fc",
       "away": "Queens Universi",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.72,
