@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-01T05:16:59.633Z",
+  "updatedAt": "2027-01-01T05:47:03.663Z",
   "matches": [
     {
       "code": "5847028",
@@ -1343692,8 +1343692,8 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "0",
-        "away": "1"
+        "home": "1",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1343739,14 +1343739,14 @@
       "home": "Kashima",
       "away": "Gamba Osaka",
       "mbs": 2,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.81,
@@ -1348638,7 +1348638,7 @@
       "league": "İSTL",
       "home": "Racing Portuen",
       "away": "Xerez Deportivo",
-      "mbs": 3,
+      "mbs": 1,
       "status": 0,
       "score": {
         "home": null,
