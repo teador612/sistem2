@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-01T06:46:56.031Z",
+  "updatedAt": "2027-01-01T07:16:59.363Z",
   "matches": [
     {
       "code": "5847028",
@@ -1343739,7 +1343739,7 @@
       "home": "Kashima",
       "away": "Gamba Osaka",
       "mbs": 2,
-      "status": 5,
+      "status": 6,
       "score": {
         "home": "0",
         "away": "0"
@@ -1343788,14 +1343788,14 @@
       "home": "Newcastle Jets",
       "away": "Wellington Phoe",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 4.59,
@@ -1343837,10 +1343837,10 @@
       "home": "North District",
       "away": "Eastern",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
