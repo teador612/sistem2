@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-02T17:16:54.616Z",
+  "updatedAt": "2027-01-02T17:32:09.210Z",
   "matches": [
     {
       "code": "5847028",
@@ -1339427,7 +1339427,7 @@
       "home": "Real Madrid Ii",
       "away": "Europa",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "4",
         "away": "0"
@@ -1339478,7 +1339478,7 @@
       "mbs": 1,
       "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1339525,14 +1339525,14 @@
       "home": "Tarragona",
       "away": "Rayo Majadahond",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.95,
@@ -1339574,14 +1339574,14 @@
       "home": "Savoia",
       "away": "Picerno",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.95,
@@ -1339623,14 +1339623,14 @@
       "home": "Cosenza",
       "away": "Audace Cerignol",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.27,
@@ -1339672,14 +1339672,14 @@
       "home": "Ss Monopoli 19",
       "away": "Team Altamura",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.43,
@@ -1339721,14 +1339721,14 @@
       "home": "Pineto",
       "away": "Latina",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2.57,
@@ -1339822,7 +1339822,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1339868,10 +1339868,10 @@
       "home": "Valladolid",
       "away": "Burgos",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1339917,10 +1339917,10 @@
       "home": "Real Sociedad",
       "away": "Osasuna",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1339966,10 +1339966,10 @@
       "home": "Bournemouth",
       "away": "Aston Villa",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1349570,14 +1349570,14 @@
       "home": "Dsc",
       "away": "Stade De Mbour",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.96,
@@ -1351383,7 +1351383,7 @@
       "home": "Generation Foo",
       "away": "Us Goreenne",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
@@ -1353823,6 +1353823,55 @@
         "iy2": 5.69
       },
       "openingRecordedAt": "2027-01-02T15:32:14.395Z"
+    },
+    {
+      "code": "4526513",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "20:00",
+      "league": "GANA",
+      "home": "Medeama",
+      "away": "Hearts Of Oak",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.35,
+        "msX": 3.01,
+        "ms2": 5.64,
+        "cs1X": 1,
+        "cs12": 1.09,
+        "csX2": 1.85,
+        "au25Alt": 1.35,
+        "au25Ust": 1.96,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2,
+        "kgYok": 1.34,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 1.83,
+        "iyX": 1.87,
+        "iy2": 6.03
+      },
+      "openingRecordedAt": "2027-01-02T17:32:09.209Z"
     }
   ]
 }
