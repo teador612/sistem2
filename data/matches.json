@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-02T10:46:59.374Z",
+  "updatedAt": "2027-01-02T11:02:25.662Z",
   "matches": [
     {
       "code": "5847028",
@@ -1344523,14 +1344523,14 @@
       "home": "Kowloon City",
       "away": "Shatin",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "0",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.06,
@@ -1349962,10 +1349962,10 @@
       "home": "Slna",
       "away": "Pho Hien",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1350011,10 +1350011,10 @@
       "home": "M Nam Dinh",
       "away": "Xuan Thin Phu T",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
