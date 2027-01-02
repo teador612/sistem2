@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-02T10:32:11.434Z",
+  "updatedAt": "2027-01-02T10:46:59.374Z",
   "matches": [
     {
       "code": "5847028",
@@ -1344474,7 +1344474,7 @@
       "home": "Sydney",
       "away": "Brisbane Roar",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1349178,14 +1349178,14 @@
       "home": "Shan United",
       "away": "Yangon City",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.63,
