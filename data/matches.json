@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-02T11:47:02.055Z",
+  "updatedAt": "2027-01-02T12:02:02.764Z",
   "matches": [
     {
       "code": "5847028",
@@ -1333745,8 +1333745,8 @@
       "mbs": 1,
       "status": 1,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1333792,10 +1333792,10 @@
       "home": "Mirandes",
       "away": "Cultural Leones",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1344523,7 +1344523,7 @@
       "home": "Kowloon City",
       "away": "Shatin",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "1"
@@ -1349962,14 +1349962,14 @@
       "home": "Slna",
       "away": "Pho Hien",
       "mbs": 3,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.94,
@@ -1350011,7 +1350011,7 @@
       "home": "M Nam Dinh",
       "away": "Xuan Thin Phu T",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "0"
