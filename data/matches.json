@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-02T17:32:09.210Z",
+  "updatedAt": "2027-01-02T17:46:50.052Z",
   "matches": [
     {
       "code": "5847028",
@@ -1282538,7 +1282538,7 @@
       "home": "Selaya",
       "away": "Solares",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "1"
@@ -1339478,8 +1339478,8 @@
       "mbs": 1,
       "status": 3,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "0",
@@ -1339525,9 +1339525,9 @@
       "home": "Tarragona",
       "away": "Rayo Majadahond",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1339574,10 +1339574,10 @@
       "home": "Savoia",
       "away": "Picerno",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
-        "away": "0"
+        "home": "2",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1339623,7 +1339623,7 @@
       "home": "Cosenza",
       "away": "Audace Cerignol",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "1",
         "away": "1"
@@ -1339672,9 +1339672,9 @@
       "home": "Ss Monopoli 19",
       "away": "Team Altamura",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1339721,7 +1339721,7 @@
       "home": "Pineto",
       "away": "Latina",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "2",
         "away": "0"
@@ -1339920,7 +1339920,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1340015,10 +1340015,10 @@
       "home": "Unionistas De ",
       "away": "Ud Logrones",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1348345,7 +1348345,7 @@
       "home": "Al Wasl",
       "away": "Al Nasr",
       "mbs": 2,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "2"
@@ -1348638,7 +1348638,7 @@
       "league": "İSTL",
       "home": "Racing Portuen",
       "away": "Xerez Deportivo",
-      "mbs": 3,
+      "mbs": 1,
       "status": 0,
       "score": {
         "home": null,
@@ -1349570,7 +1349570,7 @@
       "home": "Dsc",
       "away": "Stade De Mbour",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "1"
@@ -1351389,8 +1351389,8 @@
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 2,
@@ -1351434,7 +1351434,7 @@
       "mbs": 2,
       "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "2"
       },
       "halfTimeScore": {
@@ -1353872,6 +1353872,55 @@
         "iy2": 6.03
       },
       "openingRecordedAt": "2027-01-02T17:32:09.209Z"
+    },
+    {
+      "code": "4593154",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "15:15",
+      "league": "VİETK",
+      "home": "Viettel",
+      "away": "Ba Ria Vung Tau",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.14,
+        "msX": 4.24,
+        "ms2": 7.49,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2027-01-02T17:46:50.051Z"
     }
   ]
 }
