@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-02T04:32:12.454Z",
+  "updatedAt": "2027-01-02T05:32:02.749Z",
   "matches": [
     {
       "code": "5847028",
@@ -1348100,14 +1348100,14 @@
       "home": "Wellington Pho",
       "away": "Newcastle Jet",
       "mbs": 2,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "1",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 1.7,
