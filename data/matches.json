@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-02T18:02:10.469Z",
+  "updatedAt": "2027-01-02T18:16:30.882Z",
   "matches": [
     {
       "code": "5847028",
@@ -1339576,7 +1339576,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "3",
+        "home": "4",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1339625,8 +1339625,8 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
-        "away": "1"
+        "home": "2",
+        "away": "2"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1339819,9 +1339819,9 @@
       "home": "Roma",
       "away": "Frosinone",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1339871,7 +1339871,7 @@
       "status": 1,
       "score": {
         "home": "1",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1340113,10 +1340113,10 @@
       "home": "Dijon",
       "away": "Nantes",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1340162,10 +1340162,10 @@
       "home": "Montpellier",
       "away": "Guingamp",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1340211,10 +1340211,10 @@
       "home": "Dunkerque",
       "away": "Boulogne",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1340260,10 +1340260,10 @@
       "home": "Clermont",
       "away": "Pau Fc",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1340309,10 +1340309,10 @@
       "home": "Rodez Aveyron",
       "away": "Red Star Paris",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1340358,10 +1340358,10 @@
       "home": "Glentoran",
       "away": "Cliftonville",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1340410,7 +1340410,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1346140,9 +1346140,9 @@
       "home": "Ittihad De Kh.",
       "away": "El Massira",
       "mbs": 3,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1346189,10 +1346189,10 @@
       "home": "Cr Khemis Zema",
       "away": "Moghreb Tetouan",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1350942,10 +1350942,10 @@
       "home": "Widad Temara",
       "away": "Difaa",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1351383,7 +1351383,7 @@
       "home": "Generation Foo",
       "away": "Us Goreenne",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "0",
         "away": "0"
@@ -1351432,7 +1351432,7 @@
       "home": "Markhiya",
       "away": "Al Khor",
       "mbs": 2,
-      "status": 4,
+      "status": 8,
       "score": {
         "home": "2",
         "away": "2"
@@ -1353921,6 +1353921,55 @@
         "iy2": 0
       },
       "openingRecordedAt": "2027-01-02T17:46:50.051Z"
+    },
+    {
+      "code": "4588250",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "23:00",
+      "league": "JAM",
+      "home": "Mount Pleasant",
+      "away": "Arnett Gardens",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.55,
+        "msX": 3.06,
+        "ms2": 3.63,
+        "cs1X": 1,
+        "cs12": 1.1,
+        "csX2": 1.6,
+        "au25Alt": 1.56,
+        "au25Ust": 1.65,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.58,
+        "kgYok": 1.63,
+        "iy15Alt": 1.21,
+        "iy15Ust": 2.37,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 2.07,
+        "iyX": 1.91,
+        "iy2": 4.15
+      },
+      "openingRecordedAt": "2027-01-02T18:16:30.882Z"
     }
   ]
 }
