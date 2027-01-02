@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-02T07:31:57.818Z",
+  "updatedAt": "2027-01-02T08:32:14.687Z",
   "matches": [
     {
       "code": "5847028",
@@ -1344376,7 +1344376,7 @@
       "home": "Canberra Unite",
       "away": "Melbourne Victo",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "2",
         "away": "0"
@@ -1344425,14 +1344425,14 @@
       "home": "Western Sydney",
       "away": "Adelaide United",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
-        "away": "1"
+        "away": "2"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.5,
@@ -1348149,7 +1348149,7 @@
       "home": "Sydney (K)",
       "away": "Brisbane Roar (",
       "mbs": 3,
-      "status": 3,
+      "status": 4,
       "score": {
         "home": "1",
         "away": "1"
@@ -1348198,14 +1348198,14 @@
       "home": "Eastern Distri",
       "away": "Lee Man",
       "mbs": 3,
-      "status": 1,
+      "status": 3,
       "score": {
         "home": "0",
         "away": "0"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 3.53,
