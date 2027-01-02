@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-02T12:32:16.700Z",
+  "updatedAt": "2027-01-02T12:46:43.059Z",
   "matches": [
     {
       "code": "5847028",
@@ -1333743,9 +1333743,9 @@
       "home": "Cagliari",
       "away": "Genoa",
       "mbs": 1,
-      "status": 2,
+      "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "1"
       },
       "halfTimeScore": {
@@ -1333893,7 +1333893,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1333939,10 +1333939,10 @@
       "home": "Dundee",
       "away": "Dundee Utd",
       "mbs": 2,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1333988,10 +1333988,10 @@
       "home": "Brighton",
       "away": "Man. Utd",
       "mbs": 1,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1344623,7 +1344623,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1344768,10 +1344768,10 @@
       "home": "Jubbah",
       "away": "Al-Hada",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1344915,10 +1344915,10 @@
       "home": "Selangor Fa",
       "away": "Kelantan Red Wa",
       "mbs": 3,
-      "status": 1,
+      "status": 0,
       "score": {
-        "home": "0",
-        "away": "0"
+        "home": null,
+        "away": null
       },
       "halfTimeScore": {
         "home": null,
@@ -1348835,14 +1348835,14 @@
       "home": "Lecce U20",
       "away": "Empoli U20",
       "mbs": 3,
-      "status": 0,
+      "status": 4,
       "score": {
-        "home": null,
-        "away": null
+        "home": "3",
+        "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "2",
+        "away": "0"
       },
       "openingOdds": {
         "ms1": 1.44,
@@ -1349279,7 +1349279,7 @@
       "status": 1,
       "score": {
         "home": "0",
-        "away": "0"
+        "away": "1"
       },
       "halfTimeScore": {
         "home": null,
@@ -1349965,7 +1349965,7 @@
       "status": 3,
       "score": {
         "home": "1",
-        "away": "2"
+        "away": "3"
       },
       "halfTimeScore": {
         "home": "1",
@@ -1350013,7 +1350013,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "2",
+        "home": "3",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1350795,10 +1350795,10 @@
       "home": "Cbe",
       "away": "Sheger Ketema",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1353186,6 +1353186,55 @@
         "iy2": 3.69
       },
       "openingRecordedAt": "2027-01-02T12:32:16.699Z"
+    },
+    {
+      "code": "4539686",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "16:00",
+      "league": "TUN1",
+      "home": "Cs Sfaxien",
+      "away": "Monastir",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.66,
+        "msX": 2.54,
+        "ms2": 3.94,
+        "cs1X": 1,
+        "cs12": 1.17,
+        "csX2": 1.5,
+        "au25Alt": 1.15,
+        "au25Ust": 2.66,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 2.27,
+        "kgYok": 1.23,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.79,
+        "au15Ust": 1.45,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 1.78,
+        "gol23": 1.8,
+        "gol46": 6.86,
+        "gol7": 34.5,
+        "iy1": 2.4,
+        "iyX": 1.58,
+        "iy2": 5.02
+      },
+      "openingRecordedAt": "2027-01-02T12:46:43.059Z"
     }
   ]
 }
