@@ -1,7 +1,7 @@
 {
   "source": "https://arsiv.mackolik.com/Genis-Iddaa-Programi",
   "week": 24152,
-  "updatedAt": "2027-01-02T12:16:47.104Z",
+  "updatedAt": "2027-01-02T12:32:16.700Z",
   "matches": [
     {
       "code": "5847028",
@@ -1333743,14 +1333743,14 @@
       "home": "Cagliari",
       "away": "Genoa",
       "mbs": 1,
-      "status": 1,
+      "status": 2,
       "score": {
         "home": "1",
         "away": "1"
       },
       "halfTimeScore": {
-        "home": null,
-        "away": null
+        "home": "1",
+        "away": "1"
       },
       "openingOdds": {
         "ms1": 2.33,
@@ -1333794,7 +1333794,7 @@
       "mbs": 3,
       "status": 1,
       "score": {
-        "home": "0",
+        "home": "1",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1344621,10 +1344621,10 @@
       "home": "Al Sharq",
       "away": "Al-Lewaa",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1344670,10 +1344670,10 @@
       "home": "Melaka",
       "away": "Terengganu",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1344719,10 +1344719,10 @@
       "home": "Al-Kawkab",
       "away": "Al Qous",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1344915,10 +1344915,10 @@
       "home": "Selangor Fa",
       "away": "Kelantan Red Wa",
       "mbs": 3,
-      "status": 0,
+      "status": 1,
       "score": {
-        "home": null,
-        "away": null
+        "home": "0",
+        "away": "0"
       },
       "halfTimeScore": {
         "home": null,
@@ -1350013,7 +1350013,7 @@
       "mbs": 3,
       "status": 3,
       "score": {
-        "home": "1",
+        "home": "2",
         "away": "0"
       },
       "halfTimeScore": {
@@ -1352990,6 +1352990,202 @@
         "iy2": 4.88
       },
       "openingRecordedAt": "2027-01-02T12:16:47.103Z"
+    },
+    {
+      "code": "4593152",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "14:00",
+      "league": "VİETK",
+      "home": "Ttbd Phu Dong",
+      "away": "Hung Yen",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.16,
+        "msX": 4.19,
+        "ms2": 6.95,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2027-01-02T12:32:16.699Z"
+    },
+    {
+      "code": "4593151",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "14:00",
+      "league": "VİETK",
+      "home": "Da Nang",
+      "away": "Thep Can Tho",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 1.11,
+        "msX": 4.52,
+        "ms2": 8.36,
+        "cs1X": 0,
+        "cs12": 0,
+        "csX2": 0,
+        "au25Alt": 0,
+        "au25Ust": 0,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 0,
+        "kgYok": 0,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2027-01-02T12:32:16.699Z"
+    },
+    {
+      "code": "4574686",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "15:55",
+      "league": "BAE2",
+      "home": "Al Hamriyah",
+      "away": "Dubba Al Husun",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.97,
+        "msX": 3.05,
+        "ms2": 1.72,
+        "cs1X": 1.47,
+        "cs12": 1.1,
+        "csX2": 1.11,
+        "au25Alt": 1.74,
+        "au25Ust": 1.48,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.41,
+        "kgYok": 1.85,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 0,
+        "au15Ust": 0,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 0,
+        "gol23": 0,
+        "gol46": 0,
+        "gol7": 0,
+        "iy1": 0,
+        "iyX": 0,
+        "iy2": 0
+      },
+      "openingRecordedAt": "2027-01-02T12:32:16.699Z"
+    },
+    {
+      "code": "4539685",
+      "week": 24152,
+      "date": "03.01.2027",
+      "time": "16:00",
+      "league": "TUN1",
+      "home": "Jeunesse Sport",
+      "away": "Es Zarzis",
+      "mbs": 3,
+      "status": 0,
+      "score": {
+        "home": null,
+        "away": null
+      },
+      "halfTimeScore": {
+        "home": null,
+        "away": null
+      },
+      "openingOdds": {
+        "ms1": 2.05,
+        "msX": 2.44,
+        "ms2": 2.86,
+        "cs1X": 1.12,
+        "cs12": 1.19,
+        "csX2": 1.3,
+        "au25Alt": 1.22,
+        "au25Ust": 2.35,
+        "handicap": null,
+        "handicap1": 0,
+        "handicapX": 0,
+        "handicap2": 0,
+        "kgVar": 1.92,
+        "kgYok": 1.38,
+        "iy15Alt": 0,
+        "iy15Ust": 0,
+        "au15Alt": 1.99,
+        "au15Ust": 1.34,
+        "au35Alt": 0,
+        "au35Ust": 0,
+        "gol01": 1.98,
+        "gol23": 1.74,
+        "gol46": 5.64,
+        "gol7": 34.5,
+        "iy1": 2.79,
+        "iyX": 1.62,
+        "iy2": 3.69
+      },
+      "openingRecordedAt": "2027-01-02T12:32:16.699Z"
     }
   ]
 }
